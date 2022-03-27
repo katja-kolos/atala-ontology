@@ -1,0 +1,1421 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#"
+     xml:base="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:atala-ontology="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_framework -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_framework"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#url -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#url"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#a_licence -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#a_licence">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_licence_du_ressource"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#a_pour_auteur -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#a_pour_auteur">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_auteur_du_ressource"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#approprié_pour_la_langue -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#approprié_pour_la_langue">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_langue_du_ressource"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_auteur_du_ressource -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_auteur_du_ressource">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_auteur"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_langue_du_ressource -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_langue_du_ressource">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_langue"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_licence_du_ressource -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_licence_du_ressource">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_licence"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_souvent_combinée_avec -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_souvent_combinée_avec">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_tâche"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#fait_la_tâche -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#fait_la_tâche">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_outil"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#faite_par_outil"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#fait_partie_de_SDK -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#fait_partie_de_SDK">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_outil"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#SDK"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#faite_par_outil -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#faite_par_outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_tâche"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#fonctionne_sur_OS -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#fonctionne_sur_OS">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_outil"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_OS_compatible_d&apos;outil"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_OS -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_OS"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_algorithme -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_algorithme">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_auteur -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_auteur"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_langage_de_programmation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_langage_de_programmation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_langue -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_langue"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_licence -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_licence"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_outil -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource_statique -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource_statique">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_tâche -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_tâche"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#requiert_prétraitement -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#requiert_prétraitement">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_tâche"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#requiert_ressource_statique -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#requiert_ressource_statique">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_outil"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_par_l&apos;outil"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_statique"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilise_algorithme -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilise_algorithme">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_outil"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_algorithme_d&apos;outil"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_dans_le_langage -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_dans_le_langage">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_outil"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_langage_d&apos;utilisation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#écrit_en_langage -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#écrit_en_langage">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_outil"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_langage_d&apos;écriture"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_OS_compatible_d&apos;outil -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_OS_compatible_d&apos;outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_OS"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_algorithme_d&apos;outil -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_algorithme_d&apos;outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_algorithme"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_langage_d&apos;utilisation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_langage_d&apos;utilisation">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_langage_de_programmation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_langage_d&apos;écriture -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_langage_d&apos;écriture">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_langage_de_programmation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_par_l&apos;outil -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_par_l&apos;outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource_statique"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_statique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#approche_ressource -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#approche_ressource">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_ressource"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque_liée_outil -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque_liée_outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_outil"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#courriel_auteur -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#courriel_auteur">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_auteur"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_licence -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_licence">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_licence"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_ressource -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_ressource">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_ressource"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_tâche -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_tâche">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_tâche"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#données_de_sortie_outil -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#données_de_sortie_outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_outil"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_OS -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_OS"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_algorithme -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_algorithme">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_ressource"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_auteur -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_auteur"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_langage_de_programmation -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_langage_de_programmation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_langue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_langue"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_licence -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_licence"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_outil -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_ressource"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_ressource -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_ressource"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_tâche -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_tâche"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_architecture -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_architecture">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_algorithme"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#famille_langue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#famille_langue">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_langue"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#interface_outil -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#interface_outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_outil"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_OS_distributon -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_OS_distributon">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_OS"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_auteur -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_auteur">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_auteur"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_langage_de_programmation -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_langage_de_programmation">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_langage_de_programmation"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_langue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_langue">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_langue"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_licence -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_licence">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_licence"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_ressource -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_ressource">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_ressource"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_tâche -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_tâche">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_tâche"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#prénom_auteur -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#prénom_auteur">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_auteur"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#site_auteur -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#site_auteur">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_auteur"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#site_licence -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#site_licence">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_licence"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#site_ressource -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#site_ressource">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_ressource"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#standard_api -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#standard_api">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_outil"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#type_général_de_tâche -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#type_général_de_tâche">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_tâche"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first>Annotation</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first>Apprentissage</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first>Autre</rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                <rdf:first>Classification</rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                        <rdf:first>Clustering</rdf:first>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                <rdf:first>Correction</rdf:first>
+                                                                <rdf:rest>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                        <rdf:first>Extraction de caractéristiques linguistiques</rdf:first>
+                                                                        <rdf:rest>
+                                                                            <rdf:Description>
+                                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                <rdf:first>Génération de texte</rdf:first>
+                                                                                <rdf:rest>
+                                                                                    <rdf:Description>
+                                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                        <rdf:first>Pré-traitement</rdf:first>
+                                                                                        <rdf:rest>
+                                                                                            <rdf:Description>
+                                                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                                <rdf:first>Réponses aux questions</rdf:first>
+                                                                                                <rdf:rest>
+                                                                                                    <rdf:Description>
+                                                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                                        <rdf:first>Traduction</rdf:first>
+                                                                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                                                    </rdf:Description>
+                                                                                                </rdf:rest>
+                                                                                            </rdf:Description>
+                                                                                        </rdf:rest>
+                                                                                    </rdf:Description>
+                                                                                </rdf:rest>
+                                                                            </rdf:Description>
+                                                                        </rdf:rest>
+                                                                    </rdf:Description>
+                                                                </rdf:rest>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#version_compatible_OS_distribution -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#version_compatible_OS_distribution">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_OS"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#version_compatible_langage_de_programmation -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#version_compatible_langage_de_programmation">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_langage_de_programmation"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#approche_de_l&apos;algorithme -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#approche_de_l&apos;algorithme">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_algorithme"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#atala-ontology&apos;analyse -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#atala-ontology&apos;analyse">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_tâche"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#données_d&apos;entrée_outil -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#données_d&apos;entrée_outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_outil"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#type_d&apos;apprentissage -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#type_d&apos;apprentissage">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_algorithme"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#type_d&apos;outil -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#type_d&apos;outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_outil"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#SDK -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#SDK">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_statique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lexique -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lexique">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_statique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#license -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#license"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_statique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plateforme -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plateforme">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_statique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plugin -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plugin">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_statique -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_statique">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#web_API -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#web_API">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERTlowercase -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERTlowercase">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#COCA -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#COCA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GaëlGuibon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GaëlGuibon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GoogleTranslationAPI -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GoogleTranslationAPI">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#web_API"/>
+        <bibliothèque_liée_outil rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</bibliothèque_liée_outil>
+        <description_ressource xml:lang="en">Cloud Translation offers two editions: Basic (v2) and Advanced (v3). The tool comes in the form of libraries as well as RPC and REST APIs.</description_ressource>
+        <données_de_sortie_outil>json</données_de_sortie_outil>
+        <données_de_sortie_outil>protobuf</données_de_sortie_outil>
+        <nom_ressource xml:lang="en">Google Translation API</nom_ressource>
+        <standard_api>REST</standard_api>
+        <standard_api xml:lang="en">gRPC</standard_api>
+        <nom xml:lang="fr">API de traduction automatique par Google</nom>
+        <nom xml:lang="en">Google Translation API</nom>
+        <url>https://cloud.google.com/translate/docs/reference/api-overview</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#HuggingFace -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#HuggingFace">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plateforme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#license"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OWL_API -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OWL_API">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#web_API"/>
+        <nom_ressource xml:lang="en">OWL API</nom_ressource>
+        <site_ressource xml:lang="en">https://github.com/owlcs/owlapi</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#POStagging -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#POStagging"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Praat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Praat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#SketchEngine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#SketchEngine">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plateforme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#TwitterAPI -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#TwitterAPI">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#web_API"/>
+        <bibliothèque_liée_outil rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</bibliothèque_liée_outil>
+        <description_ressource xml:lang="en">API for crawling Twitter feed, and automatic posting and reactions</description_ressource>
+        <description_ressource xml:lang="fr">API pour récuperer des posts sur Twitter ainsi que pour réagir aux posts et publier automatiquement</description_ressource>
+        <nom_ressource xml:lang="en">Twitter API</nom_ressource>
+        <url rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://developer.twitter.com/en/docs/twitter-api/getting-started/about-twitter-api</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyseDeSentiment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyseDeSentiment"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_des_sentiments -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_des_sentiments">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analyse de sentiments</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Annotation</type_général_de_tâche>
+        <analyse rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sentiments</analyse>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_morpho-syntaxique -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_morpho-syntaxique">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analyse morpho-syntaxique</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Annotation</type_général_de_tâche>
+        <analyse rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parties du discours</analyse>
+        <analyse rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Traits morphologiques</analyse>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_syntaxique_en_constituants -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_syntaxique_en_constituants">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <est_souvent_combinée_avec rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_morpho-syntaxique"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analyse sintaxique en constituants</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Annotation</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_syntaxique_en_dépendances -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_syntaxique_en_dépendances">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <est_souvent_combinée_avec rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_morpho-syntaxique"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analyse sintaxique en dépendances</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Annotation</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#apprentissage_multi-tâche -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#apprentissage_multi-tâche">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apprentissage multi-tâche</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apprentissage</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#chunking -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#chunking">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <est_souvent_combinée_avec rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#chunking"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chunking</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Annotation</type_général_de_tâche>
+        <analyse rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Syntagmes</analyse>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#classification_de_texte -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#classification_de_texte">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <est_souvent_combinée_avec rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lemmatisation"/>
+        <est_souvent_combinée_avec rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tokenisation"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classification de texte</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classification</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#clustering -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#clustering">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <est_souvent_combinée_avec rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tokenisation"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clustering</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clustering</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#correction_des_erreurs_grammaticales -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#correction_des_erreurs_grammaticales">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Correction des erreurs grammaticales</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Correction</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#correction_orthographique -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#correction_orthographique">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Correction orthographique</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Correction</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#embeddings -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#embeddings"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#extractionDEntitéesNommées -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#extractionDEntitéesNommées"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#foma -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#foma">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
+        <url>https://fomafst.github.io/</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#grammaires_catégorielles_combinatoires -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#grammaires_catégorielles_combinatoires">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammaires catégorielles combinatoires</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Annotation</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#génération_de_texte -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#génération_de_texte">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Génération de texte</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Génération de texte</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#génération_des_données_en_texte -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#génération_des_données_en_texte">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gémeratopm des données en texte</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Génération de texte</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#identification_de_la_langue -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#identification_de_la_langue">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identification de la langue</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Extraction de caractéristiques linguistiques</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#identification_du_locuteur -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#identification_du_locuteur">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kNN -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kNN">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lemmatisation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lemmatisation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_du_langage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_du_langage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nGram -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nGram"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nltk -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nltk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
+        <url>https://www.nltk.org/</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#normalisation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#normalisation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#numpy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#numpy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
+        <est_framework rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</est_framework>
+        <url rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://numpy.org</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pandas -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pandas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
+        <url>https://pandas.pydata.org/</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plogement_lexical -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plogement_lexical">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pytorch -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pytorch">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
+        <url>https://pytorch.org/</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#question-réponse -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#question-réponse">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#rasa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#rasa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
+        <est_framework rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</est_framework>
+        <url>https://rasa.com/</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#résolution_des_anaphores -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#résolution_des_anaphores">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#résolution_des_coréférences -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#résolution_des_coréférences">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#segmentation_en_phrases -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#segmentation_en_phrases">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#sens_commun -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#sens_commun">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#sklearn -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#sklearn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
+        <url>https://scikit-learn.org/stable/</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#spacy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#spacy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
+        <url>https://spacy.io/</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#stemmatisation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#stemmatisation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tensorflow -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tensorflow">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
+        <est_framework rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</est_framework>
+        <url rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.tensorflow.org/</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tokenisation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tokenisation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#traduction_automatique -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#traduction_automatique">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#étiquetage_sémantique_des_rôles -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#étiquetage_sémantique_des_rôles">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#extraction_d&apos;entités_nommées -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#extraction_d&apos;entités_nommées">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Extraction d&apos;entités nommées</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Extraction de caractéristiques linguistiques</type_général_de_tâche>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+
