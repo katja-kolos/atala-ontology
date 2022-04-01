@@ -832,12 +832,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#license -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#license"/>
-    
-
-
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel">
@@ -967,14 +961,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#license"/>
-    </owl:NamedIndividual>
-    
-
-
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OWL_API -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OWL_API">
@@ -1081,6 +1067,15 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_licence -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_licence">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Autre licence</nom_licence>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#chunking -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#chunking">
@@ -1132,6 +1127,15 @@
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
         <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Correction orthographique</nom_tâche>
         <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Correction</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#des_licences_pour_différents_usages -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#des_licences_pour_différents_usages">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Des licences pour différents usages</nom_licence>
     </owl:NamedIndividual>
     
 
@@ -1221,6 +1225,15 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence_propiétaire -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence_propiétaire">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Licence propiétaire</nom_licence>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué">
@@ -1275,6 +1288,15 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pandas">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
         <url>https://pandas.pydata.org/</url>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pas_de_licence_spécifiée -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pas_de_licence_spécifiée">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pas de licence spécifiée</nom_licence>
     </owl:NamedIndividual>
     
 
@@ -1415,6 +1437,1036 @@
     </owl:NamedIndividual>
     
 
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#0BSD -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#0BSD">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD Zero Clause License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0BSD</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/0BSD.html</site_licence>
+    </owl:NamedIndividual>
+    
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#0BSD -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#0BSD">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD Zero Clause License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0BSD</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/0BSD.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AGPL-1.0-only -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AGPL-1.0-only">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Affero General Public License v1.0 only</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AGPL-1.0-only</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/AGPL-1.0-only.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AGPL-1.0-or-later -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AGPL-1.0-or-later">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Affero General Public License v1.0 or later</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AGPL-1.0-or-later</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/AGPL-1.0-or-later.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AGPL-3.0-only -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AGPL-3.0-only">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU Affero General Public License v3.0 only</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AGPL-3.0-only</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/AGPL-3.0-only.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AGPL-3.0-or-later -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AGPL-3.0-or-later">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU Affero General Public License v3.0 or later</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AGPL-3.0-or-later</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/AGPL-3.0-or-later.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Apache-1.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Apache-1.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apache License 1.0</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apache-1.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/Apache-1.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Apache-1.1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Apache-1.1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apache License 1.1</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apache-1.1</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/Apache-1.1.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Apache-2.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Apache-2.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apache License 2.0</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apache-2.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/Apache-2.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-1-Clause -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-1-Clause">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 1-Clause License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-1-Clause</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-1-Clause.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-2-Clause -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-2-Clause">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 2-Clause "Simplified" License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-2-Clause</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-2-Clause.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-2-Clause-Patent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-2-Clause-Patent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-2-Clause Plus Patent License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-2-Clause-Patent</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-2-Clause-Patent.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-2-Clause-Views -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-2-Clause-Views">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 2-Clause with views sentence</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-2-Clause-Views</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-2-Clause-Views.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 3-Clause "New" or "Revised" License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-3-Clause</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-3-Clause.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-Attribution -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-Attribution">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD with attribution</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-3-Clause-Attribution</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-3-Clause-Attribution.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-Clear -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-Clear">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 3-Clause Clear License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-3-Clause-Clear</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-3-Clause-Clear.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-LBNL -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-LBNL">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lawrence Berkeley National Labs BSD variant license</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-3-Clause-LBNL</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-3-Clause-LBNL.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-Modification -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-Modification">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 3-Clause Modification</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-3-Clause-Modification</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-3-Clause-Modification.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-No-Military-License -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-No-Military-License">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 3-Clause No Military License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-3-Clause-No-Military-License</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-3-Clause-No-Military-License.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-No-Nuclear-License -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-No-Nuclear-License">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 3-Clause No Nuclear License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-3-Clause-No-Nuclear-License</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-3-Clause-No-Nuclear-License.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-No-Nuclear-License-2014 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-No-Nuclear-License-2014">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 3-Clause No Nuclear License 2014</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-3-Clause-No-Nuclear-License-2014</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-3-Clause-No-Nuclear-License-2014.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-No-Nuclear-Warranty -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-No-Nuclear-Warranty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 3-Clause No Nuclear Warranty</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-3-Clause-No-Nuclear-Warranty</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-3-Clause-No-Nuclear-Warranty.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-Open-MPI -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause-Open-MPI">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 3-Clause Open MPI variant</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-3-Clause-Open-MPI</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-3-Clause-Open-MPI.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-4-Clause -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-4-Clause">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 4-Clause "Original" or "Old" License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-4-Clause</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-4-Clause.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-4-Clause-Shortened -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-4-Clause-Shortened">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD 4 Clause Shortened</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-4-Clause-Shortened</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-4-Clause-Shortened.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-4-Clause-UC -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-4-Clause-UC">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-4-Clause (University of California-Specific)</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-4-Clause-UC</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-4-Clause-UC.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-Protection -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-Protection">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD Protection License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-Protection</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-Protection.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-Source-Code -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-Source-Code">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD Source Code Attribution</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-Source-Code</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-Source-Code.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-1.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-1.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution 1.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-1.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-1.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-2.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-2.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution 2.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-2.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-2.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-2.5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-2.5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution 2.5 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-2.5</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-2.5.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-3.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-3.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution 3.0 Unported</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-3.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-3.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-4.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-4.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution 4.0 International</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-4.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-4.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-1.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-1.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial 1.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-1.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-1.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-2.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-2.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial 2.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-2.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-2.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-2.5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-2.5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial 2.5 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-2.5</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-2.5.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-3.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-3.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial 3.0 Unported</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-3.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-3.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-4.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-4.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial 4.0 International</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-4.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-4.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-ND-1.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-ND-1.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial No Derivatives 1.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-ND-1.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-ND-1.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-ND-2.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-ND-2.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial No Derivatives 2.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-ND-2.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-ND-2.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-ND-2.5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-ND-2.5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial No Derivatives 2.5 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-ND-2.5</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-ND-2.5.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-ND-3.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-ND-3.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial No Derivatives 3.0 Unported</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-ND-3.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-ND-3.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-ND-4.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-ND-4.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial No Derivatives 4.0 International</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-ND-4.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-ND-4.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-1.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-1.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial Share Alike 1.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-SA-1.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-SA-1.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-2.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-2.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial Share Alike 2.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-SA-2.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-SA-2.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-2.5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-2.5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial Share Alike 2.5 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-SA-2.5</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-SA-2.5.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-3.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-3.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial Share Alike 3.0 Unported</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-SA-3.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-SA-3.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-4.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-4.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Non Commercial Share Alike 4.0 International</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-NC-SA-4.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-NC-SA-4.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-ND-1.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-ND-1.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution No Derivatives 1.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-ND-1.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-ND-1.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-ND-2.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-ND-2.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution No Derivatives 2.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-ND-2.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-ND-2.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-ND-2.5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-ND-2.5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution No Derivatives 2.5 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-ND-2.5</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-ND-2.5.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-ND-3.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-ND-3.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution No Derivatives 3.0 Unported</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-ND-3.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-ND-3.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-ND-4.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-ND-4.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution No Derivatives 4.0 International</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-ND-4.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-ND-4.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-SA-1.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-SA-1.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Share Alike 1.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-SA-1.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-SA-1.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-SA-2.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-SA-2.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Share Alike 2.0 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-SA-2.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-SA-2.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-SA-2.5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-SA-2.5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Share Alike 2.5 Generic</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-SA-2.5</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-SA-2.5.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-SA-3.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-SA-3.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Share Alike 3.0 Unported</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-SA-3.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-SA-3.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-SA-4.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-SA-4.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creative Commons Attribution Share Alike 4.0 International</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CC-BY-SA-4.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CC-BY-SA-4.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-1.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-1.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CeCILL Free Software License Agreement v1.0</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CECILL-1.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CECILL-1.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-1.1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-1.1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CeCILL Free Software License Agreement v1.1</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CECILL-1.1</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CECILL-1.1.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-2.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-2.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CeCILL Free Software License Agreement v2.0</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CECILL-2.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CECILL-2.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-2.1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-2.1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CeCILL Free Software License Agreement v2.1</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CECILL-2.1</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CECILL-2.1.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-B -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-B">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CeCILL-B Free Software License Agreement</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CECILL-B</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CECILL-B.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-C -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CECILL-C">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CeCILL-C Free Software License Agreement</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CECILL-C</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/CECILL-C.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#copyleft-next-0.3.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#copyleft-next-0.3.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">copyleft-next 0.3.0</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">copyleft-next-0.3.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/copyleft-next-0.3.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#copyleft-next-0.3.1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#copyleft-next-0.3.1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">copyleft-next 0.3.1</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">copyleft-next-0.3.1</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/copyleft-next-0.3.1.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-1.0-only -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-1.0-only">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU General Public License v1.0 only</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GPL-1.0-only</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/GPL-1.0-only.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-1.0-or-later -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-1.0-or-later">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU General Public License v1.0 or later</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GPL-1.0-or-later</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/GPL-1.0-or-later.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-2.0-only -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-2.0-only">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU General Public License v2.0 only</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GPL-2.0-only</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/GPL-2.0-only.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-2.0-or-later -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-2.0-or-later">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU General Public License v2.0 or later</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GPL-2.0-or-later</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/GPL-2.0-or-later.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-3.0-only -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-3.0-only">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU General Public License v3.0 only</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GPL-3.0-only</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/GPL-3.0-only.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-3.0-or-later -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-3.0-or-later">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU General Public License v3.0 or later</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GPL-3.0-or-later</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/GPL-3.0-or-later.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-2.0-only -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-2.0-only">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU Library General Public License v2 only</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LGPL-2.0-only</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/LGPL-2.0-only.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-2.0-or-later -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-2.0-or-later">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU Library General Public License v2 or later</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LGPL-2.0-or-later</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/LGPL-2.0-or-later.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-2.1-only -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-2.1-only">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU Lesser General Public License v2.1 only</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LGPL-2.1-only</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/LGPL-2.1-only.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-2.1-or-later -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-2.1-or-later">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU Lesser General Public License v2.1 or later</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LGPL-2.1-or-later</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/LGPL-2.1-or-later.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-3.0-only -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-3.0-only">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU Lesser General Public License v3.0 only</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LGPL-3.0-only</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/LGPL-3.0-only.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-3.0-or-later -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPL-3.0-or-later">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU Lesser General Public License v3.0 or later</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LGPL-3.0-or-later</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/LGPL-3.0-or-later.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPLLR -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LGPLLR">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lesser General Public License For Linguistic Resources</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LGPLLR</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/LGPLLR.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MIT.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT No Attribution</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT-0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MIT-0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-advertising -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-advertising">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Enlightenment License (e16)</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT-advertising</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MIT-advertising.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-CMU -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-CMU">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CMU License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT-CMU</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MIT-CMU.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-enna -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-enna">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">enna License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT-enna</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MIT-enna.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-feh -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-feh">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">feh License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT-feh</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MIT-feh.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-Modern-Variant -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-Modern-Variant">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT License Modern Variant</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT-Modern-Variant</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MIT-Modern-Variant.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-open-group -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-open-group">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT Open Group variant</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT-open-group</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MIT-open-group.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MITNFA -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MITNFA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MIT +no-false-attribs license</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MITNFA</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MITNFA.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MPL-1.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MPL-1.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mozilla Public License 1.0</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MPL-1.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MPL-1.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MPL-1.1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MPL-1.1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mozilla Public License 1.1</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MPL-1.1</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MPL-1.1.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MPL-2.0 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MPL-2.0">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mozilla Public License 2.0</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MPL-2.0</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MPL-2.0.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MPL-2.0-no-copyleft-exception -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MPL-2.0-no-copyleft-exception">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mozilla Public License 2.0 (no copyleft exception)</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MPL-2.0-no-copyleft-exception</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MPL-2.0-no-copyleft-exception.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MS-PL -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MS-PL">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Microsoft Public License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MS-PL</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MS-PL.html</site_licence>
+    </owl:NamedIndividual>   
+
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MS-RL -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MS-RL">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
+        <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Microsoft Reciprocal License</description_licence>
+        <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MS-RL</nom_licence>
+        <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/MS-RL.html</site_licence>
+    </owl:NamedIndividual>  
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#extraction_d&apos;entités_nommées -->
 
