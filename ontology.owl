@@ -2111,6 +2111,363 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langue -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langue">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Autre langue</nom_langue>
+    </owl:NamedIndividual>
+    
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#mandarin -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#mandarin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mandarin</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#espagnol -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#espagnol">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Espagnol</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Anglais</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#hindi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#hindi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hindi</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ourdou -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ourdou">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ourdou</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#arabe -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#arabe">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arabe</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bengali -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bengali">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bengali</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#portugais -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#portugais">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Portugais</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#russe -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#russe">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Russe</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#japonais -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#japonais">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Japonais</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#javanais -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#javanais">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Javanais</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#wu -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#wu">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wu</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#coréen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#coréen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coréen</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#français -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#français">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Français</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#allemand -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#allemand">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Allemand</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#cantonais -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#cantonais">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cantonais</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#vietnamien -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#vietnamien">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vietnamien</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#italien -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#italien">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Italien</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#thaï -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#thaï">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thaï</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#polonais -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#polonais">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Polonais</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ukrainien -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ukrainien">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ukrainien</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roumain -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roumain">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Roumain</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#néerlandais -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#néerlandais">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Néerlandais</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#hongrois -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#hongrois">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hongrois</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#grec -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#grec">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grec</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tchèque -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tchèque">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tchèque</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#danois -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#danois">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Danois</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#finnois -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#finnois">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Finnois</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#suédois -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#suédois">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Suédois</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#estonien -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#estonien">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Estonien</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#letton -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#letton">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Letton</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lituanien -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lituanien">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lituanien</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#maltais -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#maltais">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maltais</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#slovaque -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#slovaque">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slovaque</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#slovène -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#slovène">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slovène</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bulgare -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bulgare">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bulgare</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#croate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#croate">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Croate</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#serbe -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#serbe">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Serbe</nom_langue>
+    </owl:NamedIndividual>
+
+
+        
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#turc -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#turc">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Turc</nom_langue>
+    </owl:NamedIndividual>
+    
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_licence -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_licence">
