@@ -980,6 +980,17 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AzureCognitiveScienceForLanguage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AzureCognitiveScienceForLanguage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#web_API"/>
+        <description_ressource xml:lang="en">Azure Cognitive Service for Language is a cloud-based service that provides Natural Language Processing (NLP) features for understanding and analyzing text. Use this service to help build intelligent applications using the web-based Language Studio, REST APIs, and client libraries.</description_ressource>
+        <nom_ressource xml:lang="en">Azure Cognitive Service for Language</nom_ressource>
+        <site_ressource xml:lang="en">https://docs.microsoft.com/en-us/azure/cognitive-services/language-service/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERTlowercase -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERTlowercase">
@@ -1808,6 +1819,123 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_10 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_10">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 10</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_11 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_11">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 11</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_8 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 8</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_9 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_9">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 9</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_32 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_32">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 32</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_33 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_33">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 33</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_34 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_34">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 34</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_35 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_35">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 35</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_14.04_LTS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_14.04_LTS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 14.04 LTS</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_16.04_LTS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_16.04_LTS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 16.04 LTS</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_18.04_LTS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_18.04_LTS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 18.04 LTS</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_20.04_LTS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_20.04_LTS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 20.04 LTS</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT">
@@ -1973,6 +2101,78 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX_10.6_Snow_Leopard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX_10.6_Snow_Leopard">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX 10.6 Snow Leopard</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX_10.7_Lion -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX_10.7_Lion">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX 10.7 Lion</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.10_Yosemite -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.10_Yosemite">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.10 Yosemite</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.11_El_Capitan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.11_El_Capitan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.11 El Capitan</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.8_Mountain_Lion -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.8_Mountain_Lion">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.8 Mountain Lion</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.9_Mavericks -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.9_Mavericks">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.9 Mavericks</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OWL_API -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OWL_API">
@@ -2042,6 +2242,78 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_10 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_10">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 10</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_11 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_11">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 11</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 7</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_8 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_8">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 8</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_8.1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_8.1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 8.1</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_Vista -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_Vista">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows Vista</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_XP -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_XP">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows XP</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#allemand -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#allemand">
@@ -2064,6 +2336,41 @@
         <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analyse de sentiments</nom_tâche>
         <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Annotation</type_général_de_tâche>
         <analyse rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sentiments</analyse>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_discriminante_linéaire -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_discriminante_linéaire">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <description_ressource xml:lang="fr">Il s’agit d’expliquer et de prédire l’appartenance d’un individu à une classe (groupe) prédéfinie à partir de ses caractéristiques mesurées à l’aide de variables prédictives.</description_ressource>
+        <description_ressource xml:lang="en">Linear discriminant analysis (LDA), normal discriminant analysis (NDA), or discriminant function analysis is a generalization of Fisher&apos;s linear discriminant, a method used in statistics and other fields, to find a linear combination of features that characterizes or separates two or more classes of objects or events. The resulting combination may be used as a linear classifier, or, more commonly, for dimensionality reduction before later classification.</description_ressource>
+        <nom_ressource xml:lang="fr">ADL</nom_ressource>
+        <nom_ressource xml:lang="fr">Analyse discriminante linéaire</nom_ressource>
+        <nom_ressource xml:lang="en">LDA</nom_ressource>
+        <nom_ressource xml:lang="en">Linear discriminant analysis</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Linear_discriminant_analysis</site_ressource>
+        <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/Analyse_discriminante_lin%C3%A9aire</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_en_composantes_principales -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_en_composantes_principales">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <description_ressource xml:lang="en">Principal component analysis (PCA) is the process of computing the principal components and using them to perform a change of basis on the data.
+
+PCA is used in exploratory data analysis and for making predictive models. It is commonly used for dimensionality reduction by projecting each data point onto only the first few principal components to obtain lower-dimensional data while preserving as much of the data&apos;s variation as possible. The first principal component can equivalently be defined as a direction that maximizes the variance of the projected data. The i-th principal component can be taken as a direction orthogonal to the first i-1 principal components that maximizes the variance of the projected data.</description_ressource>
+        <description_ressource xml:lang="fr">Une méthode de la famille de l&apos;analyse des données et plus généralement de la statistique multivariée, qui consiste à transformer des variables liées entre elles (dites « corrélées » en statistique) en nouvelles variables décorrélées les unes des autres. Ces nouvelles variables sont nommées « composantes principales » ou axes principaux. 
+Elle permet au statisticien de résumer l&apos;information en réduisant le nombre de variables.</description_ressource>
+        <nom_ressource xml:lang="fr">ACP</nom_ressource>
+        <nom_ressource xml:lang="en">PCA</nom_ressource>
+        <nom_ressource xml:lang="fr">analyse en composantes principales</nom_ressource>
+        <nom_ressource xml:lang="en">principal component analysis</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Principal_component_analysis</site_ressource>
+        <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/Analyse_en_composantes_principales</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -2126,6 +2433,22 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#arabe">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
         <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arabe</nom_langue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#arbres_de_décision -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#arbres_de_décision">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <description_ressource xml:lang="en">A decision tree is a decision support tool that uses a tree-like model of decisions and their possible consequences, including chance event outcomes, resource costs, and utility. It is one way to display an algorithm that only contains conditional control statements.
+
+Decision trees are commonly used in operations research, specifically in decision analysis, to help identify a strategy most likely to reach a goal, but are also a popular tool in machine learning.</description_ressource>
+        <description_ressource xml:lang="fr">Un arbre de décision est un outil d&apos;aide à la décision représentant un ensemble de choix sous la forme graphique d&apos;un arbre. Les différentes décisions possibles sont situées aux extrémités des branches (les « feuilles » de l&apos;arbre), et sont atteintes en fonction de décisions prises à chaque étape. L&apos;arbre de décision est un outil utilisé dans des domaines variés tels que la sécurité, la fouille de données, la médecine, etc. Il a l&apos;avantage d&apos;être lisible et rapide à exécuter. Il s&apos;agit de plus d&apos;une représentation calculable automatiquement par des algorithmes d&apos;apprentissage supervisé.</description_ressource>
+        <nom_ressource xml:lang="fr">Arbre de décision</nom_ressource>
+        <nom_ressource xml:lang="en">Decision tree</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Decision_tree</site_ressource>
+        <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/Arbre_de_d%C3%A9cision</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -2461,14 +2784,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kNN -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kNN">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
-    </owl:NamedIndividual>
-    
-
-
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lemmatisation -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lemmatisation">
@@ -2504,6 +2819,84 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.12_Sierra -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.12_Sierra">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.12 Sierra</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.13_High_Sierra -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.13_High_Sierra">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.13 High Sierra</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.14_Mojave -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.14_Mojave">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.14 Mojave</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.15_Catalina -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.15_Catalina">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.15 Catalina</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_11_Big_Sur -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_11_Big_Sur">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 11 Big Sur</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_12_Monterey -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_12_Monterey">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 12 Monterey</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machines_à_vecteur_de_support -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machines_à_vecteur_de_support">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <description_ressource xml:lang="en">Supervised learning models with associated learning algorithms that analyze data for classification and regression analysis.</description_ressource>
+        <description_ressource xml:lang="fr">Un ensemble de techniques d&apos;apprentissage supervisé destinées à résoudre des problèmes de discrimination et de régression. Les SVM sont une généralisation des classifieurs linéaires.</description_ressource>
+        <nom_ressource xml:lang="fr">Machine à vecteurs de support</nom_ressource>
+        <nom_ressource xml:lang="en">SVM</nom_ressource>
+        <nom_ressource xml:lang="en">Support-vector machine</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Support-vector_machine</site_ressource>
+        <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/Machine_%C3%A0_vecteurs_de_support</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#maltais -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#maltais">
@@ -2522,6 +2915,22 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_de_mélange_gaussien -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_de_mélange_gaussien">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <description_ressource xml:lang="en">A probabilistic model for representing the presence of subpopulations within an overall population, without requiring that an observed data set should identify the sub-population to which an individual observation belongs.</description_ressource>
+        <description_ressource xml:lang="fr">Un modèle statistique qui sert à estimer de façon paramétrique la distribution de variables aléatoires en les modélisant comme somme de plusieurs gaussiennes, appelées noyaux. Il s&apos;agit alors de déterminer la variance, la moyenne et l&apos;amplitude de chaque gaussienne. Ces paramètres sont optimisés selon le critère de maximum de vraisemblance afin d&apos;approcher le plus possible la distribution recherchée. Cette optimisation est souvent effectuée en utilisant la procédure itérative appelée espérance-maximisation (EM). 
+        Les modèles de mélange gaussien permettent de reconstruire de manière efficace les données manquantes dans un jeu de données expérimentales.</description_ressource>
+        <nom_ressource xml:lang="en">GMM</nom_ressource>
+        <nom_ressource xml:lang="en">Gaussian Mixture Model</nom_ressource>
+        <nom_ressource xml:lang="fr">Modèle de mélange gaussien</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Mixture_model#Gaussian_mixture_model</site_ressource>
+        <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_m%C3%A9lange_gaussien</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué">
@@ -2534,6 +2943,29 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_du_langage">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#méthode_des_k_plus_proches_voisins -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#méthode_des_k_plus_proches_voisins">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <description_ressource xml:lang="fr">Il s&apos;agit de classer l&apos;entrée dans la catégorie à laquelle appartient les k plus proches voisins dans l&apos;espace des caractéristiques identifiées par apprentissage. Le résultat dépend si l&apos;algorithme est utilisé à des fins de classification ou de régression :
+
+en classification k-NN, le résultat est une classe d&apos;appartenance.
+en régression k-NN, le résultat est la valeur pour cet objet. Cette valeur est la moyenne des valeurs des k plus proches voisins.</description_ressource>
+        <description_ressource xml:lang="en">The input consists of the k closest training examples in a data set. The output depends on whether k-NN is used for classification or regression:
+
+In k-NN classification, the output is a class membership. An object is classified by a plurality vote of its neighbors, with the object being assigned to the class most common among its k nearest neighbors (k is a positive integer, typically small). If k = 1, then the object is simply assigned to the class of that single nearest neighbor.
+
+In k-NN regression, the output is the property value for the object. This value is the average of the values of k nearest neighbors.</description_ressource>
+        <nom_ressource xml:lang="fr">k-NN</nom_ressource>
+        <nom_ressource xml:lang="en">k-nearest neighbors</nom_ressource>
+        <nom_ressource xml:lang="en">kNN</nom_ressource>
+        <nom_ressource xml:lang="fr">méthode des k plus proches voisins</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm</site_ressource>
+        <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/M%C3%A9thode_des_k_plus_proches_voisins</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -2734,6 +3166,55 @@ Available for Python and Java/C++ (LibTorch).</description_ressource>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#russe">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
         <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Russe</nom_langue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#régression_linéaire -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#régression_linéaire">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <description_ressource xml:lang="en">A linear approach for modelling the relationship between a scalar response and one or more explanatory variables. The case of one explanatory variable is called simple linear regression; for more than one, the process is called multiple linear regression.</description_ressource>
+        <description_ressource xml:lang="fr">Un modèle de régression linéaire est un modèle de régression qui cherche à établir une relation linéaire entre une variable, dite expliquée, et une ou plusieurs variables, dites explicatives.</description_ressource>
+        <nom_ressource xml:lang="en">Linear regression</nom_ressource>
+        <nom_ressource xml:lang="en">Régression linéaire</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Linear_regression</site_ressource>
+        <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/R%C3%A9gression_lin%C3%A9aire</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#régression_logistique -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#régression_logistique">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <description_ressource xml:lang="fr">Un modèle de régression binomiale, dont le but est d&apos;associer à un vecteur de variables aléatoires une variable aléatoire binomiale.</description_ressource>
+        <nom_ressource xml:lang="en">Logistic regression</nom_ressource>
+        <nom_ressource xml:lang="en">Logistic regression is a statistical model that in its basic form uses a logistic function to model a binary dependent variable.</nom_ressource>
+        <nom_ressource xml:lang="fr">Régression logistique</nom_ressource>
+        <nom_ressource xml:lang="en">logit model</nom_ressource>
+        <nom_ressource xml:lang="fr">modèle logit</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Logistic_regression</site_ressource>
+        <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/R%C3%A9gression_logistique</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#réseaux_de_neurones -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#réseaux_de_neurones">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <description_ressource xml:lang="en">Artificial neural networks (ANNs), usually simply called neural networks (NNs), are computing systems inspired by the biological neural networks that constitute animal brains.
+
+An ANN is based on a collection of connected units or nodes called artificial neurons, which loosely model the neurons in a biological brain. Each connection, like the synapses in a biological brain, can transmit a signal to other neurons. An artificial neuron receives a signal then processes it and can signal neurons connected to it. The &quot;signal&quot; at a connection is a real number, and the output of each neuron is computed by some non-linear function of the sum of its inputs. The connections are called edges. Neurons and edges typically have a weight that adjusts as learning proceeds. The weight increases or decreases the strength of the signal at a connection. Neurons may have a threshold such that a signal is sent only if the aggregate signal crosses that threshold. Typically, neurons are aggregated into layers. Different layers may perform different transformations on their inputs. Signals travel from the first layer (the input layer), to the last layer (the output layer), possibly after traversing the layers multiple times.</description_ressource>
+        <description_ressource xml:lang="fr">Un réseau de neurones artificiels, ou réseau neuronal artificiel, est un système dont la conception est à l&apos;origine schématiquement inspirée du fonctionnement des neurones biologiques, et qui par la suite s&apos;est rapproché des méthodes statistiques. 
+Grâce à leur capacité de classification et de généralisation, les réseaux de neurones sont généralement utilisés dans des problèmes de nature statistique, tels que : classification, approximation d’une fonction inconnue, estimations de séries temporels, modélisation de système chaotique.</description_ressource>
+        <nom_ressource xml:lang="en">ANN</nom_ressource>
+        <nom_ressource xml:lang="en">NN</nom_ressource>
+        <nom_ressource xml:lang="en">Neural network</nom_ressource>
+        <nom_ressource xml:lang="fr">Réseau de neurones</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Artificial_neural_network</site_ressource>
+        <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -2956,294 +3437,6 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_XP -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_XP">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows XP</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_Vista -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_Vista">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows Vista</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_7 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_7">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 7</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_8 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_8">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 8</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_8.1 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_8.1">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 8.1</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_10 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_10">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 10</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_11 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_11">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 11</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX_10.6_Snow_Leopard -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX_10.6_Snow_Leopard">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX 10.6 Snow Leopard</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX_10.7_Lion -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MacOSX_10.7_Lion">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX 10.7 Lion</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.8_Mountain_Lion -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.8_Mountain_Lion">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.8 Mountain Lion</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.9_Mavericks -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.9_Mavericks">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.9 Mavericks</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.10_Yosemite -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.10_Yosemite">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.10 Yosemite</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.11_El_Capitan -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS_X_10.11_El_Capitan">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.11 El Capitan</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.12_Sierra -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.12_Sierra">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.12 Sierra</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.13_High_Sierra -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.13_High_Sierra">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.13 High Sierra</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.14_Mojave -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.14_Mojave">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.14 Mojave</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.15_Catalina -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_10.15_Catalina">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.15 Catalina</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_11_Big_Sur -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_11_Big_Sur">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 11 Big Sur</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_12_Monterey -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS_12_Monterey">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 12 Monterey</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_11 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_11">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 11</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_10 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_10">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 10</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_9 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_9">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 9</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_8 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Debian_8">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 8</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_14.04_LTS -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_14.04_LTS">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 14.04 LTS</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_16.04_LTS -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_16.04_LTS">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 16.04 LTS</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_18.04_LTS -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_18.04_LTS">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 18.04 LTS</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_20.04_LTS -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Ubuntu_20.04_LTS">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 20.04 LTS</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_35 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_35">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 35</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_34 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_34">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 34</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_33 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_33">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 33</nom_OS_distributon>
-    </owl:NamedIndividual>
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_32 -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux_Fedora_32">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 32</nom_OS_distributon>
-    </owl:NamedIndividual>
-    
-
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#wu -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#wu">
@@ -3286,6 +3479,27 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
         <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Extraction d&apos;entités nommées</nom_tâche>
         <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Extraction de caractéristiques linguistiques</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#forêt_d&apos;arbres_décisionnels -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#forêt_d&apos;arbres_décisionnels">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <description_ressource xml:lang="en">Ensemble learning method for classification, regression and other tasks that operates by constructing a multitude of decision trees at training time.
+
+For classification tasks, the output of the random forest is the class selected by most trees. 
+For regression tasks, the mean or average prediction of the individual trees is returned.
+
+Random decision forests correct for decision trees&apos; habit of overfitting to their training set.</description_ressource>
+        <description_ressource xml:lang="fr">L&apos;algorithme des forêts d&apos;arbres décisionnels effectue un apprentissage sur de multiples arbres de décision entraînés sur des sous-ensembles de données légèrement différents.</description_ressource>
+        <nom_ressource xml:lang="fr">forêt aléatoire</nom_ressource>
+        <nom_ressource xml:lang="fr">forêt d&apos;arbres décisionnels</nom_ressource>
+        <nom_ressource xml:lang="en">random decision forest</nom_ressource>
+        <nom_ressource xml:lang="en">random forest classifier</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Random_forest</site_ressource>
+        <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/For%C3%AAt_d%27arbres_d%C3%A9cisionnels</site_ressource>
     </owl:NamedIndividual>
 </rdf:RDF>
 
