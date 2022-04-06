@@ -3387,6 +3387,16 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#toutes_langues -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#toutes_langues">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <nom_langue>Toute langue</nom_langue>
+        <rdfs:comment>Individu synthetique de la classe langue pour remplir l&apos;object property approprié_pour_la_langue pour les ressources qui n&apos;indiquent pas qu&apos;ils fonctionnent pour des langues précises.</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#traduction_automatique -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#traduction_automatique">
