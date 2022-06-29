@@ -18,4 +18,4 @@ A no-code GUI for contribution is planned.
 ATALA ; Santiago Herrera, Elodie Venzeveren, Ekaterina Kolos
 
 ## Project status
-In progress until June 2022.
+In progress...
