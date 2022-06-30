@@ -915,6 +915,14 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ATALA_Ontology -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ATALA_Ontology">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#base_de_connaissance"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Apache-1.0 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Apache-1.0">
@@ -963,6 +971,18 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERTlowercase">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BNC -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BNC">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <description_ressource xml:lang="en">The British National Corpus (BNC) is a 100-million-word text corpus of samples of written and spoken English from a wide range of sources.[1] The corpus covers British English of the late 20th century from a wide variety of genres, with the intention that it be a representative sample of spoken and written British English of that time.</description_ressource>
+        <nom_ressource xml:lang="en">British National Corpus</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/British_National_Corpus</site_ressource>
+        <site_ressource xml:lang="en">https://www.english-corpora.org/bnc/</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -1584,6 +1604,8 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#COCA">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <description_ressource xml:lang="en">The Corpus of Contemporary American English (COCA) is a one-billion-word corpus[1] of contemporary American English. It was created by Mark Davies, retired professor of corpus linguistics at Brigham Young University (BYU)</description_ressource>
+        <nom_ressource xml:lang="en">Corpus of Contemporary American English</nom_ressource>
     </owl:NamedIndividual>
     
 
@@ -1670,6 +1692,14 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GloWbE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GloWbE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GoogleTranslationAPI -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GoogleTranslationAPI">
@@ -1682,6 +1712,14 @@
         <site_ressource>https://cloud.google.com/translate/docs/reference/api-overview</site_ressource>
         <standard_api>REST</standard_api>
         <standard_api xml:lang="en">gRPC</standard_api>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Hansard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Hansard">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
     </owl:NamedIndividual>
     
 
@@ -2161,6 +2199,9 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Praat">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel"/>
+        <description_ressource xml:lang="en">Praat (/prɑːt/; Dutch: [praːt] (listen), &quot;talk&quot;) is a free computer software package for speech analysis in phonetics.</description_ressource>
+        <nom_ressource xml:lang="en">Praat</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Praat</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -2635,8 +2676,18 @@ Decision trees are commonly used in operations research, specifically in decisio
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
         <a_licence rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Apache-2.0"/>
         <utilisé_dans_le_langage rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Python_3"/>
+        <description_ressource xml:lang="en">Foma is a free and open source finite-state toolkit created and maintained by Mans Hulden. It includes a compiler, programming language, and C library for constructing finite-state automata and transducers (FST&apos;s) for various uses, most typically Natural Language Processing uses such as morphological analysis.</description_ressource>
         <nom_ressource xml:lang="en">Foma FST</nom_ressource>
+        <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Foma_(software)</site_ressource>
         <site_ressource>https://fomafst.github.io/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#frWaC -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#frWaC">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
     </owl:NamedIndividual>
     
 
@@ -2703,6 +2754,14 @@ Decision trees are commonly used in operations research, specifically in decisio
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#hongrois">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
         <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hongrois</nom_langue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#iWEB -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#iWEB">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
     </owl:NamedIndividual>
     
 
