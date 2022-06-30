@@ -3009,9 +3009,8 @@ NLTK is a leading platform for building Python programs to work with human langu
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque"/>
         <a_licence rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-3-Clause"/>
         <utilisé_dans_le_langage rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Python_3"/>
+        <description_ressource xml:lang="en">pandas is a fast, powerful, flexible and easy to use open source data analysis and manipulation tool, built on top of the Python programming language.</description_ressource>
         <nom_ressource xml:lang="en">pandas</nom_ressource>
-        <nom_ressource xml:lang="en">pandas is a fast, powerful, flexible and easy to use open source data analysis and manipulation tool,
-built on top of the Python programming language.</nom_ressource>
         <site_ressource>https://github.com/pandas-dev/pandas/</site_ressource>
         <site_ressource>https://pandas.pydata.org/</site_ressource>
         <site_ressource>https://pypi.org/project/pandas/</site_ressource>
@@ -3100,7 +3099,7 @@ Available for Python and Java/C++ (LibTorch).</description_ressource>
         <a_licence rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_licence"/>
         <utilisé_dans_le_langage rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Python_3"/>
         <description_ressource xml:lang="en">Open source machine learning framework to automate text- and voice-based conversations: NLU, dialogue management, connect to Slack, Facebook, and more - Create chatbots and voice assistants</description_ressource>
-        <site_ressource xml:lang="en">Rasa</site_ressource>
+        <nom_ressource xml:lang="en">Rasa</nom_ressource>
         <site_ressource>https://github.com/RasaHQ/</site_ressource>
         <site_ressource>https://pypi.org/project/rasa/</site_ressource>
         <site_ressource>https://rasa.com/</site_ressource>
@@ -3114,6 +3113,8 @@ Available for Python and Java/C++ (LibTorch).</description_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#rasa-sdk">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#SDK"/>
+        <utilisé_dans_le_langage rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Python_3"/>
+        <nom_ressource xml:lang="en">Rasa</nom_ressource>
         <site_ressource>https://github.com/RasaHQ/rasa-sdk</site_ressource>
         <site_ressource>https://rasa.com/</site_ressource>
     </owl:NamedIndividual>
