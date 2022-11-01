@@ -43,3 +43,4 @@ Nettoyer les pages, éliminer les references inutiles
 Ajouter l'image de l'ATALA au site  
 Changer le nom de l'ontologie dans le fichier owl (via Protegé). Important! 
 Verifier le noms de classes (ex. est_auteur_du_ressource)
+Mettre au même niveau les DPs et OPs
