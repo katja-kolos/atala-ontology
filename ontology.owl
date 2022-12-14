@@ -984,7 +984,162 @@
         <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/British_National_Corpus</site_ressource>
         <site_ressource xml:lang="en">https://www.english-corpora.org/bnc/</site_ressource>
     </owl:NamedIndividual>
-    
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Araneum_Francogallicum_Maius_2015">
+        <nom_ressource xml:lang="en">Araneum Francogallicum Maius [2015]</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">http://ucts.uniba.sk/aranea_about/index.html</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Belgian_parliamentary_debates_ParlaMint_2_1">
+        <nom_ressource xml:lang="en">Belgian parliamentary debates (ParlaMint 2.1)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Belgian_parliamentary_debates_ParlaMint_2_1_CoNLL_format">
+        <nom_ressource xml:lang="en">Belgian parliamentary debates (ParlaMint 2.1, CoNLL format)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CHILDES_French_Corpus">
+        <nom_ressource xml:lang="en">CHILDES French Corpus</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/childes-corpora</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#DGT_French">
+        <nom_ressource xml:lang="en">DGT, French</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/dgt-translation-memory/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ELEXIS_French_Web_2020_frTenTen20_WSD_sample">
+        <nom_ressource xml:lang="en">ELEXIS French Web 2020 (frTenTen20) WSD sample</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/elexis-semantically-annotated-corpus-word-sense-desambiguated-corpus</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUR-Lex_French_2_2016">
+        <nom_ressource xml:lang="en">EUR-Lex French 2/2016</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/eurlex-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUR-Lex_judgments_French_12_2016">
+        <nom_ressource xml:lang="en">EUR-Lex judgments French 12/2016</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/eurlex-judgments-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUROPARL7_sample_French">
+        <nom_ressource xml:lang="en">EUROPARL7 sample, French</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/europarl-parallel-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUROPARL7_French">
+        <nom_ressource xml:lang="en">EUROPARL7, French</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/europarl-parallel-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Frantext_French_literature_of_the_18th-20th_century">
+        <nom_ressource xml:lang="en">Frantext (French literature of the 18th-20th century)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frantext-corpus-of-french-literature/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Frantext_French_literature_of_the_18th-20th_century_without_trends">
+        <nom_ressource xml:lang="en">Frantext (French literature of the 18th-20th century), without trends</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frantext-corpus-of-french-literature/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_corpus_of_88000_SMS_88milSMS">
+        <nom_ressource xml:lang="en">French corpus of 88,000 SMS (88milSMS)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/88milsms-french-text-message-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_parliamentary_debates_ParlaMint_2.1">
+        <nom_ressource xml:lang="en">French parliamentary debates (ParlaMint 2.1)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_parliamentary_debates_ParlaMint_2.1_CoNLL_format">
+        <nom_ressource xml:lang="en">French parliamentary debates (ParlaMint 2.1, CoNLL format)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2008_v2_with_lempos">
+        <nom_ressource xml:lang="en">French Web 2008 (v2 with lempos)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frwac-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2010_frWaC">
+        <nom_ressource xml:lang="en">French Web 2010 (frWaC)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frwac-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2012_frTenTen12">
+        <nom_ressource xml:lang="en">French Web 2012 (frTenTen12)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/frtenten-french-corpus</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2017_frTenTen17">
+        <nom_ressource xml:lang="en">French Web 2017 (frTenTen17)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/frtenten-french-corpus</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Gutenberg_French_2020">
+        <nom_ressource xml:lang="en">Gutenberg French 2020</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/project-gutenberg-corpora/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenSubtitles_2018_French">
+        <nom_ressource xml:lang="en">OpenSubtitles 2018 - French</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/opensubtitles-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OPUS2_French">
+        <nom_ressource xml:lang="en">OPUS2 French</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/opus-parallel-corpora/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#RapCor1292_Francophone_rap_songs">
+        <nom_ressource xml:lang="en">RapCor1292 - Francophone rap songs</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/rapcor-french-rap-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#The_Digital_Parisian_Stage_Corpus">
+        <nom_ressource xml:lang="en">The Digital Parisian Stage Corpus</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/corpus-of-theatrical-texts-from-paris/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2014_2016_French">
+        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2014-2016 French</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2014_2021_French">
+        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2014-2021 French</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2021_03_French">
+        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2021-03 French</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2021_04_French">
+        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2021-04 French</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#United_Nations_Parallel_Corpus_French">
+        <nom_ressource xml:lang="en">United Nations Parallel Corpus – French</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/united-nations-parallel-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2020_frTenTen20">
+        <nom_ressource xml:lang="en">French Web 2020 (frTenTen20)</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/frtenten-french-corpus</site_ressource>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ELEXIS_French_Web_2020">
+        <nom_ressource xml:lang="en">ELEXIS French Web 2020</nom_ressource>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource xml:lang="en">https://elex.is/tools-and-services/</site_ressource>
+    </owl:NamedIndividual>
 
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-1-Clause -->
