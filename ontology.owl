@@ -242,7 +242,7 @@
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#requiert_ressource_linguistique">
         <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_outil"/>
-        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_par_l&apos;outil"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_par_l_outil"/>
         <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_linguistique"/>
     </owl:ObjectProperty>
@@ -267,6 +267,16 @@
         <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_langage_d&apos;utilisation"/>
         <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_par_l_outil -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_par_l_outil">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource_statique"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_linguistique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
     </owl:ObjectProperty>
     
 
@@ -320,16 +330,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_par_l&apos;outil -->
-
-    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilisé_par_l&apos;outil">
-        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#op_ressource_statique"/>
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_linguistique"/>
-        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
-    </owl:ObjectProperty>
-    
-
-
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -338,6 +338,16 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#annoté -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#annoté">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_corpus"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
     
 
 
@@ -412,6 +422,14 @@
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_auteur -->
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_auteur"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_corpus -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_corpus">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_ressource"/>
+    </owl:DatatypeProperty>
     
 
 
@@ -956,6 +974,16 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Araneum_Francogallicum_Maius_2015 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Araneum_Francogallicum_Maius_2015">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">Araneum Francogallicum Maius [2015]</nom_ressource>
+        <site_ressource xml:lang="en">http://ucts.uniba.sk/aranea_about/index.html</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AzureCognitiveScienceForLanguage -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#AzureCognitiveScienceForLanguage">
@@ -963,14 +991,6 @@
         <description_ressource xml:lang="en">Azure Cognitive Service for Language is a cloud-based service that provides Natural Language Processing (NLP) features for understanding and analyzing text. Use this service to help build intelligent applications using the web-based Language Studio, REST APIs, and client libraries.</description_ressource>
         <nom_ressource xml:lang="en">Azure Cognitive Service for Language</nom_ressource>
         <site_ressource xml:lang="en">https://docs.microsoft.com/en-us/azure/cognitive-services/language-service/</site_ressource>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERTlowercase -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERTlowercase">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
     </owl:NamedIndividual>
     
 
@@ -984,162 +1004,7 @@
         <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/British_National_Corpus</site_ressource>
         <site_ressource xml:lang="en">https://www.english-corpora.org/bnc/</site_ressource>
     </owl:NamedIndividual>
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Araneum_Francogallicum_Maius_2015">
-        <nom_ressource xml:lang="en">Araneum Francogallicum Maius [2015]</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">http://ucts.uniba.sk/aranea_about/index.html</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Belgian_parliamentary_debates_ParlaMint_2_1">
-        <nom_ressource xml:lang="en">Belgian parliamentary debates (ParlaMint 2.1)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Belgian_parliamentary_debates_ParlaMint_2_1_CoNLL_format">
-        <nom_ressource xml:lang="en">Belgian parliamentary debates (ParlaMint 2.1, CoNLL format)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CHILDES_French_Corpus">
-        <nom_ressource xml:lang="en">CHILDES French Corpus</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/childes-corpora</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#DGT_French">
-        <nom_ressource xml:lang="en">DGT, French</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/dgt-translation-memory/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ELEXIS_French_Web_2020_frTenTen20_WSD_sample">
-        <nom_ressource xml:lang="en">ELEXIS French Web 2020 (frTenTen20) WSD sample</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/elexis-semantically-annotated-corpus-word-sense-desambiguated-corpus</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUR-Lex_French_2_2016">
-        <nom_ressource xml:lang="en">EUR-Lex French 2/2016</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/eurlex-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUR-Lex_judgments_French_12_2016">
-        <nom_ressource xml:lang="en">EUR-Lex judgments French 12/2016</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/eurlex-judgments-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUROPARL7_sample_French">
-        <nom_ressource xml:lang="en">EUROPARL7 sample, French</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/europarl-parallel-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUROPARL7_French">
-        <nom_ressource xml:lang="en">EUROPARL7, French</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/europarl-parallel-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Frantext_French_literature_of_the_18th-20th_century">
-        <nom_ressource xml:lang="en">Frantext (French literature of the 18th-20th century)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frantext-corpus-of-french-literature/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Frantext_French_literature_of_the_18th-20th_century_without_trends">
-        <nom_ressource xml:lang="en">Frantext (French literature of the 18th-20th century), without trends</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frantext-corpus-of-french-literature/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_corpus_of_88000_SMS_88milSMS">
-        <nom_ressource xml:lang="en">French corpus of 88,000 SMS (88milSMS)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/88milsms-french-text-message-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_parliamentary_debates_ParlaMint_2.1">
-        <nom_ressource xml:lang="en">French parliamentary debates (ParlaMint 2.1)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_parliamentary_debates_ParlaMint_2.1_CoNLL_format">
-        <nom_ressource xml:lang="en">French parliamentary debates (ParlaMint 2.1, CoNLL format)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2008_v2_with_lempos">
-        <nom_ressource xml:lang="en">French Web 2008 (v2 with lempos)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frwac-french-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2010_frWaC">
-        <nom_ressource xml:lang="en">French Web 2010 (frWaC)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frwac-french-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2012_frTenTen12">
-        <nom_ressource xml:lang="en">French Web 2012 (frTenTen12)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/frtenten-french-corpus</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2017_frTenTen17">
-        <nom_ressource xml:lang="en">French Web 2017 (frTenTen17)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/frtenten-french-corpus</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Gutenberg_French_2020">
-        <nom_ressource xml:lang="en">Gutenberg French 2020</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/project-gutenberg-corpora/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenSubtitles_2018_French">
-        <nom_ressource xml:lang="en">OpenSubtitles 2018 - French</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/opensubtitles-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OPUS2_French">
-        <nom_ressource xml:lang="en">OPUS2 French</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/opus-parallel-corpora/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#RapCor1292_Francophone_rap_songs">
-        <nom_ressource xml:lang="en">RapCor1292 - Francophone rap songs</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/rapcor-french-rap-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#The_Digital_Parisian_Stage_Corpus">
-        <nom_ressource xml:lang="en">The Digital Parisian Stage Corpus</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/corpus-of-theatrical-texts-from-paris/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2014_2016_French">
-        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2014-2016 French</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2014_2021_French">
-        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2014-2021 French</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2021_03_French">
-        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2021-03 French</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2021_04_French">
-        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2021-04 French</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#United_Nations_Parallel_Corpus_French">
-        <nom_ressource xml:lang="en">United Nations Parallel Corpus – French</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://www.sketchengine.eu/united-nations-parallel-corpus/</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2020_frTenTen20">
-        <nom_ressource xml:lang="en">French Web 2020 (frTenTen20)</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/frtenten-french-corpus</site_ressource>
-    </owl:NamedIndividual>
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ELEXIS_French_Web_2020">
-        <nom_ressource xml:lang="en">ELEXIS French Web 2020</nom_ressource>
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <site_ressource xml:lang="en">https://elex.is/tools-and-services/</site_ressource>
-    </owl:NamedIndividual>
+    
 
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BSD-1-Clause -->
@@ -1347,6 +1212,45 @@
         <description_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD Source Code Attribution</description_licence>
         <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BSD-Source-Code</nom_licence>
         <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/BSD-Source-Code.html</site_licence>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Belgian_parliamentary_debates_ParlaMint_2_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Belgian_parliamentary_debates_ParlaMint_2_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">Belgian parliamentary debates (ParlaMint 2.1)</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Belgian_parliamentary_debates_ParlaMint_2_1_CoNLL_format -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Belgian_parliamentary_debates_ParlaMint_2_1_CoNLL_format">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">Belgian parliamentary debates (ParlaMint 2.1, CoNLL format)</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BookCorpus -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BookCorpus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-base-cased"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-base-uncased"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-cased"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-cased-whole-word-masking"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-uncased"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-uncased-whole-word-masking"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-base"/>
+        <description_ressource xml:lang="en">Books are a rich source of both fine-grained information, how a character, an object or a scene looks like, as well as high-level semantics, what someone is thinking, feeling and how these states evolve through a story.This work aims to align books to their movie releases in order to providerich descriptive explanations for visual content that go semantically farbeyond the captions available in current datasets.</description_ressource>
+        <nom_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aligning Books and Movies</nom_ressource>
+        <site_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://huggingface.co/datasets/bookcorpus</site_ressource>
+        <site_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://yknzhu.wixsite.com/mbweb</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -1755,6 +1659,16 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CHILDES_French_Corpus -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CHILDES_French_Corpus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">CHILDES French Corpus</nom_ressource>
+        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/childes-corpora</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#COCA -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#COCA">
@@ -1769,6 +1683,199 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#C_Sharp">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CommonCrawl-News -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CommonCrawl-News">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-base"/>
+        <description_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a dataset containing 63 millions English news articles crawled between September 2016 and February 2019</description_ressource>
+        <nom_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Common Crawl News Dataset</nom_ressource>
+        <site_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://commoncrawl.org/2016/10/news-dataset-available/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#DGT_French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#DGT_French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">DGT, French</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/dgt-translation-memory/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ELEXIS_French_Web_2020 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ELEXIS_French_Web_2020">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">ELEXIS French Web 2020</nom_ressource>
+        <site_ressource xml:lang="en">https://elex.is/tools-and-services/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ELEXIS_French_Web_2020_frTenTen20_WSD_sample -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ELEXIS_French_Web_2020_frTenTen20_WSD_sample">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">ELEXIS French Web 2020 (frTenTen20) WSD sample</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/elexis-semantically-annotated-corpus-word-sense-desambiguated-corpus</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUR-Lex_French_2_2016 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUR-Lex_French_2_2016">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">EUR-Lex French 2/2016</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/eurlex-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUR-Lex_judgments_French_12_2016 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUR-Lex_judgments_French_12_2016">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">EUR-Lex judgments French 12/2016</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/eurlex-judgments-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUROPARL7_French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUROPARL7_French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">EUROPARL7, French</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/europarl-parallel-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUROPARL7_sample_French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EUROPARL7_sample_French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">EUROPARL7 sample, French</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/europarl-parallel-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EnglishWikipedia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#EnglishWikipedia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-base"/>
+        <nom_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English Wikipedia</nom_ressource>
+        <site_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://en.wikipedia.org/wiki/English_Wikipedia</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Frantext_French_literature_of_the_18th-20th_century -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Frantext_French_literature_of_the_18th-20th_century">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">Frantext (French literature of the 18th-20th century)</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frantext-corpus-of-french-literature/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Frantext_French_literature_of_the_18th-20th_century_without_trends -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Frantext_French_literature_of_the_18th-20th_century_without_trends">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">Frantext (French literature of the 18th-20th century), without trends</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frantext-corpus-of-french-literature/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2008_v2_with_lempos -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2008_v2_with_lempos">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">French Web 2008 (v2 with lempos)</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frwac-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2010_frWaC -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2010_frWaC">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">French Web 2010 (frWaC)</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/frwac-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2012_frTenTen12 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2012_frTenTen12">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">French Web 2012 (frTenTen12)</nom_ressource>
+        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/frtenten-french-corpus</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2017_frTenTen17 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2017_frTenTen17">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">French Web 2017 (frTenTen17)</nom_ressource>
+        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/frtenten-french-corpus</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2020_frTenTen20 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_Web_2020_frTenTen20">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">French Web 2020 (frTenTen20)</nom_ressource>
+        <site_ressource xml:lang="en">http://www.sketchengine.co.uk/frtenten-french-corpus</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_corpus_of_88000_SMS_88milSMS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_corpus_of_88000_SMS_88milSMS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">French corpus of 88,000 SMS (88milSMS)</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/88milsms-french-text-message-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_parliamentary_debates_ParlaMint_2.1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_parliamentary_debates_ParlaMint_2.1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">French parliamentary debates (ParlaMint 2.1)</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_parliamentary_debates_ParlaMint_2.1_CoNLL_format -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#French_parliamentary_debates_ParlaMint_2.1_CoNLL_format">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">French parliamentary debates (ParlaMint 2.1, CoNLL format)</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/parlamint-corpora-of-parliamentary-debates/</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -1867,6 +1974,16 @@
         <site_ressource>https://cloud.google.com/translate/docs/reference/api-overview</site_ressource>
         <standard_api>REST</standard_api>
         <standard_api xml:lang="en">gRPC</standard_api>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Gutenberg_French_2020 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Gutenberg_French_2020">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">Gutenberg French 2020</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/project-gutenberg-corpora/</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -2289,6 +2406,16 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OPUS2_French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OPUS2_French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">OPUS2 French</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/opus-parallel-corpora/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS">
@@ -2344,6 +2471,36 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenAI -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenAI">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenSubtitles_2018_French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenSubtitles_2018_French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">OpenSubtitles 2018 - French</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/opensubtitles-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenWebText -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenWebText">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-base"/>
+        <description_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">an opensource recreation of the WebText dataset used to train GPT-2</description_ressource>
+        <nom_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Open Web Text</nom_ressource>
+        <site_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://github.com/jcpeterson/openwebtext</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#POStagging -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#POStagging"/>
@@ -2377,6 +2534,16 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#RapCor1292_Francophone_rap_songs -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#RapCor1292_Francophone_rap_songs">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">RapCor1292 - Francophone rap songs</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/rapcor-french-rap-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#SQL -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#SQL">
@@ -2393,6 +2560,67 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Stories -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Stories">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-base"/>
+        <description_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a dataset containing a subset of CommonCrawl data filtered to match the story-like style of Winograd schemas</description_ressource>
+        <site_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://arxiv.org/abs/1806.02847</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#The_Digital_Parisian_Stage_Corpus -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#The_Digital_Parisian_Stage_Corpus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">The Digital Parisian Stage Corpus</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/corpus-of-theatrical-texts-from-paris/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2014_2016_French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2014_2016_French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2014-2016 French</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2014_2021_French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2014_2021_French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2014-2021 French</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2021_03_French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2021_03_French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2021-03 French</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2021_04_French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Timestamped_JSI_web_corpus_2021_04_French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">Timestamped JSI web corpus 2021-04 French</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.co.uk/timestamped-french-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#TwitterAPI -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#TwitterAPI">
@@ -2402,6 +2630,37 @@
         <description_ressource xml:lang="fr">API pour récuperer des posts sur Twitter ainsi que pour réagir aux posts et publier automatiquement</description_ressource>
         <nom_ressource xml:lang="en">Twitter API</nom_ressource>
         <site_ressource>https://developer.twitter.com/en/docs/twitter-api</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#United_Nations_Parallel_Corpus_French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#United_Nations_Parallel_Corpus_French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <nom_ressource xml:lang="en">United Nations Parallel Corpus – French</nom_ressource>
+        <site_ressource xml:lang="en">https://www.sketchengine.eu/united-nations-parallel-corpus/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#WikipediaDump -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#WikipediaDump">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-base-cased"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-base-uncased"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-cased"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-cased-whole-word-masking"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-uncased"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-uncased-whole-word-masking"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-base"/>
+        <utilisé_par_l_outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-large"/>
+        <utilisé_par_l_outil rdf:resource="https://huggingface.co/bert-base-multilingual-cased"/>
+        <description_ressource xml:lang="en">Wikipedia dataset containing cleaned articles of all languages. The datasets are built from the Wikipedia dump (https://dumps.wikimedia.org/) with one split per language. Each example contains the content of one full Wikipedia article with cleaning to strip markdown and unwanted sections (references, etc.).</description_ressource>
+        <nom_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wikipedia Dumps</nom_ressource>
+        <site_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://dumps.wikimedia.org/</site_ressource>
+        <site_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://huggingface.co/datasets/wikipedia</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -2644,6 +2903,170 @@ Decision trees are commonly used in operations research, specifically in decisio
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-base-cased -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-base-cased">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué"/>
+        <description_ressource xml:lang="en">BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of publicly available data) with an automatic process to generate inputs and labels from those texts. More precisely, it was pretrained with two objectives:
+
+Masked language modeling (MLM): taking a sentence, the model randomly masks 15% of the words in the input then run the entire masked sentence through the model and has to predict the masked words. This is different from traditional recurrent neural networks (RNNs) that usually see the words one after the other, or from autoregressive models like GPT which internally mask the future tokens. It allows the model to learn a bidirectional representation of the sentence.
+Next sentence prediction (NSP): the models concatenates two masked sentences as inputs during pretraining. Sometimes they correspond to sentences that were next to each other in the original text, sometimes not. The model then has to predict if the two sentences were following each other or not.
+This way, the model learns an inner representation of the English language that can then be used to extract features useful for downstream tasks: if you have a dataset of labeled sentences for instance, you can train a standard classifier using the features produced by the BERT model as inputs.</description_ressource>
+        <nom_ressource xml:lang="en">BERT base model (cased)</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/bert-base-cased</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-base-chinese -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-base-chinese">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#mandarin"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué"/>
+        <description_ressource xml:lang="en">This model has been pre-trained for Chinese, training and random input masking has been applied independently to word pieces (as in the original BERT paper).
+Parent Model: See the BERT base uncased model for more information about the BERT base model.
+This model can be used for masked language modeling.
+Readers should be aware this section contains content that is disturbing, offensive, and can propagate historical and current stereotypes.</description_ressource>
+        <nom_ressource xml:lang="en">Bert-base-chinese</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/bert-base-chinese</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-base-uncased -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-base-uncased">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué"/>
+        <description_ressource xml:lang="en">BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it was pretrained on the raw texts only, with no humans labeling them in any way (which is why it can use lots of publicly available data) with an automatic process to generate inputs and labels from those texts. More precisely, it was pretrained with two objectives:
+
+Masked language modeling (MLM): taking a sentence, the model randomly masks 15% of the words in the input then run the entire masked sentence through the model and has to predict the masked words. This is different from traditional recurrent neural networks (RNNs) that usually see the words one after the other, or from autoregressive models like GPT which internally masks the future tokens. It allows the model to learn a bidirectional representation of the sentence.
+Next sentence prediction (NSP): the models concatenates two masked sentences as inputs during pretraining. Sometimes they correspond to sentences that were next to each other in the original text, sometimes not. The model then has to predict if the two sentences were following each other or not.
+This way, the model learns an inner representation of the English language that can then be used to extract features useful for downstream tasks: if you have a dataset of labeled sentences, for instance, you can train a standard classifier using the features produced by the BERT model as inputs.
+
+Model variations
+BERT has originally been released in base and large variations, for cased and uncased input text. The uncased models also strips out an accent markers.
+Chinese and multilingual uncased and cased versions followed shortly after.
+Modified preprocessing with whole word masking has replaced subpiece masking in a following work, with the release of two models.
+Other 24 smaller models are released afterward.</description_ressource>
+        <nom_ressource>BERT base model (uncased)</nom_ressource>
+        <site_ressource>https://huggingface.co/bert-base-uncased</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-cased -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-cased">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué"/>
+        <nom_ressource xml:lang="en">BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of publicly available data) with an automatic process to generate inputs and labels from those texts. More precisely, it was pretrained with two objectives:
+
+Masked language modeling (MLM): taking a sentence, the model randomly masks 15% of the words in the input then run the entire masked sentence through the model and has to predict the masked words. This is different from traditional recurrent neural networks (RNNs) that usually see the words one after the other, or from autoregressive models like GPT which internally mask the future tokens. It allows the model to learn a bidirectional representation of the sentence.
+Next sentence prediction (NSP): the models concatenates two masked sentences as inputs during pretraining. Sometimes they correspond to sentences that were next to each other in the original text, sometimes not. The model then has to predict if the two sentences were following each other or not.
+This way, the model learns an inner representation of the English language that can then be used to extract features useful for downstream tasks: if you have a dataset of labeled sentences for instance, you can train a standard classifier using the features produced by the BERT model as inputs.
+
+This model has the following configuration:
+
+24-layer
+1024 hidden dimension
+16 attention heads
+336M parameters.</nom_ressource>
+        <nom_ressource xml:lang="en">BERT large model (cased)</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/bert-large-cased</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-cased-whole-word-masking -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-cased-whole-word-masking">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué"/>
+        <description_ressource xml:lang="en">Pretrained model on English language using a masked language modeling (MLM) objective. This model is cased: it makes a difference between english and English.
+
+Differently to other BERT models, this model was trained with a new technique: Whole Word Masking. In this case, all of the tokens corresponding to a word are masked at once. The overall masking rate remains the same.
+
+The training is identical -- each masked WordPiece token is predicted independently.
+
+BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of publicly available data) with an automatic process to generate inputs and labels from those texts. More precisely, it was pretrained with two objectives:
+
+Masked language modeling (MLM): taking a sentence, the model randomly masks 15% of the words in the input then run the entire masked sentence through the model and has to predict the masked words. This is different from traditional recurrent neural networks (RNNs) that usually see the words one after the other, or from autoregressive models like GPT which internally mask the future tokens. It allows the model to learn a bidirectional representation of the sentence.
+Next sentence prediction (NSP): the models concatenates two masked sentences as inputs during pretraining. Sometimes they correspond to sentences that were next to each other in the original text, sometimes not. The model then has to predict if the two sentences were following each other or not.
+This way, the model learns an inner representation of the English language that can then be used to extract features useful for downstream tasks: if you have a dataset of labeled sentences for instance, you can train a standard classifier using the features produced by the BERT model as inputs.
+
+This model has the following configuration:
+
+24-layer
+1024 hidden dimension
+16 attention heads
+336M parameters.</description_ressource>
+        <nom_ressource xml:lang="en">BERT large model (cased) whole word masking</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/bert-large-cased-whole-word-masking</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-uncased -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-uncased">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué"/>
+        <description_ressource xml:lang="en">BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of publicly available data) with an automatic process to generate inputs and labels from those texts. More precisely, it was pretrained with two objectives:
+
+Masked language modeling (MLM): taking a sentence, the model randomly masks 15% of the words in the input then run the entire masked sentence through the model and has to predict the masked words. This is different from traditional recurrent neural networks (RNNs) that usually see the words one after the other, or from autoregressive models like GPT which internally mask the future tokens. It allows the model to learn a bidirectional representation of the sentence.
+Next sentence prediction (NSP): the models concatenates two masked sentences as inputs during pretraining. Sometimes they correspond to sentences that were next to each other in the original text, sometimes not. The model then has to predict if the two sentences were following each other or not.
+This way, the model learns an inner representation of the English language that can then be used to extract features useful for downstream tasks: if you have a dataset of labeled sentences for instance, you can train a standard classifier using the features produced by the BERT model as inputs.
+
+This model has the following configuration:
+
+24-layer
+1024 hidden dimension
+16 attention heads
+336M parameters.</description_ressource>
+        <nom_ressource xml:lang="en">BERT large model (uncased)</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/bert-large-uncased</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-uncased-whole-word-masking -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert-large-uncased-whole-word-masking">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué"/>
+        <description_ressource xml:lang="en">Pretrained model on English language using a masked language modeling (MLM) objective. This model is uncased: it does not make a difference between english and English.
+
+Differently to other BERT models, this model was trained with a new technique: Whole Word Masking. In this case, all of the tokens corresponding to a word are masked at once. The overall masking rate remains the same.
+
+The training is identical -- each masked WordPiece token is predicted independently.
+
+BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of publicly available data) with an automatic process to generate inputs and labels from those texts. More precisely, it was pretrained with two objectives:
+
+Masked language modeling (MLM): taking a sentence, the model randomly masks 15% of the words in the input then run the entire masked sentence through the model and has to predict the masked words. This is different from traditional recurrent neural networks (RNNs) that usually see the words one after the other, or from autoregressive models like GPT which internally mask the future tokens. It allows the model to learn a bidirectional representation of the sentence.
+Next sentence prediction (NSP): the models concatenates two masked sentences as inputs during pretraining. Sometimes they correspond to sentences that were next to each other in the original text, sometimes not. The model then has to predict if the two sentences were following each other or not.
+This way, the model learns an inner representation of the English language that can then be used to extract features useful for downstream tasks: if you have a dataset of labeled sentences for instance, you can train a standard classifier using the features produced by the BERT model as inputs.
+
+This model has the following configuration:
+
+24-layer
+1024 hidden dimension
+16 attention heads
+336M parameters.</description_ressource>
+        <nom_ressource xml:lang="en">BERT large model (uncased) whole word masking</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/bert-large-uncased-whole-word-masking</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bulgare -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bulgare">
@@ -2674,6 +3097,16 @@ Decision trees are commonly used in operations research, specifically in decisio
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#classification_de_séquences -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#classification_de_séquences">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche xml:lang="en">Sequence Classification</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classification</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#classification_de_texte -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#classification_de_texte">
@@ -2681,6 +3114,16 @@ Decision trees are commonly used in operations research, specifically in decisio
         <est_souvent_combinée_avec rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lemmatisation"/>
         <est_souvent_combinée_avec rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tokenisation"/>
         <nom_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classification de texte</nom_tâche>
+        <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classification</type_général_de_tâche>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#classification_de_tokens -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#classification_de_tokens">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche xml:lang="en">Classification de tokens</nom_tâche>
         <type_général_de_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Classification</type_général_de_tâche>
     </owl:NamedIndividual>
     
@@ -2852,6 +3295,66 @@ Decision trees are commonly used in operations research, specifically in decisio
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#français">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
         <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Français</nom_langue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <description_ressource xml:lang="en">Pretrained model on English language using a causal language modeling (CLM) objective.
+This model was developed by researchers at OpenAI to help us understand how the capabilities of language model capabilities scale as a function of the size of the models (by parameter count) combined with very large internet-scale datasets (WebText).
+
+Model date
+February 2019, trained on data that cuts off at the end of 2017.
+
+1.5 billion parameters: the fourth and largest GPT-2 version. We have also released 124 million, 355 million, and 774 million parameter models.</description_ressource>
+        <nom_ressource xml:lang="en">GPT-2</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/gpt2</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2-large -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2-large">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenAI"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <description_ressource xml:lang="en">GPT-2 Large is the 774M parameter version of GPT-2, a transformer-based language model created and released by OpenAI. The model is a pretrained model on English language using a causal language modeling (CLM) objective.
+
+Developed by: OpenAI, see associated research paper and GitHub repo for model developers.
+Model Type: Transformer-based language model
+Language(s): English</description_ressource>
+        <nom_ressource xml:lang="en">gpt2-large</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/gpt2-large</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2-medium -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2-medium">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenAI"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <description_ressource xml:lang="en">GPT-2 Medium is the 355M parameter version of GPT-2, a transformer-based language model created and released by OpenAI. The model is a pretrained model on English language using a causal language modeling (CLM) objective.</description_ressource>
+        <nom_ressource xml:lang="en">GPT-2 Medium</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/gpt2-medium</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2-xl -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2-xl">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OpenAI"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <nom_ressource xml:lang="en">GPT-2 XL</nom_ressource>
+        <nom_ressource xml:lang="en">GPT-2 XL is the 1.5B parameter version of GPT-2, a transformer-based language model created and released by OpenAI. The model is a pretrained model on English language using a causal language modeling (CLM) objective.</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/gpt2-xl</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -3301,6 +3804,7 @@ Available for Python and Java/C++ (LibTorch).</description_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#question-réponse">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_tâche xml:lang="en">Question Answering</nom_tâche>
     </owl:NamedIndividual>
     
 
@@ -3331,6 +3835,39 @@ Available for Python and Java/C++ (LibTorch).</description_ressource>
         <nom_ressource xml:lang="en">Rasa</nom_ressource>
         <site_ressource>https://github.com/RasaHQ/rasa-sdk</site_ressource>
         <site_ressource>https://rasa.com/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-base -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-base">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#classification_de_séquences"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#classification_de_tokens"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#question-réponse"/>
+        <description_ressource xml:lang="en">Pretrained model on English language using a masked language modeling (MLM) objective. This model is case-sensitive: it makes a difference between english and English.
+
+RoBERTa is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of publicly available data) with an automatic process to generate inputs and labels from those texts.
+
+More precisely, it was pretrained with the Masked language modeling (MLM) objective. Taking a sentence, the model randomly masks 15% of the words in the input then run the entire masked sentence through the model and has to predict the masked words. This is different from traditional recurrent neural networks (RNNs) that usually see the words one after the other, or from autoregressive models like GPT which internally mask the future tokens. It allows the model to learn a bidirectional representation of the sentence.
+
+This way, the model learns an inner representation of the English language that can then be used to extract features useful for downstream tasks: if you have a dataset of labeled sentences for instance, you can train a standard classifier using the features produced by the BERT model as inputs.
+
+You can use the raw model for masked language modeling, but it&apos;s mostly intended to be fine-tuned on a downstream task. See the model hub to look for fine-tuned versions on a task that interests you.
+
+Note that this model is primarily aimed at being fine-tuned on tasks that use the whole sentence (potentially masked) to make decisions, such as sequence classification, token classification or question answering. For tasks such as text generation you should look at model like GPT2.</description_ressource>
+        <nom_ressource xml:lang="en">RoBERTa base model</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/roberta-base</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-large -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta-large">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
     </owl:NamedIndividual>
     
 
@@ -3693,6 +4230,25 @@ Random decision forests correct for decision trees&apos; habit of overfitting to
         <nom_ressource xml:lang="en">random forest classifier</nom_ressource>
         <site_ressource xml:lang="en">https://en.wikipedia.org/wiki/Random_forest</site_ressource>
         <site_ressource xml:lang="fr">https://fr.wikipedia.org/wiki/For%C3%AAt_d%27arbres_d%C3%A9cisionnels</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://huggingface.co/bert-base-multilingual-cased -->
+
+    <owl:NamedIndividual rdf:about="https://huggingface.co/bert-base-multilingual-cased">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
+        <approprié_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modélisation_de_langage_masqué"/>
+        <description_ressource xml:lang="en">Pretrained model on the top 104 languages with the largest Wikipedia using a masked language modeling (MLM) objective. 
+
+BERT is a transformers model pretrained on a large corpus of multilingual data in a self-supervised fashion. This means it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of publicly available data) with an automatic process to generate inputs and labels from those texts. More precisely, it was pretrained with two objectives:
+
+Masked language modeling (MLM): taking a sentence, the model randomly masks 15% of the words in the input then run the entire masked sentence through the model and has to predict the masked words. This is different from traditional recurrent neural networks (RNNs) that usually see the words one after the other, or from autoregressive models like GPT which internally mask the future tokens. It allows the model to learn a bidirectional representation of the sentence.
+Next sentence prediction (NSP): the models concatenates two masked sentences as inputs during pretraining. Sometimes they correspond to sentences that were next to each other in the original text, sometimes not. The model then has to predict if the two sentences were following each other or not.
+This way, the model learns an inner representation of the languages in the training set that can then be used to extract features useful for downstream tasks: if you have a dataset of labeled sentences for instance, you can train a standard classifier using the features produced by the BERT model as inputs.</description_ressource>
+        <nom_ressource xml:lang="en">BERT multilingual base model (cased)</nom_ressource>
+        <site_ressource xml:lang="en">https://huggingface.co/bert-base-multilingual-cased</site_ressource>
     </owl:NamedIndividual>
 </rdf:RDF>
 
