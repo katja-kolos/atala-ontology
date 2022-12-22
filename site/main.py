@@ -1,10 +1,8 @@
-from fastapi import FastAPI, Form, Request, Depends
+from fastapi import FastAPI, Request
 from fastapi.responses import HTMLResponse
 from fastapi.templating import Jinja2Templates
 from fastapi.staticfiles import StaticFiles
-
-from pydantic.dataclasses import dataclass
-from typing import List
+from fastapi.encoders import jsonable_encoder
 
 import json
 from owlready2 import get_ontology
@@ -37,25 +35,18 @@ for x in onto['ressource'].subclasses():
         resources.append(format_name(x.name))
 resources.append("Autre")
 
+languages = [format_name(y) for x in onto['langue'].instances() for y in x.nom_langue] + ["Autre"]
+licenses = [format_name(y) for x in onto['licence'].instances() for y in x.nom_licence]
+programming_language = [format_name(y) for x in onto['langage_de_programmation'].instances() for y in x.nom_langage_de_programmation] + ["Autre"]
+os_distributions = [format_name(y) for x in onto['OS'].instances() for y in x.nom_OS_distributon] + ["Autre"]
+
+
 # ------- Mounting App ------- #
 
 app = FastAPI()
 
 templates = Jinja2Templates(directory="templates")
 app.mount("/static", StaticFiles(directory="static"), name="static")
-
-@dataclass
-class SimpleForm:
-    name: str = Form()
-    email: str = Form()
-    personal_website: str = Form()
-    resource_name: str = Form()
-    resource_website: str = Form()
-    resource_type: List[str] = Form()
-    resource_description: str = Form()
-    general_task: List[str] = Form()
-    specific_task: List[str] = Form()
-    task_description: str = Form()
 
 # ------- GET methods ------- #
 
@@ -73,7 +64,10 @@ async def read_item(request: Request):
 async def read_item(request: Request):
     return templates.TemplateResponse(
         "form.html.jinja", {"request": request, "resources": resources, 
-                            "tasks" : tasks, "task_types" : task_types})
+                            "tasks" : tasks, "task_types" : task_types,
+                            "languages" : languages, "licenses" : licenses,
+                            "programming_language" : programming_language, "os_distributions" : os_distributions
+                            })
 
 @app.get("/form-1", response_class=HTMLResponse)
 async def read_item(request: Request):
@@ -93,11 +87,11 @@ async def read_item(request: Request):
 # ------- POST methods ------- #
 
 @app.post("/form-1", response_class=HTMLResponse)
-async def read_message(request: Request, data: SimpleForm = Depends()):
-    dict_data = vars(data)
-    del dict_data['__pydantic_initialised__']
-    jsn = json.dumps(dict_data, indent=4, ensure_ascii=False)
-    github_link = get_github_link(jsn, data.resource_name)
+async def read_message(request: Request):
+    res = await request.form()
+    data = jsonable_encoder(res)
+    jsn = json.dumps(data, indent=4, ensure_ascii=False)
+    github_link = get_github_link(jsn, data["resource_name"])
     return templates.TemplateResponse(  
-        "form-1.html.jinja", {"request": request, "data": data, "github_link": github_link})
+        "form-1.html.jinja", {"request": request, "data" : data, "github_link": github_link})
 
