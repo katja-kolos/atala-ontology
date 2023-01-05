@@ -1,18 +1,23 @@
-from fastapi import FastAPI, Form, Request, Depends
+from fastapi import FastAPI, Request
 from fastapi.responses import HTMLResponse
 from fastapi.templating import Jinja2Templates
 from fastapi.staticfiles import StaticFiles
 
-from pydantic.dataclasses import dataclass
-from pydantic import BaseModel
-from typing import List
+from fastapi.encoders import jsonable_encoder
 
 import json
 from owlready2 import get_ontology, World
 
 import urllib.parse
 
-### add resource functions
+# ------- Load & Auxiliary Functions ------- #
+
+# Getting the prod version of the ontology ready
+w = World()
+onto = w.get_ontology("https://gitlab.com/ekolosok/atala-ontology/-/raw/main/ontology.owl").load() #notre gitlab main .owl
+
+
+### 'add resource' functions
 
 def format_name(text : str):
     return text[0].upper() + text[1:].replace('_', ' ')
@@ -22,9 +27,6 @@ def get_github_link(s, resource_name, ):
     filename = resource_name + ".json"
     github_link = "https://github.com/santiagohy/test/new/dev/resources/new?value=" + encoded_file + "&filename=" + filename
     return github_link
-
-# Load ontology
-onto = get_ontology("../ontology.owl").load()
 
 # Getting data
 tasks = [format_name(y) for x in onto['tâche'].instances() for y in x.nom_tâche] + ["Autre"] #format_name(y)?
@@ -38,13 +40,13 @@ for x in onto['ressource'].subclasses():
     else:
         resources.append(format_name(x.name))
 resources.append("Autre")
+languages = [format_name(y) for x in onto['langue'].instances() for y in x.nom_langue] + ["Autre"]
+licenses = [format_name(y) for x in onto['licence'].instances() for y in x.nom_licence]
+programming_language = [format_name(y) for x in onto['langage_de_programmation'].instances() for y in x.nom_langage_de_programmation] + ["Autre"]
+os_distributions = [format_name(y) for x in onto['OS'].instances() for y in x.nom_OS_distributon] + ["Autre"]
 
-### explore functions
 
-# Getting the prod version of the ontology ready
-w = World()
-w.get_ontology("https://gitlab.com/ekolosok/atala-ontology/-/raw/main/ontology.owl").load() #notre gitlab main .owl
-g = w.as_rdflib_graph()
+### 'explore' functions
 
 def parse_query(query, filters, base="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology"):
     select_x_where, conditions = query.strip().strip('}').split('{')
@@ -85,6 +87,7 @@ def get_tools(query, filters):
         tools.append(get_tool_info(x[0]))
     return tools
 
+
 # ------- Mounting App ------- #
 
 app = FastAPI()
@@ -92,29 +95,6 @@ app = FastAPI()
 templates = Jinja2Templates(directory="templates")
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
-@dataclass
-class SimpleForm:
-    name: str = Form()
-    email: str = Form()
-    personal_website: str = Form()
-    resource_name: str = Form()
-    resource_website: str = Form()
-    resource_type: List[str] = Form()
-    resource_description: str = Form()
-    general_task: List[str] = Form()
-    specific_task: List[str] = Form()
-    task_description: str = Form()
-
-@dataclass
-class ExploreQuery:
-    sparql_query: str = Form()
-
-class ExploreQuery2(BaseModel):
-    sparql_query: str
-    # filters_task_types: list
-    # filters_tasks: list
-    # filters_resource_types: list
-    #nlquery: str 
 
 # ------- GET methods ------- #
 
@@ -137,7 +117,10 @@ async def read_item(request: Request):
 async def read_item(request: Request):
     return templates.TemplateResponse(
         "form.html.jinja", {"request": request, "resources": resources, 
-                            "tasks" : tasks, "task_types" : task_types})
+                            "tasks" : tasks, "task_types" : task_types,
+                            "languages" : languages, "licenses" : licenses,
+                            "programming_language" : programming_language, "os_distributions" : os_distributions
+                            })
 
 @app.get("/form-1", response_class=HTMLResponse) #what is this one for?
 async def read_item(request: Request):
@@ -154,31 +137,26 @@ async def read_item(request: Request):
     return templates.TemplateResponse(
         "about-atala.html", {"request": request})
 
+
 # ------- POST methods ------- #
 
 @app.post("/form-1", response_class=HTMLResponse)
-async def read_message(request: Request, data: SimpleForm = Depends()): #Depends() --?
-    dict_data = vars(data)
-    del dict_data['__pydantic_initialised__'] #--?
-    jsn = json.dumps(dict_data, indent=4, ensure_ascii=False)
-    github_link = get_github_link(jsn, data.resource_name)
+async def read_message(request: Request):
+    res = await request.form()
+    data = jsonable_encoder(res)
+    jsn = json.dumps(data, indent=4, ensure_ascii=False)
+    github_link = get_github_link(jsn, data["resource_name"])
     return templates.TemplateResponse(  
-        "form-1.html.jinja", {"request": request, "data": data, "github_link": github_link})
+        "form-1.html.jinja", {"request": request, "data" : data, "github_link": github_link})
 
 @app.post("/explore", response_class=HTMLResponse)
-async def process_explore_query(request: Request, data: ExploreQuery = Depends()):
-    print ("Explore POST request")
-    dict_data = vars(data)
-    del dict_data['__pydantic_initialised__']
-
-    sparql_query = data.sparql_query
+async def process_explore_query(request: Request):
+    res = await request.form()
+    data = jsonable_encoder(res)
+    sparql_query = data["sparql_query"]
     # filters = data.filters_resource_types #add other filters
-
     tools = get_tools(sparql_query, filters=[])
     return templates.TemplateResponse(
         "explore.html", {"request": request, "resources": resources, 
                          "tasks" : tasks, "task_types" : task_types, 
                          "tools": tools, "query": sparql_query})
-
-
-

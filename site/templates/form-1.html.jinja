@@ -39,16 +39,9 @@
                 <div class="row justify-content-center">
                     <div class="col-md-10 feature-box"><i class="icon-star icon"></i>
                         <h4>Verifiez l'information</h4>
-                        <p>name : {{data.name.split(",")}}</p>
-                        <p>email : {{data.email.split(",")}}</p>
-                        <p>personal_website : {{data.personal_website.split(",")}}</p>
-                        <p>resource_name : {{data.resource_name}}</p>
-                        <p>resource_website : {{data.resource_website}}</p>
-                        <p>resource_type : {{data.resource_type|join(", ")}}</p>
-                        <p>resource_description : {{data.resource_description}}</p>
-                        <p>general_task : {{data.general_task|join(", ")}}</p>
-                        <p>specific_task : {{data.specific_task|join(", ")}}</p>
-                        <p>task_description : {{data.task_description}}</p>
+                        {% for k, v in data.items() %}
+                        <p>{{k}} : {{v}}</p>
+                        {% endfor %}
                         <p>Sinon, <a href="javascript:history.back()">Go Back</a></p>
                     </div>
                     <div class="col-md-10 feature-box"><i class="icon-pencil icon"></i>

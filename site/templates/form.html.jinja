@@ -11,6 +11,9 @@
     <link rel="stylesheet" href="static/assets/fonts/simple-line-icons.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.css">
     <link rel="stylesheet" href="static/assets/css/vanilla-zoom.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.1.js"
+        integrity="sha256-3zlB5s2uwoUzrXK3BT7AX3FyvojsraNFxCc2vC/7pNI=" crossorigin="anonymous"></script>
+
     <style>
         .clean-block.clean-form form {
             max-width: 800px
@@ -59,6 +62,11 @@
                                 aria-controls="resource-tab-pane" aria-selected="true">Ressource</button>
                         </li>
                         <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="feature-tab" data-bs-toggle="tab"
+                                data-bs-target="#feature-tab-pane" type="button" role="tab"
+                                aria-controls="feature-tab-pane" aria-selected="true">Caractéristiques</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
                             <button class="nav-link" id="task-tab" data-bs-toggle="tab" data-bs-target="#task-tab-pane"
                                 type="button" role="tab" aria-controls="task-tab-pane"
                                 aria-selected="true">Tâches</button>
@@ -70,42 +78,15 @@
                         <div class="tab-pane fade show active" id="author-tab-pane" role="tabpanel"
                             aria-labelledby="author-tab" tabindex="0">
 
-                            <div class="row g-3">
-
-                                <h4 class="mt-5">À propos de l'auteur*</h4>
-                                <div class="col-sm-12">
-                                    <label for="name" class="form-label">Prénom et nom</label>
-                                    <input type="text" class="form-control" id="name" name="name"
-                                        placeholder="John Smith, Pierre Dubois" multiple required>
-                                    <div class="invalid-feedback">
-                                        Valid last name is required.
-                                    </div>
-                                </div>
-
-                                <div class="col-sm-12">
-                                    <label for="email" class="form-label">Email (Optionnel)</span></label>
-                                    <input type="email" class="form-control" id="email" name="email"
-                                        placeholder="vous@exemple.com, vous2@exemple.com" multiple />
-                                    <div class="invalid-feedback">
-                                        Please enter a valid email.
-                                    </div>
-                                </div>
-
-                                <div class="col-sm-12">
-                                    <label for="personal_website" class="form-label">Github ou site
-                                        personnel (Optionnel)</label>
-                                    <input type="url" class="form-control" id="personal_website" name="personal_website"
-                                        placeholder="https://exemple.com/vous, https://exemple.com/vous2" multiple>
-                                    <div class="invalid-feedback">
-                                        Valid website is required.
-                                    </div>
-                                </div>
+                            <div class="form-group inputField" id="inputField">
+                                <!-- Dynamic element will be cloned here -->
                             </div>
-                            <p><small>*Si nécessaire, séparez les noms, les adresses électroniques ou les
-                                    sites personnels par des virgules.
-                                </small></p>
-
+                            <div class="col-md-6">
+                                <button class="btn btn-outline-success add-one mt-5" type="button"> + Ajouter un
+                                    auteur</button>
+                            </div>
                         </div>
+
                         <!---- TAB 2 ---->
                         <div class="tab-pane fade" id="resource-tab-pane" role="tabpanel" aria-labelledby="resource-tab"
                             tabindex=" 0">
@@ -113,7 +94,7 @@
                                 <h4 class="mt-5">Ressource</h4>
 
                                 <div class="col-sm-6">
-                                    <label for="resource_name" class="form-label">Nom</label>
+                                    <label for="resource_name" class="form-label">Nom*</label>
                                     <input type="text" class="form-control" id="resource_name" name="resource_name"
                                         placeholder="" required>
                                     <div class="invalid-feedback">
@@ -122,7 +103,7 @@
                                 </div>
 
                                 <div class="col-sm-6">
-                                    <label for="resource_website" class="form-label">Site</label>
+                                    <label for="resource_website" class="form-label">Site*</label>
                                     <input type="url" class="form-control" id="resource_website" name="resource_website"
                                         placeholder="https://exemple.com" value="" required>
                                     <div class="invalid-feedback">
@@ -144,7 +125,8 @@
                                 </div>
 
                                 <div class="col-sm-6">
-                                    <label for="resource_description" class="form-label">Description</label>
+                                    <label for="resource_description" class="form-label">Description de la
+                                        ressource</label>
                                     <textarea class="form-control" id="resource_description" name="resource_description"
                                         rows="4" placeholder="Brève description" required></textarea>
                                 </div>
@@ -152,6 +134,68 @@
                             <p><small>*Plusieurs réponses sont possibles</small></p>
                         </div>
                         <!---- TAB 3 ---->
+                        <div class="tab-pane fade" id="feature-tab-pane" role="tabpanel" aria-labelledby="feature-tab"
+                            tabindex=" 0">
+                            <div class="row g-3">
+                                <h4 class="mt-5">Caractéristiques</h4>
+
+                                <div class="col-sm-6">
+                                    <label class="form-label" for="license">Licence(s)*</label>
+                                    <select class="form-select" id="license" name="license" multiple
+                                        aria-label="multiple select example" size="4" required>
+                                        {% for l in licenses%}
+                                        <option> {{ l }} </option>
+                                        {% endfor %}
+                                    </select>
+                                    <div class=" invalid-feedback">
+                                        Please select at least one valid type.
+                                    </div>
+                                </div>
+
+                                <div class="col-sm-6">
+                                    <label class="form-label" for="language">Langue(s) compatible(s)</label>
+                                    <select class="form-select" id="language" name="language" multiple
+                                        aria-label="multiple select example" size="4">
+                                        {% for l in languages %}
+                                        <option> {{ l }} </option>
+                                        {% endfor %}
+                                    </select>
+                                    <div class=" invalid-feedback">
+                                        Please select at least one valid type.
+                                    </div>
+                                </div>
+
+                                <div class="col-sm-6">
+                                    <label class="form-label" for="programming_language">Langage(s) de
+                                        programmation</label>
+                                    <select class="form-select" id="programming_language" name="programming_language"
+                                        multiple aria-label="multiple select example" size="4">
+                                        {% for p in programming_language %}
+                                        <option> {{ p }} </option>
+                                        {% endfor %}
+                                    </select>
+                                    <div class=" invalid-feedback">
+                                        Please select at least one valid type.
+                                    </div>
+                                </div>
+
+                                <div class="col-sm-6">
+                                    <label class="form-label" for="os_distribution">Système(s) d'exploitation
+                                        compatible(s)</label>
+                                    <select class="form-select" id="os_distribution" name="os_distribution" multiple
+                                        aria-label="multiple select example" size="4">
+                                        {% for o in os_distributions %}
+                                        <option> {{ o }} </option>
+                                        {% endfor %}
+                                    </select>
+                                    <div class=" invalid-feedback">
+                                        Please select at least one valid type.
+                                    </div>
+                                </div>
+                            </div>
+                            <p><small>*Plusieurs réponses sont possibles</small></p>
+                        </div>
+                        <!---- TAB 4 ---->
                         <div class="tab-pane fade" id="task-tab-pane" role="tabpanel" aria-labelledby="task-tab"
                             tabindex="0">
                             <div class="row g-3">
@@ -159,8 +203,8 @@
                                 <h4 class="mt-5">Tâche(s) realisée(s)</h4>
 
                                 <div class="col-sm-6">
-                                    <label class="form-label" for="general_task">Tâche générale*</label>
-                                    <select class="form-select" id="general_task" name="general_task" multiple
+                                    <label class="form-label" for="task_general">Tâche générale*</label>
+                                    <select class="form-select" id="task_general" name="task_general" multiple
                                         aria-label="multiple select example" size="4" required>
                                         {% for t in task_types %}
                                         <option> {{ t }} </option>
@@ -185,7 +229,8 @@
                                 </div>
 
                                 <div class="">
-                                    <label for="task_description" class="form-label">Description (Si vous avez
+                                    <label for="task_description" class="form-label">Description de la tâche (Si vous
+                                        avez
                                         choissi l'option « Autre »)</label>
                                     <textarea class="form-control" id="task_description" name="task_description"
                                         rows=" 2"></textarea>
@@ -194,7 +239,7 @@
                             <p><small>*Plusieurs réponses sont possibles</small></p>
                         </div>
                         <div class="d-grid gap-2 col-2 mx-auto mt-4">
-                            <button class="w-100 btn btn-primary" type="submit">
+                            <button class="w-100 btn btn-primary" type="submit" onclick="submitForm()">
                                 Submit
                             </button>
                         </div>
@@ -202,8 +247,9 @@
                 </form>
             </div>
         </section>
+
     </main>
-    <footer class="page-footer dark">
+    <footer class=" page-footer dark">
         <div class="container">
             <div class="row">
                 <div class="col-sm-3">
@@ -249,6 +295,60 @@
     <script src="static/assets/js/vanilla-zoom.js"></script>
     <script src="static/assets/js/theme.js"></script>
     <script src="static/form-validation.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.1.js"
+        integrity="sha256-3zlB5s2uwoUzrXK3BT7AX3FyvojsraNFxCc2vC/7pNI=" crossorigin="anonymous"></script>
+    <script type="application/javascript">
+        $(document).ready(function () {
+            var n = 0;
+            $('.add-one').click(function (e) {
+                e.preventDefault()
+                n += 1
+                $('.inputField').append(`
+                            <div class="form-group row g-3">
+                                <div class="row">
+                                    <div class="col-sm">
+                                        <h4 class="mt-5">Auteur</h4>
+                                    </div>
+                                    <div class="col-sm"><button class="btn btn-outline-danger remove-one mt-5">Remove
+                                            auteur</button></div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="name" class="form-label">Prénom (Optionnel)</label>
+                                    <input type="text" class="form-control" name="author${n}-name" placeholder="Pierre">
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="name" class="form-label">Nom</label>
+                                    <input type="text" class="form-control" name="author${n}-lastname" placeholder="Dubois"
+                                        required>
+                                    <div class="invalid-feedback">
+                                        Valid last name is required.
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="email" class="form-label">Email (Optionnel)</span></label>
+                                    <input type="email" class="form-control" name="author${n}-email"
+                                        placeholder="vous@exemple.com" />
+                                </div>
+
+                                <div class="col-sm-6">
+                                    <label for="personal_website" class="form-label">Github ou site
+                                        personnel (Optionnel)</label>
+                                    <input type="url" class="form-control" name="author${n}-personal_website"
+                                        placeholder="https://exemple.com/vous">
+                                </div>
+                            </div>`);
+                add_remove();
+            });
+            function add_remove() {
+                $('.remove-one').off();
+                $('.remove-one').click(function (e) {
+                    e.preventDefault();
+                    console.log("click");
+                    $(this).closest('.form-group').remove();
+                });
+            }
+        });
+    </script>
 </body>
 
 </html>
