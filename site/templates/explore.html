@@ -4,20 +4,34 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <title>ATALA's ontology</title>
+    <title>ATALA Ontology</title>
     <link rel="stylesheet" href="static/assets/bootstrap/css/bootstrap.min.css">
+    <link rel="shortcut icon" href="https://www.atala.org/sites/default/themes/atala_theme/images/logo.png" type="image/vnd.microsoft.icon">
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i,600,600i&amp;display=swap">
     <link rel="stylesheet" href="static/assets/fonts/simple-line-icons.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.css">
     <link rel="stylesheet" href="static/assets/css/vanilla-zoom.min.css">
+    <!-- ql syntax highlighter: -->
+<!--     <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/default.min.css">
+    <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script> -->
 </head>
 
 <body>
     <nav class="navbar navbar-light navbar-expand-lg fixed-top bg-white clean-navbar">
-        <div class="container"><a class="navbar-brand logo" href="index">ATALA</a><button data-bs-toggle="collapse"
-                class="navbar-toggler" data-bs-target="#navcol-1"><span class="visually-hidden">Toggle
-                    navigation</span><span class="navbar-toggler-icon"></span></button>
+        <div class="container">
+            <!-- <a class="navbar-brand logo" href="index"> -->
+            <div>
+                <p style="float: left; margin-right: 10px;"><img src="https://www.atala.org/sites/default/themes/atala_theme/images/logo.png" alt="Atala" style="height:40px;"></p>
+                <p style="float: left;"><a href="https://www.atala.org/accueil" class="navbar-brand logo" style="float: left; margin-right: 10px;">ATALA</a></p>
+               <!--  ATALA -->
+            </div>
+            <!-- </a> -->
+            <button data-bs-toggle="collapse" class="navbar-toggler" data-bs-target="#navcol-1">
+                <span class="visually-hidden">Toggle navigation</span>
+                <span class="navbar-toggler-icon"></span>
+            </button>
             <div class="collapse navbar-collapse" id="navcol-1">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="index">Home</a></li>
@@ -30,37 +44,153 @@
         </div>
     </nav>
     <main class="page">
-        <section class="clean-block features">
+        <!-- <section class="clean-block float-start"> -->
+        <section class="clean-block clean-form dark" style="height: 70rem; overflow: scroll;"> 
             <div class="container">
                 <div class="block-heading">
-                    <h2 class="text-info">Features</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quam urna, dignissim nec auctor in,
-                        mattis vitae leo.</p>
+                    <h2 class="text-info">Interface de requêtes</h2>
+                    <p>Find resources by formulating your information need as a SPARQL query. </p>
                 </div>
-                <div class="row justify-content-center">
-                    <div class="col-md-5 feature-box"><i class="icon-star icon"></i>
-                        <h4>Bootstrap 5</h4>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quam urna, dignissim nec auctor
-                            in, mattis vitae leo.</p>
+                <div id="explore-input" style="float:left; width: 33%;">
+                    <form method="post" action="explore" class="need-validation" novalidate>
+                        <ul class="nav nav-pills justify-content-center" id="exploreTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="query-tab" data-bs-toggle="tab" data-bs-target="#query-tab-pane" type="button" role="tab" aria-controls="query-tab-pane" aria-selected="true">
+                                    Requête
+                                </button>
+                            </li>
+                            <!-- <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="filter-tab" data-bs-toggle="tab" data-bs-target="#filter-tab-pane" type="button" role="tab" aria-controls="filter-tab-pane" aria-selected="false" tabindex="-1">
+                                    Filtres
+                                </button>
+                            </li> -->
+                        </ul>
+                        <div class="tab-content" id="exploreTabContent">
+                            <!-- TAB 1 (Query) -->
+                            <div class="tab-pane fade show active" role="tabpanel" aria-labelledby="query-tab" tabindex="0" id="query-tab-pane">
+                                <div class="row g-3">
+                                    <!-- <h4 class="mt-5"> -->
+                                    <!-- <h4>
+                                        <i class="icon-eyeglass icon"></i>
+                                        Formulate your query*
+                                    </h4> -->
+                                    <!-- <textarea placeholder="Insert your SPARQL Query here"></textarea> -->
+                                    <div class="col-sm-12">
+                                        <label for="sparql-query" class="form-label">Une requête dans le langage SPARQL*</label>
+                                        <textarea type="text" class="form-control" id="sparql-query" name="sparql_query" placeholder="The server looks to be down." rows="10">{{ query }}</textarea>
+<!-- <pre><code>
+<textarea type="text" class="form-control" id="sparql-query" name="sparql_query" placeholder="Insert your SPARQL Query here" rows="10">
+SELECT ?tool WHERE {?tool utilisé_dans_le_langage Python_3}
+</textarea>
+</code></pre>
+ -->                                        <!-- <button>Submit</button> -->
+                                        <div class="invalid-feedback">
+                                            Invalid SPARQL query.
+                                        </div>
+                                    </div>
+                                    <p>
+                                        <small>
+                                            *Natural Language queries are not supported in the current version of the interface.
+                                        </small>
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- TAB 2 (Filters) -->
+                            <!-- <div class="tab-pane fade" role="tabpanel" aria-labelledby="filter-tab" tabindex="0" id="filter-tab-pane">
+                                <div class="row g-3">
+                                    <label for="filters-for-query-task-types" class="form-label">Generic Task Types</label>     
+                                    <select id="filters-for-query-task-types" name="filters_task_types" class="form-select" multiple data-mdb-placeholder="Search in Ontology Subclasses: Task Types" multiple>
+                                        {% for t in task_types %}
+                                        <option> {{ t }} </option>
+                                        {% endfor %}
+                                    </select>
+                                    <label for="filters-for-query-tasks" class="form-label">Precise Tasks</label> 
+                                    <select id="filters-for-query-tasks" name="filters_tasks" class="form-select" multiple data-mdb-placeholder="Search in Ontology Subclasses: Tasks" multiple>
+                                        {% for t in tasks %}
+                                        <option> {{ t }} </option>
+                                        {% endfor %}
+                                    </select>
+                                    <label for="filters-for-query-resources" class="form-label">Resource Types</label> 
+                                    <select id="filters-for-query-resources" name="filters_resource_types" class="form-select" multiple data-mdb-placeholder="Search in Ontology Subclasses: Resource Types" multiple>
+                                        {% for t in resources %}
+                                        <option> {{ t }} </option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+                            </div> -->
+                            <div class="d-grid gap-2 col-2 mx-auto mt-4" id="submit-explore">
+                                <button class="w-100 btn btn-primary" type="submit">
+                                    Submit
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+               <!--  <div class="row justify-content-center">
+                    <div class="col-md-3 feature-box">
+                            <i class="icon-info icon"></i>
+                            <h4>About SPARQL</h4>
+                            <a href="https://www.w3.org/TR/rdf-sparql-query/">How to make SPARQL Queries. Examples and documentation</a>
                     </div>
-                    <div class="col-md-5 feature-box"><i class="icon-pencil icon"></i>
-                        <h4>Customizable</h4>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quam urna, dignissim nec auctor
-                            in, mattis vitae leo.</p>
+                </div> -->
+                </div>
+                <div id="explore-results" style="float:right; width: 67%;">
+                    <div class="col-md-12 feature-box">
+                        <i class="icon-refresh icon"></i>
+                        <h4>Results</h4>
+                        <!-- <div class="clean-product-item"> -->
+                        <div>
+                            <p class="">A table with the results. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est. </p>
+                            <table class="table-light table-bordered table-striped table-primary table-responsive">
+                                <thead>
+                                <tr>
+                                    <td>Tool Name</td>
+                                    <td>Tool Type</td>
+                                    <td>License</td>
+                                    <td>Further Details</td>
+                                </tr>
+                                </thead>
+<!--                                 {% for r in resources %}
+                                        <tr> 
+                                         <td></td>   
+                                         <td>{{ r }}</td>
+                                        </tr>
+                                {% endfor %} -->
+                                {% for r in tools %}
+                                        <tr> 
+                                         <td>
+                                            {% for n in r.name %}
+                                            <p>{{ n }}</p>
+                                            {% endfor %}
+                                            <br>
+                                         </td>   
+                                         <td>
+                                             {% for c in r.class %}
+                                            <p>{{ c }}</p>
+                                            {% endfor %}
+                                            <br>
+                                         </td>
+                                         <td>
+                                            {% for l in r.description.license %}
+                                            <p>{{ l }}</p>
+                                            {% endfor %}
+                                            <br>
+                                         </td>
+                                         <td>
+                                             {% for l in r.description.details %}
+                                            <p>{{ l }}</p>
+                                            {% endfor %}
+                                         </td>
+                                        </tr>
+                                {% endfor %}
+                            </table>
+                            <p>You are at the end of the results table.</p>
+                        </div>
                     </div>
-                    <div class="col-md-5 feature-box"><i class="icon-screen-smartphone icon"></i>
-                        <h4>Responsive</h4>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quam urna, dignissim nec auctor
-                            in, mattis vitae leo.</p>
-                    </div>
-                    <div class="col-md-5 feature-box"><i class="icon-refresh icon"></i>
-                        <h4>All Browser Compatibility</h4>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quam urna, dignissim nec auctor
-                            in, mattis vitae leo.</p>
-                    </div>
+                </div>
                 </div>
             </div>
         </section>
+    <!-- </section> -->
     </main>
     <footer class="page-footer dark">
         <div class="container">
