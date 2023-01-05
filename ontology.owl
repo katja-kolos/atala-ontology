@@ -1196,6 +1196,26 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BirgitHellwig -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BirgitHellwig"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BrianMacWhinney -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BrianMacWhinney"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BrigitteBigi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BrigitteBigi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#C -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#C">
@@ -1618,6 +1638,37 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Clan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Clan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel"/>
+        <op_OS rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows"/>
+        <op_OS rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS"/>
+        <op_OS rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#unix"/>
+        <op_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BrianMacWhinney"/>
+        <op_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LeonidSpektor"/>
+        <op_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#alignement_texte_parole"/>
+        <op_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#annotation"/>
+        <site_ressource>http://explorationdecorpus.corpusecrits.huma-num.fr/clan/</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Elan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Elan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel"/>
+        <op_OS rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Linux"/>
+        <op_OS rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows"/>
+        <op_OS rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macOS"/>
+        <op_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BirgitHellwig"/>
+        <op_langage_de_programmation rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Java"/>
+        <op_licence rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-3.0-only"/>
+        <site_ressource>https://archive.mpi.nl/tla/elan</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-1.0-only -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-1.0-only">
@@ -1822,6 +1873,12 @@
         <nom_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LGPLLR</nom_licence>
         <site_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/LGPLLR.html</site_licence>
     </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LeonidSpektor -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LeonidSpektor"/>
     
 
 
@@ -2206,6 +2263,15 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Protégé -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Protégé">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel"/>
+        <site_ressource>https://protege.stanford.edu</site_ressource>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Python_2 -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Python_2">
@@ -2234,6 +2300,39 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#SketchEngine">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plateforme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Sppas -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Sppas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel"/>
+        <op_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BrigitteBigi"/>
+        <op_langage_de_programmation rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Python_3"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#cantonais"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#catalan"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#coréen"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#espagnol"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#français"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#italien"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#japonais"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#mandarin"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#minnan"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#polonais"/>
+        <op_licence rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-3.0-or-later"/>
+        <op_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#alignement_texte_parole"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#TalkBank -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#TalkBank">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <op_licence rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CC-BY-NC-SA-3.0"/>
+        <site_ressource>https://www.talkbank.org</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -2319,6 +2418,14 @@
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_XP">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
         <nom_OS_distributon rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows XP</nom_OS_distributon>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#alignement_texte_parole -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#alignement_texte_parole">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
     </owl:NamedIndividual>
     
 
@@ -2422,8 +2529,16 @@ Elle permet au statisticien de résumer l&apos;information en réduisant le nomb
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+        <op_langage_de_programmation rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Python_3"/>
+        <op_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#catalan"/>
         <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Anglais</nom_langue>
     </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#annotation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#annotation"/>
     
 
 
@@ -2503,6 +2618,23 @@ Decision trees are commonly used in operations research, specifically in decisio
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#cantonais">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
         <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cantonais</nom_langue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#catalan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#catalan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#childes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#childes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
+        <site_ressource>https://childes.talkbank.org</site_ressource>
     </owl:NamedIndividual>
     
 
@@ -2938,6 +3070,14 @@ Decision trees are commonly used in operations research, specifically in decisio
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#mandarin">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
         <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mandarin</nom_langue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#minnan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#minnan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
     </owl:NamedIndividual>
     
 
@@ -3463,6 +3603,12 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langue"/>
         <nom_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ukrainien</nom_langue>
     </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#unix -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#unix"/>
     
 
 
