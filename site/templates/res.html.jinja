@@ -48,16 +48,12 @@
                         <h4>Github</h4>
                         <p>Link <a href="{{github_link}}">here</a></p>
                     </div>
+                    {% if data['resource_type'] not in linguistic_resources %}
                     <div class="col-md-10 feature-box"><i class="icon-screen-smartphone icon"></i>
-                        <h4>Responsive</h4>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quam urna, dignissim nec auctor
-                            in, mattis vitae leo.</p>
+                        <h4>Continue</h4>
+                        <a href="/form-2" class="button">Continue</a>
                     </div>
-                    <div class="col-md-10 feature-box"><i class="icon-refresh icon"></i>
-                        <h4>All Browser Compatibility</h4>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quam urna, dignissim nec auctor
-                            in, mattis vitae leo.</p>
-                    </div>
+                    {% endif %}
                 </div>
             </div>
         </section>

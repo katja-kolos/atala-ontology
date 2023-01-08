@@ -49,7 +49,7 @@
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quam urna, dignissim nec auctor in,
                         mattis vitae leo.</p>
                 </div>
-                <form action="form-1" method="post" class="needs-validation" novalidate>
+                <form action="res" method="post" class="needs-validation" novalidate>
                     <ul class="nav nav-pills justify-content-center" id="myTab" role="tablist">
                         <li class="nav-item" role="presentation">
                             <button class="nav-link active" id="author-tab" data-bs-toggle="tab"
@@ -239,9 +239,7 @@
                             <p><small>*Plusieurs réponses sont possibles</small></p>
                         </div>
                         <div class="d-grid gap-2 col-2 mx-auto mt-4">
-                            <button class="w-100 btn btn-primary" type="submit" onclick="submitForm()">
-                                Submit
-                            </button>
+                            <button class="w-100 btn btn-primary" type="submit" onclick="submitForm()">Submit</button>
                         </div>
                     </div>
                 </form>
@@ -313,11 +311,11 @@
                                             auteur</button></div>
                                 </div>
                                 <div class="col-sm-6">
-                                    <label for="name" class="form-label">Prénom (Optionnel)</label>
+                                    <label for="name" class="form-label">Prénom</label>
                                     <input type="text" class="form-control" name="author${n}-name" placeholder="Pierre">
                                 </div>
                                 <div class="col-sm-6">
-                                    <label for="name" class="form-label">Nom</label>
+                                    <label for="name" class="form-label">Nom*</label>
                                     <input type="text" class="form-control" name="author${n}-lastname" placeholder="Dubois"
                                         required>
                                     <div class="invalid-feedback">
@@ -325,14 +323,14 @@
                                     </div>
                                 </div>
                                 <div class="col-sm-6">
-                                    <label for="email" class="form-label">Email (Optionnel)</span></label>
+                                    <label for="email" class="form-label">Email</span></label>
                                     <input type="email" class="form-control" name="author${n}-email"
                                         placeholder="vous@exemple.com" />
                                 </div>
 
                                 <div class="col-sm-6">
                                     <label for="personal_website" class="form-label">Github ou site
-                                        personnel (Optionnel)</label>
+                                        personnel</label>
                                     <input type="url" class="form-control" name="author${n}-personal_website"
                                         placeholder="https://exemple.com/vous">
                                 </div>
@@ -340,6 +338,7 @@
                 add_remove();
             });
             function add_remove() {
+                n -= 1
                 $('.remove-one').off();
                 $('.remove-one').click(function (e) {
                     e.preventDefault();

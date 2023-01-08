@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>ATALA's ontology</title>
+    <link rel="stylesheet" href="static/assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i,600,600i&amp;display=swap">
+    <link rel="stylesheet" href="static/assets/fonts/simple-line-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.css">
+    <link rel="stylesheet" href="static/assets/css/vanilla-zoom.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.1.js"
+        integrity="sha256-3zlB5s2uwoUzrXK3BT7AX3FyvojsraNFxCc2vC/7pNI=" crossorigin="anonymous"></script>
+
+    <style>
+        .clean-block.clean-form form {
+            max-width: 800px
+        }
+
+        h4 {
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-light navbar-expand-lg fixed-top bg-white clean-navbar">
+        <div class="container"><a class="navbar-brand logo" href="index">ATALA</a><button data-bs-toggle="collapse"
+                class="navbar-toggler" data-bs-target="#navcol-1"><span class="visually-hidden">Toggle
+                    navigation</span><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navcol-1">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="explore">Explorer</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="form">Add resource<br></a></li>
+                    <li class="nav-item"><a class="nav-link" href="download">Download</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about-atala">About ATALA</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="page contact-us-page ">
+        <section class="clean-block clean-form dark">
+            <div class="container">
+                <div class="block-heading">
+                    <h2 class="text-info">Ajouter une ressource</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quam urna, dignissim nec auctor in,
+                        mattis vitae leo.</p>
+                </div>
+                <div>
+                    <form action="res-2" method="post" class="needs-validation" novalidate>
+                        <div>
+                            {# if data["resource_type"] == "Algorithme" #}
+                            <h4>Informations supplémentaires sur l'algorithme</h4>
+                            <p>Certaines éléments peuvent ne pas correspondre à la ressource ajoutée. Veuillez
+                                remplir ceux qui semblent s'appliquer. </p>
+
+                            <div class="col-sm-6">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" name="architecture"
+                                        id="flexCheckDefault">
+                                    <label class="form-check-label" for="flexCheckDefault">
+                                        Est-il une architecture?
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div>
+                                <select class="form-select" aria-label="Default select example">
+                                    <option selected>Type d'approche</option>
+                                    <option value="1">A base de regles</option>
+                                    <option value="2">Apprentissage Automatique</option>
+                                    <option value="3">VER</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <select class="form-select" aria-label="Default select example">
+                                    <option selected>Type d'apprentissage</option>
+                                    <option value="1">Supervisé </option>
+                                    <option value="2">Semi-supervisé</option>
+                                    <option value="3">Non supervisé</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <p>S'il est implémenté dans un outil déjà enregistré, choisissez-le. Sinon, vous pouvez
+                                    <a href="/form" target="_blank"">enregistrer l'outil</a>.
+                            </p>
+                            <select class=" form-select" aria-label="Default select example">
+                                        <option selected>Choissisez l'outil ... </option>
+                                        {% for tl in tool_idvs %}
+                                        <option>{{tl}}</option>
+                                        {% endfor %}
+                                        </select>
+                            </div>
+                            <div>
+                                <p>La tâche effectuée est souvent combinée avec ... </p>
+                                <select class="form-select" size="3" aria-label="size 3 select example">
+                                    {% for task in tasks %}
+                                    <option>{{task}}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="exampleFormControlTextarea1" class="form-label">Ajoutez comme description ce
+                                    que
+                                    vous pensez être nécessaire.</label>
+                                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                            </div>
+
+                            {# elif data["resource_type"] in tools #}
+
+                            <h4>Informations supplémentaires sur l'algorithme</h4>
+                            <p>Certaines éléments peuvent ne pas correspondre à la ressource ajoutée. Veuillez
+                                remplir ceux qui semblent s'appliquer. </p>
+
+
+                            <div class="mb-3">
+                                <label for="exampleFormControlInput1" class="form-label">Données d'entrée</label>
+                                <input type="email" class="form-control" id="exampleFormControlInput1"
+                                    placeholder="Données tabulaires, textuelles, annotées, pre-traitées, etc.">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="exampleFormControlInput1" class="form-label">Données de sortie</label>
+                                <input type="email" class="form-control" id="exampleFormControlInput1"
+                                    placeholder="Données tabulaires, textuelles, annotées, pre-traitées, etc.">
+                            </div>
+
+                            <div>
+                                <label for="exampleFormControlInput1" class="form-label">Interface</label>
+                                <select class=" form-select" aria-label="Default select example">
+                                    <option selected>Choissisez une type d'interface ... </option>
+                                    <option>GUI</option>
+                                    <option>CLI</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="exampleFormControlInput1" class="form-label">Standard de l'API</label>
+                                <input type="email" class="form-control" id="exampleFormControlInput1"
+                                    placeholder="SOAP, REST, JSON-RPC, XML-RPC, gRPC, Apache Thrift, etc.">
+                            </div>
+
+                            <div>
+                                <p>Si l'outil utilise un algorithme spécialement conçu et déjà enregistré, vous pouvez
+                                    le
+                                    choisir. Vous pouvez également <a href="/form" target="_blank"">ajouter l'algorithme</a> à la base de données.</p>
+                            <select class=" form-select" aria-label="Default select example">
+                                        <option selected>Choissisez un algorithme ... </option>
+                                        {% for al in algo_idvs %}
+                                        <option>{{al}}</option>
+                                        {% endfor %}
+                                        </select>
+                            </div>
+
+                            <div>
+                                <p>Si l'outil fais partie d'un SDK, vous pouvez les mettre en relation. Vous pouvez
+                                    également <a href="/form" target="_blank"">ajouter le SDK</a> à la base de données.</p>
+                            <select class=" form-select" aria-label="Default select example">
+                                        <option selected>Choissisez un SDK ... </option>
+                                        {% for s in sdk_idvs %}
+                                        <option>{{s}}</option>
+                                        {% endfor %}
+                                        </select>
+                            </div>
+
+                            <div>
+                                <p>La tâche effectuée est souvent combinée avec ... </p>
+                                <select class="form-select" size="3" aria-label="size 3 select example">
+                                    {% for task in tasks %}
+                                    <option>{{task}}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="exampleFormControlTextarea1" class="form-label">Ajoutez comme description ce
+                                    que
+                                    vous pensez être nécessaire.</label>
+                                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                            </div>
+
+                            {# endif #}
+
+                            <button class="w-100 btn btn-primary" type="submit">
+                                Submit
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class=" page-footer dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-3">
+                    <h5>Get started</h5>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Sign up</a></li>
+                        <li><a href="#">Downloads</a></li>
+                    </ul>
+                </div>
+                <div class="col-sm-3">
+                    <h5>About us</h5>
+                    <ul>
+                        <li><a href="#">Company Information</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="col-sm-3">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Help desk</a></li>
+                        <li><a href="#">Forums</a></li>
+                    </ul>
+                </div>
+                <div class="col-sm-3">
+                    <h5>Legal</h5>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>© 2022 Copyright Text</p>
+        </div>
+    </footer>
+    <script src="static/assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.js"></script>
+    <script src="static/assets/js/vanilla-zoom.js"></script>
+    <script src="static/assets/js/theme.js"></script>
+    <script src="static/form-validation.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.1.js"
+        integrity="sha256-3zlB5s2uwoUzrXK3BT7AX3FyvojsraNFxCc2vC/7pNI=" crossorigin="anonymous"></script>
+</body>
+
+</html>
