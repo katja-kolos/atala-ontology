@@ -168,7 +168,7 @@ async def read_message(request: Request):
     res = await request.form()
     form2_response = jsonable_encoder(res)
     # Stock form responses into the app object
-    jsn_form2 = json.dumps(form2_response, indent=4, ensure_ascii=False)
+    # jsn_form2 = json.dumps(form2_response, indent=4, ensure_ascii=False)
     form1_response = app.state.form_response
     # Json to use as issue in GitHub
     jsn_form1 = json.dumps(form1_response, indent=4, ensure_ascii=False)
