@@ -40,6 +40,13 @@ for x in onto['ressource'].subclasses():
     else:
         resources.append(format_name(x.name))
 resources.append("Autre")
+
+tools = [format_name(y.name) for x in onto.ressource.subclasses() for y in x.subclasses() if x == onto.outil]
+tool_idvs = [format_name(y.name) for x in onto.ressource.subclasses() for y in x.instances() if x == onto.outil]
+algo_idvs = [format_name(y.name) for x in onto.ressource.subclasses() for y in x.instances() if x == onto.algorithme]
+sdk_idvs = [format_name(y.name) for x in onto.outil.subclasses() for y in x.instances() if x == onto.SDK]
+
+linguistic_resources = [format_name(y.name) for x in onto.ressource.subclasses() for y in x.subclasses() if x == onto.ressource_linguistique]
 languages = [format_name(y) for x in onto['langue'].instances() for y in x.nom_langue] + ["Autre"]
 licenses = [format_name(y) for x in onto['licence'].instances() for y in x.nom_licence]
 programming_language = [format_name(y) for x in onto['langage_de_programmation'].instances() for y in x.nom_langage_de_programmation] + ["Autre"]
@@ -122,10 +129,12 @@ async def read_item(request: Request):
                             "programming_language" : programming_language, "os_distributions" : os_distributions
                             })
 
-@app.get("/form-1", response_class=HTMLResponse) #what is this one for?
+@app.get("/form-2", response_class=HTMLResponse)
 async def read_item(request: Request):
+    data = app.state.form_response
     return templates.TemplateResponse(
-        "form.html.jinja", {"request": request})
+        "form-2.html.jinja", {"request": request, "data" : data, "resources" : resources, "tool_idvs" : tool_idvs, 
+                                "tasks" : tasks, "tools" : tools, "algo_idvs" : algo_idvs, "sdk_idvs" : sdk_idvs})
 
 @app.get("/download", response_class=HTMLResponse) #what is this one for?
 async def read_item(request: Request):
@@ -140,14 +149,33 @@ async def read_item(request: Request):
 
 # ------- POST methods ------- #
 
-@app.post("/form-1", response_class=HTMLResponse)
+@app.post("/res", response_class=HTMLResponse)
 async def read_message(request: Request):
+    # Retrieve form responses
     res = await request.form()
-    data = jsonable_encoder(res)
-    jsn = json.dumps(data, indent=4, ensure_ascii=False)
-    github_link = get_github_link(jsn, data["resource_name"])
+    form_response = jsonable_encoder(res)
+    # Stock form responses into the app object
+    app.state.form_response = form_response
+    # Json to use as issue in GitHub
+    jsn = json.dumps(form_response, indent=4, ensure_ascii=False)
+    github_link = get_github_link(jsn, form_response["resource_name"])
     return templates.TemplateResponse(  
-        "form-1.html.jinja", {"request": request, "data" : data, "github_link": github_link})
+        "res.html.jinja", {"request": request, "data" : form_response, "linguistic_resources": linguistic_resources, "github_link": github_link})
+
+@app.post("/res-2", response_class=HTMLResponse)
+async def read_message(request: Request):
+    # Retrieve form responses
+    res = await request.form()
+    form2_response = jsonable_encoder(res)
+    # Stock form responses into the app object
+    jsn_form2 = json.dumps(form2_response, indent=4, ensure_ascii=False)
+    form1_response = app.state.form_response
+    # Json to use as issue in GitHub
+    jsn_form1 = json.dumps(form1_response, indent=4, ensure_ascii=False)
+    github_link = get_github_link(jsn_form1, form1_response["resource_name"])
+    return templates.TemplateResponse(  
+        "res-2.html.jinja", {"request": request, "data" : form1_response, "data2" : form2_response, 
+                            "linguistic_resources": linguistic_resources, "github_link": github_link})
 
 @app.post("/explore", response_class=HTMLResponse)
 async def process_explore_query(request: Request):
