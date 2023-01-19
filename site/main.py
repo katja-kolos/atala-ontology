@@ -74,7 +74,6 @@ def parse_query(query, filters, base="http://www.semanticweb.org/ekolosok/ontolo
         valid_query += valid_condition
     
     valid_query += '}'
-    print (valid_query)
     return valid_query
 
 def get_tool_info(tool):
@@ -132,8 +131,9 @@ async def read_item(request: Request):
 @app.get("/form-2", response_class=HTMLResponse)
 async def read_item(request: Request):
     data = app.state.form1_response
+    form2_display = app.state.form2_display
     return templates.TemplateResponse(
-        "form-2.html.jinja", {"request": request, "data" : data, "resources" : resources, "tool_idvs" : tool_idvs, 
+        "form-2.html.jinja", {"request": request, "data" : data, "resources" : resources, "form2_display" : form2_display, "tool_idvs" : tool_idvs, 
                                 "tasks" : tasks, "tools" : tools, "algo_idvs" : algo_idvs, "sdk_idvs" : sdk_idvs})
 
 @app.get("/download", response_class=HTMLResponse) #what is this one for?
@@ -155,6 +155,16 @@ async def read_message(request: Request):
     form1_response = defaultdict(list)
     res = await request.form()
     {form1_response[k].append(v) for k, v in res.multi_items() if v}
+
+    # the next form depends on the option selected
+    if any(t in form1_response["resource_type"] for t in tools) and "Algorithme" not in form1_response["resource_type"]:
+        form2_display = "resource"
+    elif any(t in form1_response["resource_type"] for t in tools) and "Algorithme" in form1_response["resource_type"]:
+        form2_display = "both"
+    elif any(t not in form1_response["resource_type"] for t in tools) and "Algorithme" in form1_response["resource_type"]:
+        form2_display = "algorithm"
+    app.state.form2_display = form2_display
+    
     # Stock form responses into the app object
     app.state.form1_response = dict(form1_response)
     # Json to use as issue in GitHub
@@ -169,6 +179,7 @@ async def read_message(request: Request):
     form2_response = defaultdict(list)
     res = await request.form()
     {form2_response[k].append(v) for k, v in res.multi_items() if v}
+
     # Stock form responses into the app object
     # jsn_form2 = json.dumps(form2_response, indent=4, ensure_ascii=False)
     form1_response = app.state.form1_response
