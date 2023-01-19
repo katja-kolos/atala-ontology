@@ -6,10 +6,10 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.encoders import jsonable_encoder
 
 import json
-from owlready2 import get_ontology, World
+from owlready2 import  World
 
 import urllib.parse
-
+from collections import defaultdict
 # ------- Load & Auxiliary Functions ------- #
 
 # Getting the prod version of the ontology ready
@@ -24,7 +24,7 @@ def format_name(text : str):
 
 def get_github_link(s, resource_name, ):
     encoded_file = urllib.parse.quote(s.encode('utf8'))
-    filename = resource_name + ".json"
+    filename = str(resource_name) + ".json"
     github_link = "https://github.com/santiagohy/test/new/dev/resources/new?value=" + encoded_file + "&filename=" + filename
     return github_link
 
@@ -131,7 +131,7 @@ async def read_item(request: Request):
 
 @app.get("/form-2", response_class=HTMLResponse)
 async def read_item(request: Request):
-    data = app.state.form_response
+    data = app.state.form1_response
     return templates.TemplateResponse(
         "form-2.html.jinja", {"request": request, "data" : data, "resources" : resources, "tool_idvs" : tool_idvs, 
                                 "tasks" : tasks, "tools" : tools, "algo_idvs" : algo_idvs, "sdk_idvs" : sdk_idvs})
@@ -152,24 +152,26 @@ async def read_item(request: Request):
 @app.post("/res", response_class=HTMLResponse)
 async def read_message(request: Request):
     # Retrieve form responses
+    form1_response = defaultdict(list)
     res = await request.form()
-    form_response = jsonable_encoder(res)
+    {form1_response[k].append(v) for k, v in res.multi_items() if v}
     # Stock form responses into the app object
-    app.state.form_response = form_response
+    app.state.form1_response = dict(form1_response)
     # Json to use as issue in GitHub
-    jsn = json.dumps(form_response, indent=4, ensure_ascii=False)
-    github_link = get_github_link(jsn, form_response["resource_name"])
+    jsn = json.dumps(form1_response, indent=4, ensure_ascii=False)
+    github_link = get_github_link(jsn, form1_response["resource_name"])
     return templates.TemplateResponse(  
-        "res.html.jinja", {"request": request, "data" : form_response, "linguistic_resources": linguistic_resources, "github_link": github_link})
+        "res.html.jinja", {"request": request, "data" : form1_response, "linguistic_resources": linguistic_resources, "github_link": github_link})
 
 @app.post("/res-2", response_class=HTMLResponse)
 async def read_message(request: Request):
     # Retrieve form responses
+    form2_response = defaultdict(list)
     res = await request.form()
-    form2_response = jsonable_encoder(res)
+    {form2_response[k].append(v) for k, v in res.multi_items() if v}
     # Stock form responses into the app object
     # jsn_form2 = json.dumps(form2_response, indent=4, ensure_ascii=False)
-    form1_response = app.state.form_response
+    form1_response = app.state.form1_response
     # Json to use as issue in GitHub
     jsn_form1 = json.dumps(form1_response, indent=4, ensure_ascii=False)
     github_link = get_github_link(jsn_form1, form1_response["resource_name"])
