@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="static/assets/fonts/simple-line-icons.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.css">
     <link rel="stylesheet" href="static/assets/css/vanilla-zoom.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
 </head>
 
 <body>
@@ -33,20 +34,47 @@
         <section class="clean-block features">
             <div class="container">
                 <div class="block-heading">
-                    <h2 class="text-info">Et voila! </h2>
-                    <p>Vous avez completé le formulaire simple. Suivez les etapes qui manquent :</p>
+                    <h2 class="text-info">Maintenant oui, vous avez fini ! </h2>
+                    <p>Vous avez completé le formulaire. Suivez les etapes qui manquent :</p>
                 </div>
                 <div class="row justify-content-center">
-                    <div class="col-md-10 feature-box"><i class="icon-star icon"></i>
+                    <div class="col-md-10 feature-box"><i class="bi bi-check2-square icon"></i>
                         <h4>Verifiez l'information</h4>
-                        {% for k, v in data2.items() %}
-                        <p>{{k}} : {{v}}</p>
-                        {% endfor %}
-                        <p>Sinon, <a href="javascript:history.back()">Go Back</a></p>
+                        <p>Ces informations seront incluses dans l'ontologie telle que transcrites dans le tableau
+                            ci-dessous.
+                        </p>
+                        <table class="table table-hover table-bordered">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Champ</th>
+                                    <th scope="col">Valeur</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+
+                                {% for k, v in data.items() %}
+                                <tr>
+                                    <td>{{k}}</td>
+                                    <td>{{v|join(", ")}}</td>
+                                </tr>
+                                {% endfor %}
+                                {% for k, v in data2.items() %}
+                                <tr class="table-success">
+                                    <td>{{k}}</td>
+                                    <td>{{v|join(", ")}}</td>
+                                </tr>
+                                {% endfor %}
+
+                            </tbody>
+                        </table>
+                        <p>Revenez au formulaire avec <a href="javascript:history.back()">ce lien</a> si vous voulez le
+                            modifier.</p>
                     </div>
-                    <div class="col-md-10 feature-box"><i class="icon-pencil icon"></i>
-                        <h4>Github</h4>
-                        <p>Link <a href="{{github_link}}">here</a></p>
+                    <div class="col-md-10 feature-box"><i class="bi bi-send-check icon"></i>
+                        <h4>Finalisez le formulaire et soumettez-le à GitHub</h4>
+                        <p>Vous aurez besoin d'un compte GitHub et de vous connecter. Le contenu sera vérifié et
+                            ajouté à l'ontologie.</p>
+                        <p>Pour finaliser, click <a href="{{github_link}}">ici</a>.</p>
                     </div>
                 </div>
             </div>

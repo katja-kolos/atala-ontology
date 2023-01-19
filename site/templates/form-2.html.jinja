@@ -52,7 +52,7 @@
                 <div>
                     <form action="res-2" method="post" class="needs-validation" novalidate>
                         <div>
-                            {% if data["resource_type"] == "Algorithme" %}
+                            {% if "Algorithme" in data["resource_type"] %}
                             <h4>Informations supplémentaires sur l'algorithme</h4>
                             <p>Certaines éléments peuvent ne pas correspondre à la ressource ajoutée. Veuillez
                                 remplir ceux qui semblent s'appliquer. </p>
@@ -71,9 +71,9 @@
                                 <select class="form-select" multiple aria-label="multiple select example" id="approach"
                                     name="approach">
                                     <option>Type d'approche</option>
-                                    <option value="1">A base de regles</option>
-                                    <option value="2">Apprentissage Automatique</option>
-                                    <option value="3">VER</option>
+                                    <option>A base de regles</option>
+                                    <option>Apprentissage Automatique</option>
+                                    <option>VER</option>
                                 </select>
                             </div>
 
@@ -81,21 +81,22 @@
                                 <select class="form-select" multiple aria-label="multiple select example" id="
                                     learning_type" name="learning_type">
                                     <option>Type d'apprentissage</option>
-                                    <option value="1">Supervisé </option>
-                                    <option value="2">Semi-supervisé</option>
-                                    <option value="3">Non supervisé</option>
+                                    <option>Supervisé </option>
+                                    <option>Semi-supervisé</option>
+                                    <option>Non supervisé</option>
                                 </select>
                             </div>
 
                             <div>
                                 <p>S'il est implémenté dans un outil déjà enregistré, choisissez-le. Sinon, vous pouvez
-                                    <a href="/form" target="_blank"">enregistrer l'outil</a>.
-                            </p>
-                            <select class=" form-select" multiple aria-label="multiple select example">
-                                        {% for tl in tool_idvs %}
-                                        <option>{{tl}}</option>
-                                        {% endfor %}
-                                        </select>
+                                    <a href="/form" target="_blank">enregistrer l'outil</a>.
+                                </p>
+                                <select class="form-select" multiple aria-label="multiple select example" id="
+                                    implementation" name="implementation">
+                                    {% for tl in tool_idvs %}
+                                    <option>{{tl}}</option>
+                                    {% endfor %}
+                                </select>
                             </div>
 
                             {% elif data["resource_type"] in tools %}
@@ -174,9 +175,9 @@
                             </div>
 
                             <div class="mb-3">
-                                <label for="resource_description2" class="form-label">Ajoutez comme description ce
-                                    que
-                                    vous pensez être nécessaire.</label>
+                                <label for="resource_description2" class="form-label">Ajoutez toute autre information
+                                    que vous
+                                    jugez nécessaire et qui n'a pas encore été ajoutée. </label>
                                 <textarea class="form-control" id="resource_description2" name="resource_description2"
                                     rows="3"></textarea>
                             </div>
