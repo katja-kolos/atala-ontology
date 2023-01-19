@@ -335,6 +335,14 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#api_standard -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#api_standard">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_outil"/>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_de_la_licence -->
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_de_la_licence">
@@ -429,9 +437,9 @@
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_architecture -->
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_une_architecture -->
 
-    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_architecture">
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_une_architecture">
         <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_algorithme"/>
         <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
@@ -501,14 +509,6 @@
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#site_de_la_ressource">
         <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_ressource"/>
-    </owl:DatatypeProperty>
-    
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#standard_api -->
-
-    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#standard_api">
-        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_outil"/>
     </owl:DatatypeProperty>
     
 
@@ -2628,11 +2628,11 @@ This model has the following configuration:
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#google_translation_api">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#web_api"/>
+        <api_standard>REST</api_standard>
+        <api_standard xml:lang="en">gRPC</api_standard>
         <description_de_la_ressource xml:lang="en">Cloud Translation offers two editions: Basic (v2) and Advanced (v3). The tool comes in the form of libraries as well as RPC and REST APIs.</description_de_la_ressource>
         <nom_de_la_ressource xml:lang="en">Google Translation API</nom_de_la_ressource>
         <site_de_la_ressource>https://cloud.google.com/translate/docs/reference/api-overview</site_de_la_ressource>
-        <standard_api>REST</standard_api>
-        <standard_api xml:lang="en">gRPC</standard_api>
         <données_de_sortie_de_l:outil>json</données_de_sortie_de_l:outil>
         <données_de_sortie_de_l:outil>protobuf</données_de_sortie_de_l:outil>
     </owl:NamedIndividual>
@@ -2981,15 +2981,6 @@ Language(s): English</description_de_la_ressource>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence_propriétaire">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
         <nom_de_la_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Licence propiétaire</nom_de_la_licence>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licences_pour_différents_usages -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licences_pour_différents_usages">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
-        <nom_de_la_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Des licences pour différents usages</nom_de_la_licence>
     </owl:NamedIndividual>
     
 
