@@ -21,6 +21,7 @@
 
         h4 {
             font-weight: 600;
+            margin-bottom: 20x;
         }
     </style>
 </head>
@@ -45,51 +46,49 @@
         <section class="clean-block clean-form dark">
             <div class="container">
                 <div class="block-heading">
-                    <h2 class="text-info">Ajouter une ressource</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc quam urna, dignissim nec auctor in,
-                        mattis vitae leo.</p>
+                    <h2 class="text-info">Ajouter plus d'infomration sur la ressource</h2>
                 </div>
                 <div>
                     <form action="res-2" method="post" class="needs-validation" novalidate>
                         <div>
-                            {% if "Algorithme" in data["resource_type"] %}
+                            {% if form2_display == "algorithm" or form2_display == "both"%}
                             <h4>Informations supplémentaires sur l'algorithme</h4>
                             <p>Certaines éléments peuvent ne pas correspondre à la ressource ajoutée. Veuillez
                                 remplir ceux qui semblent s'appliquer. </p>
 
                             <div class="col-sm-6">
                                 <div class="form-check">
-                                    <input class="form-check-input" type="checkbox" name="architecture"
-                                        id="architecture">
                                     <label class="form-check-label" for="architecture">
                                         Est-il une architecture?
                                     </label>
+                                    <input class="form-check-input" type="checkbox" name="architecture"
+                                        id="architecture">
                                 </div>
                             </div>
 
-                            <div>
+                            <div class="my-2">
+                                <label class="form-label" for="approach">Type d'approche<sup>+</sup></label>
                                 <select class="form-select" multiple aria-label="multiple select example" id="approach"
-                                    name="approach">
-                                    <option>Type d'approche</option>
+                                    name="approach" size="3">
                                     <option>A base de regles</option>
                                     <option>Apprentissage Automatique</option>
                                     <option>VER</option>
                                 </select>
                             </div>
 
-                            <div>
+                            <div class="my-2">
+                                <label class="form-label" for="learning_type">Type d'apprentissage<sup>+</sup></label>
                                 <select class="form-select" multiple aria-label="multiple select example" id="
-                                    learning_type" name="learning_type">
-                                    <option>Type d'apprentissage</option>
+                                    learning_type" name="learning_type" size="3">
                                     <option>Supervisé </option>
                                     <option>Semi-supervisé</option>
                                     <option>Non supervisé</option>
                                 </select>
                             </div>
 
-                            <div>
+                            <div class="mb-4">
                                 <p>S'il est implémenté dans un outil déjà enregistré, choisissez-le. Sinon, vous pouvez
-                                    <a href="/form" target="_blank">enregistrer l'outil</a>.
+                                    <a href="/form" target="_blank">enregistrer l'outil</a>.<sup>+</sup>
                                 </p>
                                 <select class="form-select" multiple aria-label="multiple select example" id="
                                     implementation" name="implementation">
@@ -98,30 +97,31 @@
                                     {% endfor %}
                                 </select>
                             </div>
+                            {% endif %}
+                            {% if form2_display == "resource" or form2_display == "both" %}
 
-                            {% elif data["resource_type"] in tools %}
-
-                            <h4>Informations supplémentaires sur l'algorithme</h4>
+                            <h4>Informations supplémentaires sur la
+                                ressource</h4>
                             <p>Certaines éléments peuvent ne pas correspondre à la ressource ajoutée. Veuillez
                                 remplir ceux qui semblent s'appliquer. </p>
 
 
-                            <div class="mb-3">
+                            <div class="my-2">
                                 <label for="resource_input_data" class="form-label">Données d'entrée</label>
                                 <input type="text" class="form-control" id="resource_input_data"
                                     placeholder="Données tabulaires, textuelles, annotées, pre-traitées, etc."
                                     name="resource_input_data">
                             </div>
 
-                            <div class="mb-3">
+                            <div class="my-2">
                                 <label for="resource_output_data" class="form-label">Données de sortie</label>
                                 <input type="text" class="form-control" id="resource_output_data"
                                     placeholder="Données tabulaires, textuelles, annotées, pre-traitées, etc."
                                     name="resource_output_data">
                             </div>
 
-                            <div>
-                                <label for="resource_interface" class="form-label">Interface</label>
+                            <div class="my-2">
+                                <label for="resource_interface" class="form-label">Interface<sup>+</sup></label>
                                 <select class="form-select" multiple aria-label="multiple select example" size="3"
                                     id="resource_interface" name="resource_interface">
                                     <option>GUI</option>
@@ -129,19 +129,19 @@
                                 </select>
                             </div>
 
-                            <div class="mb-3">
+                            <div class="my-2">
                                 <label for="resource_standard_api" class="form-label">Standard de l'API</label>
                                 <input type="text" class="form-control" id="resource_standard_api"
                                     placeholder="SOAP, REST, JSON-RPC, XML-RPC, gRPC, Apache Thrift, etc."
                                     name="resource_standard_api">
                             </div>
 
-                            <div>
+                            <div class="my-2">
                                 <p>Si l'outil utilise un algorithme spécialement conçu et déjà enregistré, vous pouvez
                                     le
                                     choisir. Vous pouvez également <a href="/form" target="_blank">ajouter
                                         l'algorithme</a> à la base de données.</p>
-                                <label for="resource_algorithe" class="form-label">Interface</label>
+                                <label for="resource_algorithe" class="form-label">Interface<sup>+</sup></label>
                                 <select class="form-select" multiple aria-label="multiple select example"
                                     id="resource_algorithm" name="resource_algorithm">
                                     {% for al in algo_idvs %}
@@ -150,9 +150,10 @@
                                 </select>
                             </div>
 
-                            <div>
+                            <div class="my-2">
                                 <p>Si l'outil fais partie d'un SDK, vous pouvez les mettre en relation. Vous pouvez
-                                    également <a href="/form" target="_blank">ajouter le SDK</a> à la base de données.
+                                    également <a href="/form" target="_blank">ajouter le SDK</a> à la base de
+                                    données.<sup>+</sup>
                                 </p>
                                 <select class="form-select" multiple aria-label="multiple select example"
                                     id="resource_sdk" name="resource_sdk">
@@ -163,10 +164,10 @@
                             </div>
 
                             {% endif %}
-
-                            <div>
-                                <p>La tâche effectuée est souvent combinée avec ... </p>
-                                <select class="form-select" size="3" multiple aria-label="multiple select example"
+                            <div class="my-2">
+                                <label for="combined_tasks" class="form-label">La tâche effectuée est souvent combinée
+                                    avec ...<sup>+</sup> </label>
+                                <select class="form-select" size="4" multiple aria-label="multiple select example"
                                     name="combined_tasks" id="combined_tasks">
                                     {% for task in tasks %}
                                     <option>{{task}}</option>
@@ -174,10 +175,10 @@
                                 </select>
                             </div>
 
-                            <div class="mb-3">
-                                <label for="resource_description2" class="form-label">Ajoutez toute autre information
+                            <div class="my-2">
+                                <label for="resource_description2" class="form-label">Ajoutez autres informations
                                     que vous
-                                    jugez nécessaire et qui n'a pas encore été ajoutée. </label>
+                                    jugez nécessaire et qui n'a pas encore été ajoutée.</label>
                                 <textarea class="form-control" id="resource_description2" name="resource_description2"
                                     rows="3"></textarea>
                             </div>
@@ -187,6 +188,12 @@
                             </button>
                         </div>
                     </form>
+                    <div class="text-center mx-auto mt-3" style="width: 800px;">
+                        <p>Si une information que vous sohaitez ajouter n'est pas
+                            disponible, vous pouvez l'ajouter en tant que « Autre », le cas échéant, ou dans les champs
+                            concernant les descriptions. </p>
+                        <p>Vous pouvez egalement faire un issue sur GitHub afin de mettre à jour l'ontologie. </p>
+                    </div>
                 </div>
             </div>
         </section>
