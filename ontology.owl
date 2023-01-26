@@ -571,8 +571,14 @@
                                                                                                 <rdf:rest>
                                                                                                     <rdf:Description>
                                                                                                         <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
-                                                                                                        <rdf:first>Traduction</rdf:first>
-                                                                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                                                        <rdf:first>Résumé automatique</rdf:first>
+                                                                                                        <rdf:rest>
+                                                                                                            <rdf:Description>
+                                                                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                                                <rdf:first>Traduction</rdf:first>
+                                                                                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                                                            </rdf:Description>
+                                                                                                        </rdf:rest>
                                                                                                     </rdf:Description>
                                                                                                 </rdf:rest>
                                                                                             </rdf:Description>
@@ -972,14 +978,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#HuggingFace -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#HuggingFace">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plateforme"/>
-    </owl:NamedIndividual>
-    
-
-
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-Modern-Variant -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#MIT-Modern-Variant">
@@ -1309,6 +1307,14 @@ Decision trees are commonly used in operations research, specifically in decisio
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#atala -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#atala">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langage_de_programmation -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langage_de_programmation">
@@ -1332,6 +1338,22 @@ Decision trees are commonly used in operations research, specifically in decisio
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_licence">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#licence"/>
         <nom_de_la_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Autre licence</nom_de_la_licence>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_os -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_os">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_tâche -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_tâche">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
     </owl:NamedIndividual>
     
 
@@ -2903,7 +2925,6 @@ February 2019, trained on data that cuts off at the end of 2017.
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2-medium">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
-        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#open_ai"/>
         <est_prévu_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
         <description_de_la_ressource xml:lang="en">GPT-2 Medium is the 355M parameter version of GPT-2, a transformer-based language model created and released by OpenAI. The model is a pretrained model on English language using a causal language modeling (CLM) objective.</description_de_la_ressource>
         <nom_de_la_ressource xml:lang="en">GPT-2 Medium</nom_de_la_ressource>
@@ -2916,7 +2937,6 @@ February 2019, trained on data that cuts off at the end of 2017.
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2-xl">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
-        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#open_ai"/>
         <est_prévu_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
         <nom_de_la_ressource xml:lang="en">GPT-2 XL</nom_de_la_ressource>
         <nom_de_la_ressource xml:lang="en">GPT-2 XL is the 1.5B parameter version of GPT-2, a transformer-based language model created and released by OpenAI. The model is a pretrained model on English language using a causal language modeling (CLM) objective.</nom_de_la_ressource>
@@ -2929,7 +2949,6 @@ February 2019, trained on data that cuts off at the end of 2017.
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#gpt2_large">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé"/>
-        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#open_ai"/>
         <est_prévu_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#anglais"/>
         <description_de_la_ressource xml:lang="en">GPT-2 Large is the 774M parameter version of GPT-2, a transformer-based language model created and released by OpenAI. The model is a pretrained model on English language using a causal language modeling (CLM) objective.
 
@@ -3076,6 +3095,14 @@ Language(s): English</description_de_la_ressource>
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#html">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
         <nom_du_langage_de_programmation>HTML</nom_du_langage_de_programmation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#huggingface -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#huggingface">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plateforme"/>
     </owl:NamedIndividual>
     
 
@@ -3852,14 +3879,6 @@ NLTK is a leading platform for building Python programs to work with human langu
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#open_ai -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#open_ai">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
-    </owl:NamedIndividual>
-    
-
-
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#open_subtitles_2018_french -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#open_subtitles_2018_french">
@@ -4347,6 +4366,14 @@ Grâce à leur capacité de classification et de généralisation, les réseaux 
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#résumé_automatique_de_textes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#résumé_automatique_de_textes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#sass -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#sass">
@@ -4404,6 +4431,14 @@ Grâce à leur capacité de classification et de généralisation, les réseaux 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#shell">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
         <nom_du_langage_de_programmation>Shell</nom_du_langage_de_programmation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#simplification_de_textes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#simplification_de_textes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
     </owl:NamedIndividual>
     
 
