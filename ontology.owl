@@ -4073,14 +4073,6 @@ NLTK is a leading platform for building Python programs to work with human langu
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pullenti -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pullenti">
-        <nom_de_la_ressource>SDK Pullenti</nom_de_la_ressource>
-        <site_de_la_ressource>https://www.pullenti.ru/</site_de_la_ressource>
-    </owl:NamedIndividual>
-    
-
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#puppet -->
 
@@ -4206,19 +4198,6 @@ Available for Python and Java/C++ (LibTorch).</description_de_la_ressource>
         <est_framework rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</est_framework>
         <rdfs:comment xml:lang="en">For the use of Rasa X the Rasa X License Terms apply. For the use of Rasa Enterprise the Rasa Enterprise License Terms apply.</rdfs:comment>
     </owl:NamedIndividual>
-    
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#rasa_sdk -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#rasa_sdk">
-        <est_utilisé_dans_le_langage rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#python_3"/>
-        <nom_de_la_ressource xml:lang="en">Rasa</nom_de_la_ressource>
-        <site_de_la_ressource>https://github.com/RasaHQ/rasa-sdk</site_de_la_ressource>
-        <site_de_la_ressource>https://rasa.com/</site_de_la_ressource>
-    </owl:NamedIndividual>
-    
-
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base -->
 
