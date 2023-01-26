@@ -485,6 +485,14 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_de_os -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_de_os">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_OS"/>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_du_langage_de_programmation -->
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_du_langage_de_programmation">
@@ -676,14 +684,6 @@
         <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_auteur"/>
         <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    </owl:DatatypeProperty>
-    
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_de_la_distribution_de_l&apos;os -->
-
-    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_de_la_distribution_de_l&apos;os">
-        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dp_OS"/>
     </owl:DatatypeProperty>
     
 
@@ -1017,7 +1017,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Macos_x">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -1026,7 +1026,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Macosx_10.6_snow_leopard">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX 10.6 Snow Leopard</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX 10.6 Snow Leopard</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -1035,7 +1035,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Macosx_10.7_lion">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX 10.7 Lion</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacOSX 10.7 Lion</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -1044,7 +1044,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Windows_8.1">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 8.1</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 8.1</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -1307,12 +1307,16 @@ Decision trees are commonly used in operations research, specifically in decisio
         <nom_du_langage_de_programmation>Assembly</nom_du_langage_de_programmation>
     </owl:NamedIndividual>
     
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langage_de_programmation -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langage_de_programmation">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
         <nom_de_la_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Autre langage de programmation</nom_de_la_langue>
     </owl:NamedIndividual>
+    
+
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langue -->
 
@@ -3296,7 +3300,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3305,7 +3309,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_debian_10">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 10</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 10</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3314,7 +3318,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_debian_11">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 11</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 11</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3323,7 +3327,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_debian_8">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 8</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 8</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3332,7 +3336,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_debian_9">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 9</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Debian 9</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3341,7 +3345,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_fedora_32">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 32</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 32</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3350,7 +3354,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_fedora_33">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 33</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 33</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3359,7 +3363,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_fedora_34">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 34</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 34</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3368,7 +3372,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_fedora_35">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 35</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Fedora 35</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3377,7 +3381,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_ubuntu_14.04_lts">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 14.04 LTS</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 14.04 LTS</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3386,7 +3390,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_ubuntu_16.04_lts">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 16.04 LTS</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 16.04 LTS</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3395,7 +3399,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_ubuntu_18.04_lts">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 18.04 LTS</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 18.04 LTS</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3404,7 +3408,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#linux_ubuntu_20.04_lts">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 20.04 LTS</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux Ubuntu 20.04 LTS</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3446,7 +3450,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macos">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3455,7 +3459,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macos_10.12_sierra">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.12 Sierra</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.12 Sierra</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3464,7 +3468,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macos_10.13_high_sierra">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.13 High Sierra</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.13 High Sierra</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3473,7 +3477,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macos_10.14_mojave">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.14 Mojave</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.14 Mojave</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3482,7 +3486,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macos_10.15_catalina">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.15 Catalina</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 10.15 Catalina</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3491,7 +3495,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macos_11_big_sur">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 11 Big Sur</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 11 Big Sur</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3500,7 +3504,7 @@ Language(s): English</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#macos_12_monterey">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 12 Monterey</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">macOS 12 Monterey</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3892,7 +3896,7 @@ NLTK is a leading platform for building Python programs to work with human langu
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#os">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3901,7 +3905,7 @@ NLTK is a leading platform for building Python programs to work with human langu
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#os_x_10.10_yosemite">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.10 Yosemite</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.10 Yosemite</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3910,7 +3914,7 @@ NLTK is a leading platform for building Python programs to work with human langu
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#os_x_10.11_el_capitan">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.11 El Capitan</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.11 El Capitan</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3919,7 +3923,7 @@ NLTK is a leading platform for building Python programs to work with human langu
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#os_x_10.8_mountain_lion">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.8 Mountain Lion</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.8 Mountain Lion</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -3928,7 +3932,7 @@ NLTK is a leading platform for building Python programs to work with human langu
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#os_x_10.9_mavericks">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.9 Mavericks</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OS X 10.9 Mavericks</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -4073,7 +4077,6 @@ NLTK is a leading platform for building Python programs to work with human langu
     
 
 
-
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#puppet -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#puppet">
@@ -4198,6 +4201,8 @@ Available for Python and Java/C++ (LibTorch).</description_de_la_ressource>
         <est_framework rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</est_framework>
         <rdfs:comment xml:lang="en">For the use of Rasa X the Rasa X License Terms apply. For the use of Rasa Enterprise the Rasa Enterprise License Terms apply.</rdfs:comment>
     </owl:NamedIndividual>
+    
+
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base -->
 
@@ -4897,7 +4902,7 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#windows">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -4906,7 +4911,7 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#windows_10">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 10</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 10</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -4915,7 +4920,7 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#windows_11">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 11</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 11</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -4924,7 +4929,7 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#windows_7">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 7</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 7</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -4933,7 +4938,7 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#windows_8">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 8</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows 8</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -4942,7 +4947,7 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#windows_vista">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows Vista</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows Vista</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -4951,7 +4956,7 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#windows_xp">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
-        <nom_de_la_distribution_de_l:os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows XP</nom_de_la_distribution_de_l:os>
+        <nom_de_os rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows XP</nom_de_os>
     </owl:NamedIndividual>
     
 
