@@ -1307,7 +1307,12 @@ Decision trees are commonly used in operations research, specifically in decisio
         <nom_du_langage_de_programmation>Assembly</nom_du_langage_de_programmation>
     </owl:NamedIndividual>
     
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langage_de_programmation -->
 
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langage_de_programmation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
+        <nom_de_la_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Autre langage de programmation</nom_de_la_langue>
+    </owl:NamedIndividual>
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langue -->
 
