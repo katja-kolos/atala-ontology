@@ -30,8 +30,8 @@ def get_github_link(s, resource_name, ):
 
 # Getting data
 
-tasks = [format_name(y) for x in onto['tâche'].instances() for y in x.nom_de_la_tâche] + ["Autre"] #format_name(y)?
-task_types = list(set(value for x in onto['tâche'].instances() for value in onto['type_général_de_tâche_effectuée'][x])) + ["Autre"]
+tasks = [y for x in onto['tâche'].instances() for y in x.nom_de_la_tâche]
+task_types = list(set(value for x in onto['tâche'].instances() for value in onto['type_général_de_tâche_effectuée'][x]))
 
 resources = []
 for x in onto['ressource'].subclasses():
@@ -40,18 +40,17 @@ for x in onto['ressource'].subclasses():
             resources.append(format_name(y.name))
     else:
         resources.append(format_name(x.name))
-resources.append("Autre")
+resources.append("Autre type de ressource")
 
-tools = [format_name(y.name) for x in onto.ressource.subclasses() for y in x.subclasses() if x == onto.outil]
-tool_idvs = [format_name(y.name) for x in onto.ressource.subclasses() for y in x.instances() if x == onto.outil]
-algo_idvs = [format_name(y.name) for x in onto.ressource.subclasses() for y in x.instances() if x == onto.algorithme]
+tools = [y.name for x in onto.ressource.subclasses() for y in x.subclasses() if x == onto.outil]
+tool_idvs = [y.name for x in onto.ressource.subclasses() for y in x.instances() if x == onto.outil]
+algo_idvs = [y.name for x in onto.ressource.subclasses() for y in x.instances() if x == onto.algorithme]
 
-linguistic_resources = [format_name(y.name) for x in onto.ressource.subclasses() for y in x.subclasses() if x == onto.ressource_linguistique]
-languages = [format_name(y) for x in onto['langue'].instances() for y in x.nom_de_la_langue]
-licenses = [format_name(y) for x in onto['licence'].instances() for y in x.nom_de_la_licence]
-programming_languages = [format_name(y) for x in onto['langage_de_programmation'].instances() for y in x.nom_du_langage_de_programmation]
-os_distributions = [format_name(y) for x in onto['OS'].instances() for y in x.nom_de_os] + ["Autre"]
-
+linguistic_resources = [y.name for x in onto.ressource.subclasses() for y in x.subclasses() if x == onto.ressource_linguistique]
+languages = [y for x in onto['langue'].instances() for y in x.nom_de_la_langue]
+licenses = [y for x in onto['licence'].instances() for y in x.nom_de_la_licence]
+programming_languages = [y for x in onto['langage_de_programmation'].instances() for y in x.nom_du_langage_de_programmation]
+os_distributions = [y for x in onto['OS'].instances() for y in x.nom_de_os]
 
 ### 'explore' functions
 
@@ -163,6 +162,9 @@ async def read_message(request: Request):
         form2_display = "both"
     elif any(t not in form1_response["resource_type"] for t in tools) and "Algorithme" in form1_response["resource_type"]:
         form2_display = "algorithm"
+    else:
+        form2_display = "none"
+
     app.state.form2_display = form2_display
     
     # Stock form responses into the app object
