@@ -124,8 +124,11 @@
                                 <label for="resource_interface" class="form-label">Interface<sup>+</sup></label>
                                 <select class="form-select" multiple aria-label="multiple select example" size="3"
                                     id="resource_interface" name="resource_interface">
-                                    <option>GUI</option>
-                                    <option>CLI</option>
+                                    <option>Interface utilisateur graphique (GUI)</option>
+                                    <option>Interface en ligne de commane (CLI)</option>
+                                    <option>Interface en langage naturel</option>
+                                    <option>Interface à base de formulaires</option>
+                                    <option>Interface à base de menus</option>
                                 </select>
                             </div>
 
@@ -141,24 +144,11 @@
                                     le
                                     choisir. Vous pouvez également <a href="/form" target="_blank">ajouter
                                         l'algorithme</a> à la base de données.</p>
-                                <label for="resource_algorithe" class="form-label">Interface<sup>+</sup></label>
+                                <label for="resource_algorithe" class="form-label">Algorithme<sup>+</sup></label>
                                 <select class="form-select" multiple aria-label="multiple select example"
                                     id="resource_algorithm" name="resource_algorithm">
                                     {% for al in algo_idvs %}
                                     <option>{{al}}</option>
-                                    {% endfor %}
-                                </select>
-                            </div>
-
-                            <div class="my-2">
-                                <p>Si l'outil fais partie d'un SDK, vous pouvez les mettre en relation. Vous pouvez
-                                    également <a href="/form" target="_blank">ajouter le SDK</a> à la base de
-                                    données.<sup>+</sup>
-                                </p>
-                                <select class="form-select" multiple aria-label="multiple select example"
-                                    id="resource_sdk" name="resource_sdk">
-                                    {% for s in sdk_idvs %}
-                                    <option>{{s}}</option>
                                     {% endfor %}
                                 </select>
                             </div>

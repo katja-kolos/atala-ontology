@@ -1319,7 +1319,7 @@ Decision trees are commonly used in operations research, specifically in decisio
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_langage_de_programmation">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
-        <nom_de_la_langue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Autre langage de programmation</nom_de_la_langue>
+        <nom_du_langage_de_programmation>Autre langage de programmation</nom_du_langage_de_programmation>
     </owl:NamedIndividual>
     
 
@@ -1346,6 +1346,7 @@ Decision trees are commonly used in operations research, specifically in decisio
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_os">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+        <nom_de_os>Autre OS</nom_de_os>
     </owl:NamedIndividual>
     
 
@@ -1354,6 +1355,7 @@ Decision trees are commonly used in operations research, specifically in decisio
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#autre_tâche">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+        <nom_de_la_tâche>Autre tâche</nom_de_la_tâche>
     </owl:NamedIndividual>
     
 
