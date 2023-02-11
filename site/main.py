@@ -160,8 +160,6 @@ def construct_tool_query_from_filters(filters: List[dict]):
         op_operator = relevant_config["tool_object_property_name"]
         name_operator = relevant_config["label_data_property_name"]
 
-        print ("_______________________________")
-        print ("_______________________________")
         init_triplet = ConditionTriplet(arg='?tool', operator=op_operator, value=f'?{f_name}')
         value_triplets = []
         for value in f_values:
@@ -194,7 +192,7 @@ def add_prefix_to_query(query):
 
     if not query:
         return ""
-    print ("query: " + query)
+    # print ("query: " + query)
     select_x_where, conditions = query.strip('}').split('{')
     x_name = select_x_where.split()[1]
     valid_query = select_x_where + '{\n'
@@ -239,7 +237,7 @@ def get_tools(query, filter_dict, options=None):
     for key, value in filter_dict.items():
         if value:
             filters.append({key: value})
-    print (filters) #[{"task": ["Task1", "Task2"]}, {"langauge": ["Lang1"]]
+    # print (filters) #[{"task": ["Task1", "Task2"]}, {"langauge": ["Lang1"]]
 
     if not options: #set default option values
         options = {"merge_query_and_filters": False, "update_query": True}
@@ -250,8 +248,8 @@ def get_tools(query, filter_dict, options=None):
         #create empty query from filters
         queryObject = construct_tool_query_from_filters(filters)
         query = queryObject.spell()
-        print ("This query was constructed from filters:")
-        print (query)
+        # print ("This query was constructed from filters:")
+        # print (query)
     elif (not filters):
         query = add_prefix_to_query(query) #somehow validates a query, adds the base url
 
@@ -367,19 +365,14 @@ async def read_message(request: Request):
 
 @app.post("/explore", response_class=HTMLResponse)
 async def process_explore_sparql_filters_query(request: Request):
-    # res = await request.form()
-    # res = request.data()
-    # data = jsonable_encoder(res)
     data = await request.json()
     sparql_query = data["sparql_query"].strip().strip('\n')
-    filter_dict = data["filters"] #list of dictionaries with structure: {"task": ["Task1", "Task2"], }
+    filter_dict = data["filters"]  #dictionaries with structure: {"task": ["Task1", "Task2"], }
     if not filter_dict:
         filter_dict = {}
     options = data["options"] #user settings
     if not options:
         options = []
-    # filters = data.filters_resource_types #add other filters
-   # sparql_query_upd = update_sparql_query_with_filters(sparql_query, filters)
     processed_query, tools = get_tools(sparql_query, filter_dict, options)
     return templates.TemplateResponse(
         "explore.html", {"request": request, "resources": resources, 
