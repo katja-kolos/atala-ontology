@@ -24,10 +24,10 @@ uvicorn main:app --reload
 
 ## D'autres informations
 
-Le site est fait avec bootstrap (https://getbootstrap.com/). On utilise le template "Clean Sky"  
-Si on change des parties générales du site (ex. footer), le faire dans toutes les pages  
-Les pages html et jinja templates doivent être dans le dossier "templates"  
-Les scripts js, les fichiers css et autres doivent être dans le dossier static  
+Le site est fait avec bootstrap (https://getbootstrap.com/). Le template "Clean Sky" est utilisé.
+Si des parties générales du site sont changées (ex. footer), il faut le faire dans toutes les pages.  
+Les pages html et jinja templates doivent être présentes dans le dossier "templates".
+Les scripts js, les fichiers css et autres doivent être placés dans le dossier static  
 
 ## ToDo #Santiago
 
