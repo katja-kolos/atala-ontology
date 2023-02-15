@@ -132,6 +132,15 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_utilisé_par_la_ressource -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_utilisé_par_la_ressource">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+    </owl:ObjectProperty>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_écrit_en_langage -->
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_écrit_en_langage">
@@ -191,15 +200,6 @@
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_le_langage_d&apos;écriture_de_la_ressource">
         <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
-        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_utilisé_par_l&apos;outil -->
-
-    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_utilisé_par_l&apos;outil">
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_linguistique"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
     </owl:ObjectProperty>
     
@@ -1398,13 +1398,13 @@ This model has the following configuration:
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#book_corpus">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_base_cased"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_base_uncased"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_cased"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_cased_whole_word_masking"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_uncased"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_uncased_whole_word_masking"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_base_cased"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_base_uncased"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_cased"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_cased_whole_word_masking"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_uncased"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_uncased_whole_word_masking"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
         <description_de_la_ressource xml:lang="en">Books are a rich source of both fine-grained information, how a character, an object or a scene looks like, as well as high-level semantics, what someone is thinking, feeling and how these states evolve through a story.This work aims to align books to their movie releases in order to providerich descriptive explanations for visual content that go semantically farbeyond the captions available in current datasets.</description_de_la_ressource>
         <nom_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aligning Books and Movies</nom_de_la_ressource>
         <site_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://huggingface.co/datasets/bookcorpus</site_de_la_ressource>
@@ -2156,7 +2156,7 @@ This model has the following configuration:
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#commoncrawl_news">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
         <description_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a dataset containing 63 millions English news articles crawled between September 2016 and February 2019</description_de_la_ressource>
         <nom_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Common Crawl News Dataset</nom_de_la_ressource>
         <site_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://commoncrawl.org/2016/10/news-dataset-available/</site_de_la_ressource>
@@ -2359,7 +2359,7 @@ This model has the following configuration:
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#english_wikipedia">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
         <nom_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">English Wikipedia</nom_de_la_ressource>
         <site_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://en.wikipedia.org/wiki/English_Wikipedia</site_de_la_ressource>
     </owl:NamedIndividual>
@@ -3683,7 +3683,7 @@ NLTK is a leading platform for building Python programs to work with human langu
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#open_web_text">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
         <description_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">an opensource recreation of the WebText dataset used to train GPT-2</description_de_la_ressource>
         <nom_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Open Web Text</nom_de_la_ressource>
         <site_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://github.com/jcpeterson/openwebtext</site_de_la_ressource>
@@ -4375,7 +4375,7 @@ Robust, rigorously evaluated accuracy</description_de_la_ressource>
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#stories">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
         <description_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a dataset containing a subset of CommonCrawl data filtered to match the story-like style of Winograd schemas</description_de_la_ressource>
         <site_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://arxiv.org/abs/1806.02847</site_de_la_ressource>
     </owl:NamedIndividual>
@@ -4704,15 +4704,15 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#wikipedia_dump">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_base_cased"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_base_uncased"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_cased"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_cased_whole_word_masking"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_uncased"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_uncased_whole_word_masking"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
-        <est_utilisé_par_l:outil rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_large"/>
-        <est_utilisé_par_l:outil rdf:resource="https://huggingface.co/bert_base_multilingual_cased"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_base_cased"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_base_uncased"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_cased"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_cased_whole_word_masking"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_uncased"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bert_large_uncased_whole_word_masking"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_base"/>
+        <est_utilisé_par_la_ressource rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#roberta_large"/>
+        <est_utilisé_par_la_ressource rdf:resource="https://huggingface.co/bert_base_multilingual_cased"/>
         <description_de_la_ressource xml:lang="en">Wikipedia dataset containing cleaned articles of all languages. The datasets are built from the Wikipedia dump (https://dumps.wikimedia.org/) with one split per language. Each example contains the content of one full Wikipedia article with cleaning to strip markdown and unwanted sections (references, etc.).</description_de_la_ressource>
         <nom_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wikipedia Dumps</nom_de_la_ressource>
         <site_de_la_ressource rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://dumps.wikimedia.org/</site_de_la_ressource>
