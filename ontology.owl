@@ -918,12 +918,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_de_sentiment -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_de_sentiment"/>
-    
-
-
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_des_sentiments -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_des_sentiments">
@@ -1012,7 +1006,9 @@ Elle permet au statisticien de résumer l&apos;information en réduisant le nomb
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#annotation -->
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#annotation"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#annotation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
     
 
 
@@ -1371,7 +1367,9 @@ This model has the following configuration:
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#birgit_hellwig -->
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#birgit_hellwig"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#birgit_hellwig">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+    </owl:NamedIndividual>
     
 
 
@@ -1417,7 +1415,9 @@ This model has the following configuration:
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#brian_macwhinney -->
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#brian_macwhinney"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#brian_macwhinney">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+    </owl:NamedIndividual>
     
 
 
@@ -2355,12 +2355,6 @@ This model has the following configuration:
     
 
 
-    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#embeddings -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#embeddings"/>
-    
-
-
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#english_wikipedia -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#english_wikipedia">
@@ -3017,7 +3011,9 @@ Language(s): English</description_de_la_ressource>
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#leonid_spektor -->
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#leonid_spektor"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#leonid_spektor">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+    </owl:NamedIndividual>
     
 
 
@@ -3562,7 +3558,9 @@ In k-NN regression, the output is the property value for the object. This value 
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#n_grams -->
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#n_grams"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#n_grams">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+    </owl:NamedIndividual>
     
 
 
@@ -3867,7 +3865,9 @@ NLTK is a leading platform for building Python programs to work with human langu
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pos_tagging -->
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pos_tagging"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pos_tagging">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
     
 
 
@@ -4631,7 +4631,9 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#unix -->
 
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#unix"/>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#unix">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#OS"/>
+    </owl:NamedIndividual>
     
 
 
