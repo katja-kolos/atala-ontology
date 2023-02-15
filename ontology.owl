@@ -632,7 +632,7 @@
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_préentrainé">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_linguistique"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
     </owl:Class>
     
 
@@ -648,7 +648,7 @@
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plateforme -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#plateforme">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_linguistique"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
     </owl:Class>
     
 
