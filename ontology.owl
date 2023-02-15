@@ -978,7 +978,7 @@ Elle permet au statisticien de résumer l&apos;information en réduisant le nomb
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_syntaxique_en_constituants">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
         <est_souvent_combinée_avec rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_morpho-syntaxique"/>
-        <nom_de_la_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analyse sintaxique en constituants</nom_de_la_tâche>
+        <nom_de_la_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analyse syntaxique en constituants</nom_de_la_tâche>
         <type_général_de_tâche_effectuée rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Annotation</type_général_de_tâche_effectuée>
     </owl:NamedIndividual>
     
@@ -989,7 +989,7 @@ Elle permet au statisticien de résumer l&apos;information en réduisant le nomb
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_syntaxique_en_dépendances">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
         <est_souvent_combinée_avec rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_morpho-syntaxique"/>
-        <nom_de_la_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analyse sintaxique en dépendances</nom_de_la_tâche>
+        <nom_de_la_tâche rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analyse syntaxique en dépendances</nom_de_la_tâche>
         <type_général_de_tâche_effectuée rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Annotation</type_général_de_tâche_effectuée>
     </owl:NamedIndividual>
     
