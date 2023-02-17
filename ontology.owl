@@ -12,6 +12,7 @@
      xmlns:prénom_de_l="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#prénom_de_l&apos;"
      xmlns:courriel_de_l="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#courriel_de_l&apos;"
      xmlns:atala-ontology="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#"
+     xmlns:description_de_l="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_de_l&apos;"
      xmlns:fonctionne_sur_l="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#fonctionne_sur_l&apos;"
      xmlns:est_utilisé_par_l="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_utilisé_par_l&apos;"
      xmlns:bibliothèque_liée_à_l="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bibliothèque_liée_à_l&apos;"
@@ -184,7 +185,7 @@
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_l&apos;algorithme_de_l&apos;outil">
         <owl:inverseOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilise_l&apos;algorithme"/>
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
     </owl:ObjectProperty>
     
@@ -218,7 +219,7 @@
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#utilise_l&apos;algorithme">
         <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
-        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
     </owl:ObjectProperty>
     
 
@@ -239,6 +240,15 @@
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#annoté">
         <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#corpus"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#année_de_publication -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#année_de_publication">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
     </owl:DatatypeProperty>
     
 
@@ -276,7 +286,7 @@
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_une_architecture -->
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#est_une_architecture">
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
     </owl:DatatypeProperty>
     
@@ -445,6 +455,15 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_de_l&apos;algorithme -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#description_de_l&apos;algorithme">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#données_d&apos;entrée_de_l&apos;outil -->
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#données_d&apos;entrée_de_l&apos;outil"/>
@@ -499,6 +518,16 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_de_l&apos;algorithme -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_de_l&apos;algorithme">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_de_l&apos;auteur -->
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#nom_de_l&apos;auteur">
@@ -512,6 +541,15 @@
 
     <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#prénom_de_l&apos;auteur">
         <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#site_de_l&apos;algorithme -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#site_de_l&apos;algorithme">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
     </owl:DatatypeProperty>
     
@@ -540,6 +578,38 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERT_based -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERT_based">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#transformer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ERNIE_based -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ERNIE_based">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#transformer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPT_based -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPT_based">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#transformer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LSTM -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LSTM">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#rnn"/>
+    </owl:Class>
     
 
 
@@ -595,6 +665,14 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#deep_learning -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#deep_learning">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
@@ -625,6 +703,22 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#outil"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning_classique -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning_classique">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
     </owl:Class>
     
 
@@ -661,6 +755,14 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pure_RNN -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pure_RNN">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#rnn"/>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
@@ -671,6 +773,22 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource_linguistique">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ressource"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#rnn -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#rnn">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#deep_learning"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#transformer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#transformer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#deep_learning"/>
     </owl:Class>
     
 
@@ -697,6 +815,22 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERT -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERT">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#BERT_based"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#jacob_devlin"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kenton_lee"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kristina_toutanova"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ming-wei_chang"/>
+        <année_de_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">2018</année_de_publication>
+        <description_de_l:algorithme rdf:datatype="http://www.w3.org/2001/XMLSchema#string">We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial task-specific architecture modifications.
+BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5% (7.7% point absolute improvement), MultiNLI accuracy to 86.7% (4.6% absolute improvement), SQuAD v1.1 question answering Test F1 to 93.2 (1.5 point absolute improvement) and SQuAD v2.0 Test F1 to 83.1 (5.1 point absolute improvement).</description_de_l:algorithme>
+        <nom_de_l:algorithme rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</nom_de_l:algorithme>
+    </owl:NamedIndividual>
     
 
 
@@ -755,6 +889,71 @@
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CNN -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#CNN">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#deep_learning"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Deep_RNN -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Deep_RNN">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pure_RNN"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ELMo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ELMo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#rnn"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ERNIE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ERNIE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ERNIE_based"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#maosong_sun"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#qun_liu"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#xin_jiang"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#xu_han"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#zhengyan_zhang"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#zhiyuan_liu"/>
+        <année_de_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">2019</année_de_publication>
+        <description_de_l:algorithme>Neural language representation models such as BERT pre-trained on large-scale corpora can well capture rich semantic patterns from plain text, and be fine-tuned to consistently improve the performance of various NLP tasks. However, the existing pre-trained language models rarely consider incorporating knowledge graphs (KGs), which can provide rich structured knowledge facts for better language understanding. We argue that informative entities in KGs can enhance language representation with external knowledge. In this paper, we utilize both large-scale textual corpora and KGs to train an enhanced language representation model (ERNIE), which can take full advantage of lexical, syntactic, and knowledge information simultaneously. The experimental results have demonstrated that ERNIE achieves significant improvements on various knowledge-driven tasks, and meanwhile is comparable with the state-of-the-art model BERT on other common NLP tasks. The source code of this paper can be obtained from this https URL.</description_de_l:algorithme>
+        <nom_de_l:algorithme rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ERNIE: Enhanced Language Representation with Informative Entities</nom_de_l:algorithme>
+        <site_de_l:algorithme rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://arxiv.org/abs/1905.07129</site_de_l:algorithme>
+        <site_de_l:algorithme rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://github.com/thunlp/ERNIE</site_de_l:algorithme>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Elman_RNN -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Elman_RNN">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pure_RNN"/>
+        <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#jeffrey_l_elman"/>
+        <année_de_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1990</année_de_publication>
+        <description_de_l:algorithme rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Time underlies many interesting human behaviors. Thus, the questionof how to
+representtime in connectionist models is very important. One approach is to represent time implicitly by its effects on processing rather than explicitly (as in a
+spatial representation).The current report develops a proposal alongthese lines
+first described by Jordan (1986) which involvesthe useof recurrent links in order
+to provide networks with a dynamic memory. In this approach, hidden unit patterns are fed back to themselves: the internal representationswhich develop
+thus reflect task demands in the context of prior internal states. A set of simulations is reported which range from relatively simple problems (temporal version
+of XOR) to discovering syntactic/semantic features for words. The networks are
+ableto learn interestinginternal representationswhich incorporatetask demands
+with memory demands: indeed, in this approach the notion of memory is inextricably bound up with task processing. These representationsreveal a rich structure, which allows them to be highly context-dependent,while also expressing
+generalizationsacross classes of items. These representationssuggest a method
+for representinglexical categories and the type/token distinction.</description_de_l:algorithme>
+        <site_de_l:algorithme rdf:datatype="http://www.w3.org/2001/XMLSchema#string">http://psych.colorado.edu/~kimlab/Elman1990.pdf</site_de_l:algorithme>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-2.0-or-later -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-2.0-or-later">
@@ -784,6 +983,30 @@
         <description_de_la_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GNU General Public License v3.0 or later</description_de_la_licence>
         <nom_de_la_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GPL-3.0-or-later</nom_de_la_licence>
         <site_de_la_licence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://spdx.org/licenses/GPL-3.0-or-later.html</site_de_la_licence>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPT -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPT">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPT_based"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Jordan_RNN -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#Jordan_RNN">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pure_RNN"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LSTM -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LSTM">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LSTM"/>
     </owl:NamedIndividual>
     
 
@@ -931,7 +1154,8 @@
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_discriminante_linéaire -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_discriminante_linéaire">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dimensionality_reduction"/>
         <description_de_la_ressource xml:lang="fr">Il s’agit d’expliquer et de prédire l’appartenance d’un individu à une classe (groupe) prédéfinie à partir de ses caractéristiques mesurées à l’aide de variables prédictives.</description_de_la_ressource>
         <description_de_la_ressource xml:lang="en">Linear discriminant analysis (LDA), normal discriminant analysis (NDA), or discriminant function analysis is a generalization of Fisher&apos;s linear discriminant, a method used in statistics and other fields, to find a linear combination of features that characterizes or separates two or more classes of objects or events. The resulting combination may be used as a linear classifier, or, more commonly, for dimensionality reduction before later classification.</description_de_la_ressource>
         <nom_de_la_ressource xml:lang="fr">ADL</nom_de_la_ressource>
@@ -947,7 +1171,8 @@
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_en_composantes_principales -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#analyse_en_composantes_principales">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
+        <fait_la_tâche rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dimensionality_reduction"/>
         <description_de_la_ressource xml:lang="en">Principal component analysis (PCA) is the process of computing the principal components and using them to perform a change of basis on the data.
 
 PCA is used in exploratory data analysis and for making predictive models. It is commonly used for dimensionality reduction by projecting each data point onto only the first few principal components to obtain lower-dimensional data while preserving as much of the data&apos;s variation as possible. The first principal component can equivalently be defined as a direction that maximizes the variance of the projected data. The i-th principal component can be taken as a direction orthogonal to the first i-1 principal components that maximizes the variance of the projected data.</description_de_la_ressource>
@@ -1086,7 +1311,7 @@ Elle permet au statisticien de résumer l&apos;information en réduisant le nomb
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#arbres_de_décision -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#arbres_de_décision">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <description_de_la_ressource xml:lang="en">A decision tree is a decision support tool that uses a tree-like model of decisions and their possible consequences, including chance event outcomes, resource costs, and utility. It is one way to display an algorithm that only contains conditional control statements.
 
 Decision trees are commonly used in operations research, specifically in decision analysis, to help identify a strategy most likely to reach a goal, but are also a popular tool in machine learning.</description_de_la_ressource>
@@ -1361,6 +1586,22 @@ This model has the following configuration:
 336M parameters.</description_de_la_ressource>
         <nom_de_la_ressource xml:lang="en">BERT large model (uncased) whole word masking</nom_de_la_ressource>
         <site_de_la_ressource xml:lang="en">https://huggingface.co/bert-large-uncased-whole-word-masking</site_de_la_ressource>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bidirectional_LSTM -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bidirectional_LSTM">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#LSTM"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bidirectional_RNN -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#bidirectional_RNN">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pure_RNN"/>
     </owl:NamedIndividual>
     
 
@@ -2290,6 +2531,14 @@ This model has the following configuration:
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dimensionality_reduction -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dimensionality_reduction">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dm -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#dm">
@@ -2929,6 +3178,15 @@ Language(s): English</description_de_la_ressource>
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#jacob_devlin -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#jacob_devlin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jacob Devlin</nom_de_l:auteur>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#japonais -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#japonais">
@@ -2965,6 +3223,15 @@ Language(s): English</description_de_la_ressource>
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#jeffrey_l_elman -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#jeffrey_l_elman">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jeffrey L. Elman</nom_de_l:auteur>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#jsonnet -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#jsonnet">
@@ -2983,11 +3250,29 @@ Language(s): English</description_de_la_ressource>
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kenton_lee -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kenton_lee">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kenton Lee</nom_de_l:auteur>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kotlin -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kotlin">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
         <nom_du_langage_de_programmation>Kotlin</nom_du_langage_de_programmation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kristina_toutanova -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#kristina_toutanova">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kristina Toutanova</nom_de_l:auteur>
     </owl:NamedIndividual>
     
 
@@ -3250,7 +3535,7 @@ Language(s): English</description_de_la_ressource>
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machines_à_vecteurs_de_support -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machines_à_vecteurs_de_support">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <description_de_la_ressource xml:lang="en">Supervised learning models with associated learning algorithms that analyze data for classification and regression analysis.</description_de_la_ressource>
         <description_de_la_ressource xml:lang="fr">Un ensemble de techniques d&apos;apprentissage supervisé destinées à résoudre des problèmes de discrimination et de régression. Les SVM sont une généralisation des classifieurs linéaires.</description_de_la_ressource>
         <nom_de_la_ressource xml:lang="fr">Machine à vecteurs de support</nom_de_la_ressource>
@@ -3352,11 +3637,29 @@ Language(s): English</description_de_la_ressource>
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#maosong_sun -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#maosong_sun">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur>Maosong Sun</nom_de_l:auteur>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#matlab -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#matlab">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
         <nom_du_langage_de_programmation>MATLAB</nom_du_langage_de_programmation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ming-wei_chang -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#ming-wei_chang">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ming-Wei Chang</nom_de_l:auteur>
     </owl:NamedIndividual>
     
 
@@ -3438,7 +3741,7 @@ Language(s): English</description_de_la_ressource>
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_de_mélange_gaussien -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#modèle_de_mélange_gaussien">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <description_de_la_ressource xml:lang="en">A probabilistic model for representing the presence of subpopulations within an overall population, without requiring that an observed data set should identify the sub-population to which an individual observation belongs.</description_de_la_ressource>
         <description_de_la_ressource xml:lang="fr">Un modèle statistique qui sert à estimer de façon paramétrique la distribution de variables aléatoires en les modélisant comme somme de plusieurs gaussiennes, appelées noyaux. Il s&apos;agit alors de déterminer la variance, la moyenne et l&apos;amplitude de chaque gaussienne. Ces paramètres sont optimisés selon le critère de maximum de vraisemblance afin d&apos;approcher le plus possible la distribution recherchée. Cette optimisation est souvent effectuée en utilisant la procédure itérative appelée espérance-maximisation (EM). 
         Les modèles de mélange gaussien permettent de reconstruire de manière efficace les données manquantes dans un jeu de données expérimentales.</description_de_la_ressource>
@@ -3536,7 +3839,7 @@ Language(s): English</description_de_la_ressource>
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#méthode_des_k_plus_proches_voisins -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#méthode_des_k_plus_proches_voisins">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <description_de_la_ressource xml:lang="fr">Il s&apos;agit de classer l&apos;entrée dans la catégorie à laquelle appartient les k plus proches voisins dans l&apos;espace des caractéristiques identifiées par apprentissage. Le résultat dépend si l&apos;algorithme est utilisé à des fins de classification ou de régression :
 
 en classification k-NN, le résultat est une classe d&apos;appartenance.
@@ -3559,7 +3862,7 @@ In k-NN regression, the output is the property value for the object. This value 
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#n_grams -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#n_grams">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
     </owl:NamedIndividual>
     
 
@@ -3981,6 +4284,15 @@ Available for Python and Java/C++ (LibTorch).</description_de_la_ressource>
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#qun_liu -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#qun_liu">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur>Qun Liu</nom_de_l:auteur>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#r -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#r">
@@ -4107,7 +4419,7 @@ Note that this model is primarily aimed at being fine-tuned on tasks that use th
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#régression_linéaire -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#régression_linéaire">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <description_de_la_ressource xml:lang="en">A linear approach for modelling the relationship between a scalar response and one or more explanatory variables. The case of one explanatory variable is called simple linear regression; for more than one, the process is called multiple linear regression.</description_de_la_ressource>
         <description_de_la_ressource xml:lang="fr">Un modèle de régression linéaire est un modèle de régression qui cherche à établir une relation linéaire entre une variable, dite expliquée, et une ou plusieurs variables, dites explicatives.</description_de_la_ressource>
         <nom_de_la_ressource xml:lang="en">Linear regression</nom_de_la_ressource>
@@ -4121,7 +4433,7 @@ Note that this model is primarily aimed at being fine-tuned on tasks that use th
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#régression_logistique -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#régression_logistique">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <description_de_la_ressource xml:lang="fr">Un modèle de régression binomiale, dont le but est d&apos;associer à un vecteur de variables aléatoires une variable aléatoire binomiale.</description_de_la_ressource>
         <nom_de_la_ressource xml:lang="en">Logistic regression</nom_de_la_ressource>
         <nom_de_la_ressource xml:lang="en">Logistic regression is a statistical model that in its basic form uses a logistic function to model a binary dependent variable.</nom_de_la_ressource>
@@ -4137,7 +4449,7 @@ Note that this model is primarily aimed at being fine-tuned on tasks that use th
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#réseaux_de_neurones -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#réseaux_de_neurones">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <description_de_la_ressource xml:lang="en">Artificial neural networks (ANNs), usually simply called neural networks (NNs), are computing systems inspired by the biological neural networks that constitute animal brains.
 
 An ANN is based on a collection of connected units or nodes called artificial neurons, which loosely model the neurons in a biological brain. Each connection, like the synapses in a biological brain, can transmit a signal to other neurons. An artificial neuron receives a signal then processes it and can signal neurons connected to it. The &quot;signal&quot; at a connection is a real number, and the output of each neuron is computed by some non-linear function of the sum of its inputs. The connections are called edges. Neurons and edges typically have a weight that adjusts as learning proceeds. The weight increases or decreases the strength of the signal at a connection. Neurons may have a threshold such that a signal is sent only if the aggregate signal crosses that threshold. Typically, neurons are aggregated into layers. Different layers may perform different transformations on their inputs. Signals travel from the first layer (the input layer), to the last layer (the output layer), possibly after traversing the layers multiple times.</description_de_la_ressource>
@@ -4216,6 +4528,14 @@ Grâce à leur capacité de classification et de généralisation, les réseaux 
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#sens_commun">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#tâche"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#seq2seq -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#seq2seq">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#deep_learning"/>
     </owl:NamedIndividual>
     
 
@@ -4793,6 +5113,15 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#xin_jiang -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#xin_jiang">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur>Xin Jiang</nom_de_l:auteur>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#xslt -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#xslt">
@@ -4802,11 +5131,38 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
     
 
 
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#xu_han -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#xu_han">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur>Xu Han</nom_de_l:auteur>
+    </owl:NamedIndividual>
+    
+
+
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#yaml -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#yaml">
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#langage_de_programmation"/>
         <nom_du_langage_de_programmation>YAML</nom_du_langage_de_programmation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#zhengyan_zhang -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#zhengyan_zhang">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur>Zhengyan Zhang</nom_de_l:auteur>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#zhiyuan_liu -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#zhiyuan_liu">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#auteur"/>
+        <nom_de_l:auteur>Zhiyuan Liu</nom_de_l:auteur>
     </owl:NamedIndividual>
     
 
@@ -4841,7 +5197,7 @@ There&apos;s a library for Python and for JavaScript (TensorFlow.js).</descripti
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#forêt_d&apos;arbres_décisionnels -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#forêt_d&apos;arbres_décisionnels">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <description_de_la_ressource xml:lang="en">Ensemble learning method for classification, regression and other tasks that operates by constructing a multitude of decision trees at training time.
 
 For classification tasks, the output of the random forest is the class selected by most trees. 
@@ -4870,9 +5226,9 @@ Random decision forests correct for decision trees&apos; habit of overfitting to
     <!-- http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pierre&apos;s_app -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pierre&apos;s_app">
-        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#algorithme"/>
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#lexique"/>
         <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#logiciel"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#machine_learning"/>
         <a_pour_auteur rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#pierre_dubois"/>
         <a_pour_licence rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#GPL-3.0-or-later"/>
         <est_prévu_pour_la_langue rdf:resource="http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology#allemand"/>
