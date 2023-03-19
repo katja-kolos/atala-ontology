@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Ontologie de l'ATALA</title>
+    <link rel="stylesheet" href="static/assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css?family=Montserrat:400,400i,700,700i,600,600i&amp;display=swap">
+    <link rel="stylesheet" href="static/assets/fonts/simple-line-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.css">
+    <link rel="stylesheet" href="static/assets/css/vanilla-zoom.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-light navbar-expand-lg fixed-top bg-white clean-navbar">
+        <div class="container"><a class="navbar-brand logo" href="index">ATALA</a><button data-bs-toggle="collapse"
+                class="navbar-toggler" data-bs-target="#navcol-1"><span class="visually-hidden">Toggle
+                    navigation</span><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navcol-1">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="explore">Explorer</a></li>
+                    <li class="nav-item"><a class="nav-link" href="form">Add resource<br></a></li>
+                    <li class="nav-item"><a class="nav-link" href="download">Download</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about-atala">About ATALA</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class="page landing-page">
+        <section class="clean-block clean-hero"
+            style="background-image: url(&quot;static/assets/img/tech/image4.jpg&quot;);color: rgba(9, 162, 255, 0.85);padding-bottom: 299px;">
+            <div class="text">
+                <h2>Ontologie de l'ATALA</h2>
+                <p><br>Association pour le Traitement Automatique des Langues<br><br></p><button
+                    class="btn btn-outline-light btn-lg" type="button">Learn More</button>
+            </div>
+        </section>
+        <section class="clean-block clean-info dark"> 
+            <div class="container">
+                <div class="block-heading">
+                    <h2 class="text-info">Présentation du projet</h2>
+                    <p>Il s’agit d’un projet collaboratif de référençant des outils du TAL selon différents critères:
+                        <ul>
+                            <li>L’auteur</li>
+                            <li>Le langage de programmation</li>
+                            <li>La langue (dans laquelle la ressource est rédigée mais aussi des langues qui peuvent être traitées par celle-ci)</li>
+                            <li>Le système d’exploitation</li>
+                            <li>Le type de ressource</li>
+                        </ul>
+                    Cette base est interrogeable en SQL. Des exemples de requêtes sont disponibles <a href=#>ici</a>.
+
+                    </p>
+                </div>
+                <div class="block-heading">
+                    <h2 class="text-info">Classe</h2>
+                    <p>
+                        Les classes sont au nombre de 22. Les objets possèdent un auteur, un langage de programmation, une langue et sont exploités par un ou plusieurs systèmes d’exploitation. Ces objets correspondent également à des types de ressources qui peuvent être un algorithme, une tâche, un outil (une bibliothèque, un logiciel, un plug-in, un kit de développement logiciel (SDK) ou un API). Les ressources peuvent également être une ressource linguistique (une base de connaissance, une base de données, un corpus, un lexique, un modèle pré-entraîné ou une plateforme). Les propriétés de ces classes sont détaillées ci-après.
+                    </p>
+                    <p>
+                        <h3>Propriétés par classes</h3>
+            <ul>
+                <h4>auteur</h4>
+                <li><b>sur la classe:</b> L’auteur est associé à la ressource qu’il a créée.</li>
+                <li><b>sur les données:</b>Le courriel peut être précisé ainsi que le nom, le prénom et le site internet de celui-ci.</li>
+
+                <h4>langage de programmation</h4>
+                <li><b>sur la classe:</b>Il est possible de préciser le langage avec lequel la ressource a été créée et le langage avec lequel la ressource peut interagir.</li>
+                <li><b>sur les données:</b>Le nom du langage ainsi que la version avec laquelle la ressource peut-être utilisée peuvent être précisés.</li>
+
+                <h4>langue</h4>
+                <li><b>sur la classe:</b> La langue dans laquelle la ressource est rédigée peut être précisée.</li>
+                <li><b>sur les données:</b> Le nom des langues compatibles avec la ressource peut être précisé.</li>
+
+                <h4>licence</h4>
+                <li><b>sur la classe:</b> Il est possible de préciser le nom de la licence.</li>
+                <li><b>sur les données:</b> La licence peut contenir une description, un nom ainsi qu’un site donnant plus de précisions.</li>
+
+                <h4>OS</h4>
+                <li><b>sur la classe:</b> Les OS compatibles avec la ressource peuvent être précisés.</li>
+                <li><b>sur les données:</b> Il est possible de préciser le nom de la distribution de l’OS</li>
+
+                <h4>ressource</h4>
+                <li><b>sur la classe:</b> Pour toutes les ressources, il est possible de préciser l’auteur, les langues avec lesquelles elle est compatible ainsi que la licence de celle-ci.</li>
+                <li><b>sur les données: </b>Il est possible de préciser une description de la ressource ainsi que son nom et un site internet.</li>
+                
+                <h4>algorithme</h4>
+                <li><b>sur la classe:</b> Il est possible de préciser l'algorithme correspondant à l’outil.</li>
+                <li><b>sur les données:</b> L'approche de l’algorithme, son architecture ainsi que l’éventuel type d’apprentissage peuvent être précisés.</li>
+
+                <h4>outil</h4>
+                <li><b>sur la classe:</b> Il est possible de préciser les tâches que l’outil permet de réaliser. De même pour les OS compatibles et si l’outil appartient ou non à un SDK. Une propriété précise également si il nécessite des ressources linguistiques et si un algorithme est utilisé dans celui-ci. Enfin, il est possible d’indiquer et le langage dans lequel la ressource est rédigée et celui ou ceux qui sont compatibles avec celle-ci.</li>
+                <li><b>sur les données:</b> Si une bibliothèque est liée à l’outil, il est possible de l’indiquer, de même pour l’interface de celui-ci. Les données d’entrée et de sortie sont également précisées, de même pour l’éventuelle API (par exemple: SOAP, REST, JSON-RPC, XML-RPC, gRPC, Apache Thrift, etc.). </li>
+
+                <h4>ressource statique</h4>
+                <li>Il est possible d’indiquer les ressources statiques utilisées par l’outil.</li>
+
+                <h4>tâche</h4>
+                <li><b>sur la classe:</b> Il est possible de préciser ce que fait l’outil ainsi que ceux avec lesquels il est souvent utilisé.</li>
+                <li><b>sur les données:</b> Il est possible d’indiquer le type de tâche généralement effectuée avec cet outil, de même pour le nom de cette tâche et une description de celle-ci.</li>
+
+
+
+            <br><br><br>Il est à noter que les classes
+            
+                <li>bibliothèque</li>
+                <li>logiciel</li>
+                <li>plugin</li>
+                <li>SDK</li>
+                <li>web_API</li>
+                <li>ressource linguistique</li>
+                <li>base_de_connaissances</li>
+                <li>base_de_données</li>
+                <li>corpus</li>
+                <li>lexique</li>
+                <li>modèle_préentraîné</li>
+                <li>plateforme</li>
+                sont des sous classes de “ressource” et héritent par conséquent des mêmes caractéristiques.
+            </ul>
+        </p>
+    </div>
+                          
+</body>
+</html>
