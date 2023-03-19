@@ -42,85 +42,30 @@
             <div class="container">
                 <div class="block-heading">
                     <h2 class="text-info">Présentation du projet</h2>
-                    <p>Il s’agit d’un projet collaboratif de référençant des outils du TAL selon différents critères:
-                        <ul>
+                    <p>
+                        Ce projet proposé par l'ATALA a été créé par des talistes, pour des talistes. Il vise à permettre à ses utilisateurs de trouver facilement l'outil en TAL le plus adapté à leur besoins pour leur recherches.
+                    </p>
+                    <p>
+                        Pour ce faire, il met à disposition une ontologie (base de données avec des relations sémantiques)directement interrogeable sur ce site internet. Cela peut se faire selon différents critères à sélectionner sur celui-ci directement ou en SQL. Une version de cette base est également téléchargeable en local (au format .owl). 
+                    </p>
+                    <p>
+                        La section "L'Ontologie" permet une vue détaillée de la structure et des propriétés qui ont été sélectionnées pour une interrogation plus efficace de la base. Les critères principaux étant:
+                         <ul>
                             <li>L’auteur</li>
                             <li>Le langage de programmation</li>
                             <li>La langue (dans laquelle la ressource est rédigée mais aussi des langues qui peuvent être traitées par celle-ci)</li>
                             <li>Le système d’exploitation</li>
                             <li>Le type de ressource</li>
                         </ul>
-                    Cette base est interrogeable en SQL. Des exemples de requêtes sont disponibles <a href=#>ici</a>.
-
+                        Une recherche plus fine est possible grâce à différentes propriétés.
                     </p>
+                    <p>
+                        Collaborative, cette base est destinée à être développée grâce à la communauté. Ceci lui permettra d'être la plus exhaustive possible et d'être régulièrement actualisée. Pour cela, un lien gitlab est mis à diposition de tous.
+                    </p>
+
+
                 </div>
-                <div class="block-heading">
-                    <h2 class="text-info">Classe</h2>
-                    <p>
-                        Les classes sont au nombre de 22. Les objets possèdent un auteur, un langage de programmation, une langue et sont exploités par un ou plusieurs systèmes d’exploitation. Ces objets correspondent également à des types de ressources qui peuvent être un algorithme, une tâche, un outil (une bibliothèque, un logiciel, un plug-in, un kit de développement logiciel (SDK) ou un API). Les ressources peuvent également être une ressource linguistique (une base de connaissance, une base de données, un corpus, un lexique, un modèle pré-entraîné ou une plateforme). Les propriétés de ces classes sont détaillées ci-après.
-                    </p>
-                    <p>
-                        <h3>Propriétés par classes</h3>
-            <ul>
-                <h4>auteur</h4>
-                <li><b>sur la classe:</b> L’auteur est associé à la ressource qu’il a créée.</li>
-                <li><b>sur les données:</b>Le courriel peut être précisé ainsi que le nom, le prénom et le site internet de celui-ci.</li>
-
-                <h4>langage de programmation</h4>
-                <li><b>sur la classe:</b>Il est possible de préciser le langage avec lequel la ressource a été créée et le langage avec lequel la ressource peut interagir.</li>
-                <li><b>sur les données:</b>Le nom du langage ainsi que la version avec laquelle la ressource peut-être utilisée peuvent être précisés.</li>
-
-                <h4>langue</h4>
-                <li><b>sur la classe:</b> La langue dans laquelle la ressource est rédigée peut être précisée.</li>
-                <li><b>sur les données:</b> Le nom des langues compatibles avec la ressource peut être précisé.</li>
-
-                <h4>licence</h4>
-                <li><b>sur la classe:</b> Il est possible de préciser le nom de la licence.</li>
-                <li><b>sur les données:</b> La licence peut contenir une description, un nom ainsi qu’un site donnant plus de précisions.</li>
-
-                <h4>OS</h4>
-                <li><b>sur la classe:</b> Les OS compatibles avec la ressource peuvent être précisés.</li>
-                <li><b>sur les données:</b> Il est possible de préciser le nom de la distribution de l’OS</li>
-
-                <h4>ressource</h4>
-                <li><b>sur la classe:</b> Pour toutes les ressources, il est possible de préciser l’auteur, les langues avec lesquelles elle est compatible ainsi que la licence de celle-ci.</li>
-                <li><b>sur les données: </b>Il est possible de préciser une description de la ressource ainsi que son nom et un site internet.</li>
-                
-                <h4>algorithme</h4>
-                <li><b>sur la classe:</b> Il est possible de préciser l'algorithme correspondant à l’outil.</li>
-                <li><b>sur les données:</b> L'approche de l’algorithme, son architecture ainsi que l’éventuel type d’apprentissage peuvent être précisés.</li>
-
-                <h4>outil</h4>
-                <li><b>sur la classe:</b> Il est possible de préciser les tâches que l’outil permet de réaliser. De même pour les OS compatibles et si l’outil appartient ou non à un SDK. Une propriété précise également si il nécessite des ressources linguistiques et si un algorithme est utilisé dans celui-ci. Enfin, il est possible d’indiquer et le langage dans lequel la ressource est rédigée et celui ou ceux qui sont compatibles avec celle-ci.</li>
-                <li><b>sur les données:</b> Si une bibliothèque est liée à l’outil, il est possible de l’indiquer, de même pour l’interface de celui-ci. Les données d’entrée et de sortie sont également précisées, de même pour l’éventuelle API (par exemple: SOAP, REST, JSON-RPC, XML-RPC, gRPC, Apache Thrift, etc.). </li>
-
-                <h4>ressource statique</h4>
-                <li>Il est possible d’indiquer les ressources statiques utilisées par l’outil.</li>
-
-                <h4>tâche</h4>
-                <li><b>sur la classe:</b> Il est possible de préciser ce que fait l’outil ainsi que ceux avec lesquels il est souvent utilisé.</li>
-                <li><b>sur les données:</b> Il est possible d’indiquer le type de tâche généralement effectuée avec cet outil, de même pour le nom de cette tâche et une description de celle-ci.</li>
-
-
-
-            <br><br><br>Il est à noter que les classes
-            
-                <li>bibliothèque</li>
-                <li>logiciel</li>
-                <li>plugin</li>
-                <li>SDK</li>
-                <li>web_API</li>
-                <li>ressource linguistique</li>
-                <li>base_de_connaissances</li>
-                <li>base_de_données</li>
-                <li>corpus</li>
-                <li>lexique</li>
-                <li>modèle_préentraîné</li>
-                <li>plateforme</li>
-                sont des sous classes de “ressource” et héritent par conséquent des mêmes caractéristiques.
-            </ul>
-        </p>
-    </div>
+            </div>
                           
-</body>
+    </body>
 </html>
