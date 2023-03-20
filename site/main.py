@@ -278,7 +278,7 @@ async def read_item(request: Request):
 
 @app.get("/explore", response_class=HTMLResponse) #kk
 async def read_item(request: Request):
-    query_exmpl = 'select ?tool where {?tool est_utilisé_dans_le_langage python_3}'
+    query_exmpl = 'select ?tool where {?tool est_utilisé_dans_langage python_3}'
     filter_dict_exmpl = {}
     _, tools = get_tools(query_exmpl, filter_dict_exmpl)
     return templates.TemplateResponse(
