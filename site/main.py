@@ -28,14 +28,14 @@ base = "http://www.semanticweb.org/ekolosok/ontologies/2022/2/atala-ontology" #p
 #should probably be put into a separate config file generated automatically based on the current .owl 
 config = {
     "task": {
-        "tool_object_property_name": "fait_la_tâche", 
-        "label_data_property_name": "nom_de_la_tâche"},
+        "tool_object_property_name": "fait_tâche", 
+        "label_data_property_name": "nom_tâche"},
     "taskType": {
-        "tool_object_property_name": "fait_la_tâche", 
-        "label_data_property_name": "type_général_de_tâche_effectuée"},
+        "tool_object_property_name": "fait_tâche", 
+        "label_data_property_name": "type_général_tâche"},
     "language": {
-        "tool_object_property_name": "est_prévu_pour_la_langue", 
-        "label_data_property_name": "nom_de_la_langue"},
+        "tool_object_property_name": "est_prévu_pour_langue", 
+        "label_data_property_name": "nom_langue"},
 }
 
 ### 'add resource' functions
@@ -51,8 +51,8 @@ def get_github_link(s, resource_name, ):
 
 # Getting data
 
-tasks = [y for x in onto['tâche'].instances() for y in x.nom_de_la_tâche]
-task_types = list(set(value for x in onto['tâche'].instances() for value in onto['type_général_de_tâche_effectuée'][x]))
+tasks = [y for x in onto['tâche'].instances() for y in x.nom_tâche]
+task_types = list(set(value for x in onto['tâche'].instances() for value in onto['type_général_tâche'][x]))
 
 resources = []
 for x in onto['ressource'].subclasses():
@@ -68,10 +68,10 @@ tool_idvs = [y.name for x in onto.ressource.subclasses() for y in x.instances() 
 algo_idvs = [y.name for x in onto.ressource.subclasses() for y in x.instances() if x == onto.algorithme]
 
 linguistic_resources = [y.name for x in onto.ressource.subclasses() for y in x.subclasses() if x == onto.ressource_linguistique]
-languages = [y for x in onto['langue'].instances() for y in x.nom_de_la_langue]
-licenses = [y for x in onto['licence'].instances() for y in x.nom_de_la_licence]
-programming_languages = [y for x in onto['langage_de_programmation'].instances() for y in x.nom_du_langage_de_programmation]
-os_distributions = [y for x in onto['OS'].instances() for y in x.nom_de_os]
+languages = [y for x in onto['langue'].instances() for y in x.nom_langue]
+licenses = [y for x in onto['licence'].instances() for y in x.nom_licence]
+programming_languages = [y for x in onto['langage_de_programmation'].instances() for y in x.nom_langage_de_programmation]
+os_distributions = [y for x in onto['OS'].instances() for y in x.nom_os]
 
 ### 'explore' functions
 
@@ -221,12 +221,12 @@ def remove_prefix(query):
     return ' '.join(tokens)
 
 def get_tool_info(tool):
-    return {"name": [x for x in tool.nom_de_la_ressource],
+    return {"name": [x for x in tool.nom_ressource],
             "class": [str(x).split('.')[-1] for x in tool.is_a],
             "description": {
-                "license": [x.nom_de_la_licence[0] for x in tool.a_pour_licence],
-                "details": [x for x in tool.description_de_la_ressource],
-                "links": [x for x in tool.site_de_la_ressource]
+                "license": [x.nom_licence[0] for x in tool.a_pour_licence],
+                "details": [x for x in tool.description_ressource],
+                "links": [x for x in tool.site_ressource]
             }}
 
 def get_tools(query, filter_dict, options=None):
