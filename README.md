@@ -4,20 +4,22 @@ ATALA Ontology
 # Description
 NLP Tasks & Tools Ontology (in French).
 
+Course Project for the Semantic Web course (Paris Nanterre), supported by discussions with ATALA.
+
 # Usage
 You need [Protégé](https://protege.stanford.edu/) installed to view the main .owl file. 
 
 ## Roadmap
-✅ ontology structure and sample data
-⏸️ automated KB population  
-⏸️ GUI with a search tool in natural language
+- ✅ ontology structure and sample data
+- ✅ simple web app to view and request edits to the ontology 
+- ⏸️ automated KB population 
+- ⏸️ GUI with a search tool in natural language
 
 ## Contributing
 For the moment, the only option of contributing is making a merge request to this repository. 
-A no-code GUI for contribution was initially planned but never implemented. 
 
 ## Authors and acknowledgment
 ATALA ; Santiago Herrera, Elodie Venzeveren, Ekaterina Kolos
 
 ## Project status
-In progress...
+Paused since 2023.
